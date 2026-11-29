@@ -44,9 +44,9 @@ export default function Page() {
       <h1>{H1}</h1>
       <IndepNotice locale="en" compact />
       <p className="last-verified">
-        Official STOVE notices opened{' '}
-        <time dateTime="2026-11-28">2026-11-28</time> (Asia/Shanghai), including
-        the 11/27 match and broadcast notice.
+        Official STOVE notices reopened{' '}
+        <time dateTime="2026-11-29">2026-11-29</time> (Asia/Shanghai). No newer
+        official results post than the 11/27 match and broadcast notice.
       </p>
       <p className="quick-answer">
         <strong>The cheer comment event has ended. </strong>
@@ -70,7 +70,7 @@ export default function Page() {
         src="/images/diagram-e7wc-grand-final.webp"
         width={1100}
         height={360}
-        alt="Self-drawn independent diagram: the E7WC 2026 cheer comment event ran through 28 Nov 2026, 09:00 UTC and is now closed; Grand Final day starts 28 Nov 2026, 03:00 UTC with Winners and Losers Bracket Finals plus the Grand Final; all valid participants receive 2 Leif on 4 Dec 2026, stored for 7 days. Not official Smilegate art."
+        alt="Self-drawn independent diagram: the E7WC 2026 cheer comment event ran through 28 Nov 2026, 09:00 UTC and is now closed; Grand Final day was scheduled for 28 Nov 2026, 03:00 UTC with Winners and Losers Bracket Finals plus the Grand Final; all valid participants receive 2 Leif on 4 Dec 2026, stored for 7 days. Not official Smilegate art."
         credit="Independent diagram · epicsevensteam.com · not Smilegate/STOVE/Steam"
       />
 
@@ -157,8 +157,8 @@ export default function Page() {
       <section id="watch" aria-labelledby="watch-title">
         <h2 id="watch-title">Watching the broadcast</h2>
         <p>
-          Official 11/27 match and broadcast notice (STOVE 14653314): the Grand
-          Final takes place on 11/28 (Sat) at 03:00 UTC. Livestreams listed in
+          Official 11/27 match and broadcast notice (STOVE 14653314): that post
+          scheduled the Grand Final for 11/28 (Sat) at 03:00 UTC. Livestreams listed in
           that post:
         </p>
         <ul>

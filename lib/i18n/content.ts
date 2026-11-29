@@ -10937,6 +10937,17 @@ export const CONTENT = {
       "lead": "These Epic Seven patch notes are listed newest first. Official notices use UTC; Asia/Shanghai is UTC+8 (02:59 UTC is 10:59, and 03:00 UTC is 11:00). Maintenance windows, known issues and patch history also live on [[the maintenance log|/maintenance/]]. We summarize public STOVE / Steam posts — not a full official patch mirror.",
       "cards": [
         [
+          "2026-11-29 — E7WC cheer comment window has ended",
+          [
+            "Checked 29 November 2026, Asia/Shanghai, against official STOVE notices reopened this run. The Known Issues post is still titled Edited on 11/23 09:10 UTC (STOVE 14640458). The Foundry event notice is still titled Edited 11/24 06:03 UTC (STOVE 14571828). The newest official Dominiel post on the general news board remains 14653314, posted 27 Nov 2026. Steam news was not readable at this check (API HTTP 403). This page does not invent a fix or a Grand Final winner.",
+            "The cheer comment event (STOVE 14650455) ended 11/28 (Sat) 09:00 UTC (17:00 Asia/Shanghai). The 11/28 living-log card correctly recorded the window as still open that morning; this card records the close. Official rewards of 2 Leif for eligible participants will be sent to the in-game mailbox on 2026/12/4 (Fri). Storage period: 7 days. That delivery is still ahead; this is not an instruction to claim now.",
+            "Official 11/27 match notice (STOVE 14653314) scheduled the Grand Final day for 11/28 (Sat) 03:00 UTC, with YouTube livestreams (KR/EN/TW/JP) and venue Lotte Cinema World Tower, 7F/10F. As of this check, official STOVE has not posted a 2026 Grand Final results notice.",
+            "Unchanged and still current: Cecilia and Covert Service Covenant Drop Rate Up through 12/17 02:59 UTC (STOVE 14638143); Emergency Mission! Catalyst Search through 12/3 02:59 UTC (STOVE 14638258); Daily Life of a Palace Maid through 17 Dec at each server's reset, Party Lost and Found until 17 Dec 2026, 02:59 UTC (STOVE 14638262); Dirge of the End: Rewind through 17 Dec 2026, 02:59 UTC (STOVE 14638347); Call of Chaos Season 2 through 12/10 02:59 UTC, grace to 12/17 02:59 UTC; Web Store Black Friday packs 11/26 05:00 through 12/17 02:59 UTC (STOVE 14651599). Foundry growth-mail and Steam wishlist latest 7-day storage windows remain ended.",
+            "Current routes: [[E7WC Grand Final|/e7wc-2026-grand-final/]], [[banners|/banners/]], [[event routes|/quests/#event-routes]], [[claim windows|/quests/#claim-windows]]."
+          ],
+          "STOVE 14650455 · 14653314 · 14640458 · 14571828 · 14638258 · 14638262 · 14638347 · 14638143 · 14651599"
+        ],
+        [
           "2026-11-28 — Official E7WC Grand Final match and broadcast information",
           [
             "Checked 28 November 2026, Asia/Shanghai, against official STOVE notice 14653314 (posted 27 Nov 2026). The Known Issues post is still the 11/23 09:10 UTC edit (STOVE 14640458); the Foundry event notice is still the 11/24 06:03 UTC edit (STOVE 14571828). This page does not invent a fix. Steam news was not readable at this check (API HTTP 403).",
@@ -11089,7 +11100,7 @@ export const CONTENT = {
           null
         ]
       ],
-      "cont": "Living log — last verified 2026-11-28, Asia/Shanghai. Updated when an official STOVE/Steam post changes a date or status.",
+      "cont": "Living log — last verified 2026-11-29, Asia/Shanghai. Updated when an official STOVE/Steam post changes a date or status.",
       "img_alt": "Steam store screenshot for Epic Seven — Steam CDN citation",
       "answer": "Newest patch: the 11/20 (Fri) patch is completed; its 08:30–09:30 UTC window has ended. Latest: the 11/19 maintenance is completed. It was posted for 03:00–10:00 UTC and ended early at 09:30 UTC. Compensation was Leif ×6 to the in-game mailbox, storage 7 days; the claim period ended 11/20 14:59 UTC, so it is past, not a live claim. Version 8.7 2nd update followed: the 2 Leif update-mail collection ended 11/21 10:30 UTC; Bunny Girl Maid Cecilia & Covert Service Covenant rate-up runs 11/26 03:00 – 12/17 02:59 UTC (now open); Call of Chaos Season 2 runs after maintenance – 12/10 02:59 UTC; seven Heroes were balanced after maintenance. The 3,000-day comment event ended 11/18 14:59 UTC (2 Leif scheduled 11/20, no hour published); carrots ended 11/26 02:59 UTC. Moro Mystic and Lucky Board ended 11/19 02:59 UTC; the side story and Case Files run to 12/10 02:59 UTC. Last verified 2026-11-26, Asia/Shanghai."
     },
@@ -11099,6 +11110,17 @@ export const CONTENT = {
       "h1": "업데이트 — 영웅·이벤트",
       "lead": "공식 공지는 UTC를 사용합니다. Asia/Shanghai는 UTC+8입니다. 최신 우선. 공개 STOVE/Steam 요약 — 전체 패치 미러 아님.",
       "cards": [
+        [
+          "2026-11-29 — E7WC 응원 댓글 창이 종료됨",
+          [
+            "2026년 11월 29일 Asia/Shanghai, 이번 실행에서 공식 STOVE 글을 다시 열었습니다. Known Issues 글 제목은 여전히 Edited on 11/23 09:10 UTC(STOVE 14640458)이며, Foundry 이벤트 공지 제목은 여전히 Edited 11/24 06:03 UTC(STOVE 14571828)입니다. 일반 뉴스 게시판의 가장 최근 공식 Dominiel 글은 2026년 11월 27일 게시된 14653314입니다. 이번 확인에서 Steam 뉴스는 읽을 수 없었습니다(API HTTP 403). 이 페이지는 수정이나 결승 우승자를 만들어 내지 않습니다.",
+            "응원 댓글 이벤트(STOVE 14650455)는 11/28 (토) 09:00 UTC(Asia/Shanghai 17:00)에 종료되었습니다. 11/28 활페이지 카드는 그날 오전에는 창이 열려 있었다고 올바르게 기록했으며, 이 카드는 종료를 기록합니다. 자격 있는 참가자에게 2 Leif가 2026/12/4 (금) 게임 내 우편함으로 지급됩니다. 보관 기간은 7일입니다. 지급은 아직 앞이며, 지금 수령하라는 안내가 아닙니다.",
+            "공식 11/27 경기 공지(STOVE 14653314)는 결승일을 11/28 (토) 03:00 UTC로 안내했고, YouTube 중계(KR/EN/TW/JP)와 장소 Lotte Cinema World Tower, 7F/10F를 적었습니다. 이번 확인 시점까지 공식 STOVE에는 2026 결승 결과 공지가 없습니다.",
+            "변동 없이 현재 진행 중: Cecilia & Covert Service 계약 드롭률 업은 12/17 02:59 UTC까지(STOVE 14638143), Emergency Mission! Catalyst Search는 12/3 02:59 UTC까지(STOVE 14638258), Daily Life of a Palace Maid는 각 서버 리셋 기준 12월 17일까지·Party Lost and Found는 2026년 12월 17일 02:59 UTC까지(STOVE 14638262), Dirge of the End: Rewind는 2026년 12월 17일 02:59 UTC까지(STOVE 14638347), Call of Chaos 시즌 2는 12/10 02:59 UTC까지·그레이스는 12/17 02:59 UTC까지, 웹스토어 블랙 프라이데이 팩은 11/26 05:00–12/17 02:59 UTC(STOVE 14651599). Foundry 성장 메일과 Steam 위시리스트의 가장 늦은 7일 보관 창은 종료된 상태입니다.",
+            "현재 경로: [[E7WC Grand Final|/e7wc-2026-grand-final/]], [[배너|/banners/]], [[이벤트 경로|/quests/#event-routes]], [[수령 창|/quests/#claim-windows]]."
+          ],
+          "STOVE 14650455 · 14653314 · 14640458 · 14571828 · 14638258 · 14638262 · 14638347 · 14638143 · 14651599"
+        ],
         [
           "2026-11-28 — 공식 E7WC 결승 경기 및 중계 안내",
           [
@@ -11252,7 +11274,7 @@ export const CONTENT = {
           null
         ]
       ],
-      "cont": "활페이지 — Last verified 2026-11-28, Asia/Shanghai. 공식 STOVE/Steam 글이 날짜나 상태를 바꿀 때 갱신합니다.",
+      "cont": "활페이지 — Last verified 2026-11-29, Asia/Shanghai. 공식 STOVE/Steam 글이 날짜나 상태를 바꿀 때 갱신합니다.",
       "img_alt": "Epic Seven Steam 스크린샷 — Steam CDN",
       "answer": "최신 패치: 11/20 (금) 패치가 완료되었습니다. 08:30–09:30 UTC(16:30–17:30 Asia/Shanghai) 창은 종료되었습니다. 최신: 11/19 점검은 완료되었습니다. 공지된 창은 03:00–10:00 UTC(11:00–18:00 Asia/Shanghai)였고 09:30 UTC(17:30 Asia/Shanghai)에 조기 종료되었습니다. 보상은 게임 내 우편함으로 Leif ×6, 보관 7일이었으며 수령 기간은 11/20 14:59 UTC(22:59 Asia/Shanghai)에 끝났습니다. 지금 받는 안내가 아니라 지난 기록입니다. Version 8.7 2nd 업데이트: 2 Leif 업데이트 메일 수령은 11/21 10:30 UTC에 종료; Bunny Girl Maid Cecilia & Covert Service 계약 드롭률 업은 11/26 03:00 – 12/17 02:59 UTC(지금 열림); Call of Chaos 시즌 2는 점검 후 – 12/10 02:59 UTC; 영웅 7명 밸런스는 점검 후 적용. 3,000일 댓글 이벤트는 11/18 14:59 UTC 종료(2 Leif는 11/20 지급 예정, 시각 미공지); 당근 이벤트는 11/26 02:59 UTC에 종료. Moro Mystic과 Lucky Board는 11/19 02:59 UTC 종료, 사이드/Case Files는 12/10 02:59 UTC까지. Last verified 2026-11-26, Asia/Shanghai."
     },
@@ -11380,6 +11402,17 @@ export const CONTENT = {
       "h1": "更新 — 英雄與活動",
       "lead": "官方公告使用 UTC；Asia/Shanghai 為 UTC+8。最新在上。摘要公開 STOVE／Steam——非完整補丁鏡像。",
       "cards": [
+        [
+          "2026-11-29 — E7WC 應援留言窗已結束",
+          [
+            "2026 年 11 月 29 日 Asia/Shanghai，本輪重新打開官方 STOVE 公告核對。Known Issues 標題仍為 Edited on 11/23 09:10 UTC（STOVE 14640458）；Foundry 活動公告標題仍為 Edited 11/24 06:03 UTC（STOVE 14571828）。一般新聞看板最新的官方 Dominiel 帖仍是 2026 年 11 月 27 日發布的 14653314。本次無法讀取 Steam 新聞（API HTTP 403）。本頁不自創修復或決賽冠軍。",
+            "應援留言活動（STOVE 14650455）已於 11/28（週六）09:00 UTC（Asia/Shanghai 17:00）結束。11/28 活頁卡片正確記錄了當天上午窗口仍開放；本卡記錄結束。符合資格的參加者將於 2026/12/4（週五）收到 2 Leif 至遊戲內信箱，保管 7 天。發放仍在未來，不是請你現在領取的說明。",
+            "官方 11/27 賽事公告（STOVE 14653314）將決賽日訂於 11/28（週六）03:00 UTC，並列出 YouTube 直播（KR/EN/TW/JP）與場地 Lotte Cinema World Tower, 7F/10F。截至本次核對，官方 STOVE 尚未發布 2026 決賽結果公告。",
+            "沒有變動、目前仍進行中：Cecilia 與 Covert Service Covenant 提高掉率至 12/17 02:59 UTC（STOVE 14638143）；Emergency Mission! Catalyst Search 至 12/3 02:59 UTC（STOVE 14638258）；Daily Life of a Palace Maid 至各伺服器重置日 12 月 17 日、Party Lost and Found 至 2026 年 12 月 17 日 02:59 UTC（STOVE 14638262）；Dirge of the End: Rewind 至 2026 年 12 月 17 日 02:59 UTC（STOVE 14638347）；Call of Chaos 第 2 季至 12/10 02:59 UTC、寬限期至 12/17 02:59 UTC；Web Store 黑色星期五禮包 11/26 05:00 至 12/17 02:59 UTC（STOVE 14651599）。Foundry 成長郵件與 Steam 願望清單最晚 7 天保管窗口仍為已結束。",
+            "目前路徑：[[E7WC 決賽|/e7wc-2026-grand-final/]], [[卡池|/banners/]], [[活動路線|/quests/#event-routes]], [[領獎窗口|/quests/#claim-windows]]。"
+          ],
+          "STOVE 14650455 · 14653314 · 14640458 · 14571828 · 14638258 · 14638262 · 14638347 · 14638143 · 14651599"
+        ],
         [
           "2026-11-28 — 官方 E7WC 決賽賽程與轉播資訊",
           [
@@ -11533,7 +11566,7 @@ export const CONTENT = {
           null
         ]
       ],
-      "cont": "活頁日誌 — Last verified 2026-11-28, Asia/Shanghai。官方 STOVE／Steam 貼文改變日期或狀態時更新。",
+      "cont": "活頁日誌 — Last verified 2026-11-29, Asia/Shanghai。官方 STOVE／Steam 貼文改變日期或狀態時更新。",
       "img_alt": "Epic Seven Steam 截圖 — Steam CDN",
       "answer": "最新補丁：11/20（週五）補丁已完成，08:30–09:30 UTC（16:30–17:30 Asia/Shanghai）窗口已結束。最新：11/19 維護已完成。公告窗口為 03:00–10:00 UTC（11:00–18:00 Asia/Shanghai），實際於 09:30 UTC（17:30 Asia/Shanghai）提前結束。補償為遊戲內信箱 Leif ×6、保存 7 天；領取期已於 11/20 14:59 UTC（22:59 Asia/Shanghai）結束，是過去的紀錄，不是現在可領。Version 8.7 第 2 彈：2 Leif 更新郵件領取已於 11/21 10:30 UTC 結束；Bunny Girl Maid Cecilia & Covert Service 契約提高掉率 11/26 03:00 – 12/17 02:59 UTC（現已開放）；Call of Chaos 第 2 賽季維護後 – 12/10 02:59 UTC；7 名英雄平衡於維護後套用。3,000 天留言活動已於 11/18 14:59 UTC 結束（2 Leif 預定 11/20 發放，未公布時刻）；收胡蘿蔔已於 11/26 02:59 UTC 結束。Moro Mystic 與 Lucky Board 已於 11/19 02:59 UTC 結束，支線／Case Files 仍至 12/10 02:59 UTC。Last verified 2026-11-26, Asia/Shanghai。"
     },
@@ -11543,6 +11576,17 @@ export const CONTENT = {
       "h1": "อัปเดต — ฮีโร่และอีเวนต์",
       "lead": "ประกาศทางการใช้เวลา UTC (Asia/Shanghai คือ UTC+8) ใหม่สุดขึ้นก่อน เราสรุปโพสต์สาธารณะของ STOVE / Steam — ไม่ใช่การมิเรอร์แพตช์ทั้งหมด",
       "cards": [
+        [
+          "2026-11-29 — หน้าต่างคอมเมนต์เชียร์ E7WC จบแล้ว",
+          [
+            "ตรวจเมื่อ 29 พฤศจิกายน 2026, Asia/Shanghai โดยเปิดประกาศ STOVE ทางการในรอบนี้ Known Issues ยังใช้ชื่อ Edited on 11/23 09:10 UTC (STOVE 14640458) ประกาศอีเวนต์ Foundry ยังใช้ชื่อ Edited 11/24 06:03 UTC (STOVE 14571828) โพสต์ทางการ Dominiel ล่าสุดบนกระดานข่าวทั่วไปยังเป็น 14653314 ที่ลงเมื่อ 27 พ.ย. 2026 ข่าว Steam อ่านไม่ได้ในรอบนี้ (API HTTP 403) หน้านี้ไม่สร้างการแก้ไขหรือผู้ชนะ Grand Final เอง",
+            "อีเวนต์คอมเมนต์เชียร์ (STOVE 14650455) จบแล้วเมื่อ 11/28 (ส.) 09:00 UTC (17:00 Asia/Shanghai) การ์ดบันทึก 11/28 บันทึกไว้ถูกต้องว่าเช้าวันนั้นหน้าต่างยังเปิดอยู่ การ์ดนี้บันทึกการปิด ผู้มีสิทธิ์จะได้รับ 2 Leif ในกล่องจดหมายในเกมวันที่ 2026/12/4 (ศ.) เก็บ 7 วัน การส่งยังอยู่ข้างหน้า ไม่ใช่คำแนะนำให้กดรับตอนนี้",
+            "ประกาศแมตช์ทางการ 11/27 (STOVE 14653314) กำหนดวัน Grand Final เป็น 11/28 (ส.) 03:00 UTC พร้อมไลฟ์ YouTube (KR/EN/TW/JP) และสถานที่ Lotte Cinema World Tower, 7F/10F ณ การตรวจนี้ STOVE ทางการยังไม่มีประกาศผล Grand Final 2026",
+            "ไม่เปลี่ยนแปลงและยังดำเนินอยู่: Cecilia และ Covert Service Covenant Drop Rate Up ถึง 12/17 02:59 UTC (STOVE 14638143); Emergency Mission! Catalyst Search ถึง 12/3 02:59 UTC (STOVE 14638258); Daily Life of a Palace Maid ถึงรีเซ็ตแต่ละเซิร์ฟเวอร์ 17 ธ.ค. และ Party Lost and Found ถึง 17 ธ.ค. 2026, 02:59 UTC (STOVE 14638262); Dirge of the End: Rewind ถึง 17 ธ.ค. 2026, 02:59 UTC (STOVE 14638347); Call of Chaos ซีซัน 2 ถึง 12/10 02:59 UTC ช่วงผ่อนผันถึง 12/17 02:59 UTC; แพ็ก Black Friday บน Web Store 11/26 05:00 ถึง 12/17 02:59 UTC (STOVE 14651599) หน้าต่างเก็บ 7 วันล่าสุดของจดหมายเติบโต Foundry และวิชลิสต์ Steam ยังจบแล้ว",
+            "เส้นทางปัจจุบัน: [[E7WC Grand Final|/e7wc-2026-grand-final/]], [[แบนเนอร์|/banners/]], [[เส้นทางอีเวนต์|/quests/#event-routes]], [[หน้าต่างรับรางวัล|/quests/#claim-windows]]."
+          ],
+          "STOVE 14650455 · 14653314 · 14640458 · 14571828 · 14638258 · 14638262 · 14638347 · 14638143 · 14651599"
+        ],
         [
           "2026-11-28 — ข้อมูลแมตช์และถ่ายทอดสด E7WC Grand Final ทางการ",
           [
@@ -11696,7 +11740,7 @@ export const CONTENT = {
           null
         ]
       ],
-      "cont": "บันทึก live — Last verified 2026-11-28, Asia/Shanghai อัปเดตเมื่อโพสต์ STOVE/Steam ทางการเปลี่ยนวันที่หรือสถานะ",
+      "cont": "บันทึก live — Last verified 2026-11-29, Asia/Shanghai อัปเดตเมื่อโพสต์ STOVE/Steam ทางการเปลี่ยนวันที่หรือสถานะ",
       "img_alt": "ภาพหน้าจอร้านค้า Steam ของ Epic Seven — อ้างอิงจาก Steam CDN",
       "answer": "แพตช์ล่าสุด: แพตช์ 11/20 (ศ.) เสร็จสิ้นแล้ว ช่วง 08:30–09:30 UTC (16:30–17:30 Asia/Shanghai) สิ้นสุดแล้ว ล่าสุด: ปิดปรับปรุง 11/19 เสร็จสิ้นแล้ว ประกาศช่วง 03:00–10:00 UTC (11:00–18:00 Asia/Shanghai) และจบก่อนกำหนด 09:30 UTC (17:30 Asia/Shanghai). ค่าชดเชยคือ Leif ×6 เข้ากล่องจดหมายในเกม เก็บ 7 วัน; ช่วงรับสิ้นสุด 11/20 14:59 UTC (22:59 Asia/Shanghai) จึงเป็นอดีต ไม่ใช่คำแนะนำให้รับตอนนี้. Version 8.7 ครั้งที่ 2: รับ 2 Leif จากอีเมลอัปเดตสิ้นสุด 11/21 10:30 UTC; Bunny Girl Maid Cecilia & Covert Service เพิ่มอัตรา 11/26 03:00 – 12/17 02:59 UTC (เปิดแล้ว); Call of Chaos ซีซัน 2 หลังปิดปรับปรุง – 12/10 02:59 UTC; ปรับสมดุล 7 ฮีโร่หลังปิดปรับปรุง. อีเวนต์คอมเมนต์ 3,000 วันสิ้นสุด 11/18 14:59 UTC (2 Leif กำหนด 11/20 ไม่ระบุเวลา); เก็บแครอทสิ้นสุด 11/26 02:59 UTC. Moro Mystic และ Lucky Board สิ้นสุด 11/19 02:59 UTC; ไซด์สตอรี่/Case Files ถึง 12/10 02:59 UTC. Last verified 2026-11-26, Asia/Shanghai."
     },
