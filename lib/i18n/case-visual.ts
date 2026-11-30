@@ -29,7 +29,7 @@ export const CASE_VISUAL_COPY: Record<'en' | 'ko' | 'zh-tw' | 'th', {
   troubleVisual: [[string, string], [string, string], [string, string]];
 }> = {
   en: {
-    answerBefore: "Trusty Sidekick Alencia's Case Files: open Lobby → ",
+    answerBefore: "Epic Seven Case Files guide: open Lobby → ",
     answerAfter: ' → Case Files. Check your case number, collect all 10 clues and complete both O/X categories before accusing. Choose a case below; answers stay hidden until you open them.',
     windowEnd: 'Case Files and the side story end 10 December 2026, 10:59 Asia/Shanghai (02:59 UTC).',
     windowBannerAfter: ' ended 19 November. Check the in-game timer before spending.',
