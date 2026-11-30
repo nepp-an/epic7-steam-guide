@@ -30,7 +30,7 @@ export const CASE_VISUAL_COPY: Record<'en' | 'ko' | 'zh-tw' | 'th', {
 }> = {
   en: {
     answerBefore: "Epic Seven Case Files guide: open Lobby → ",
-    answerAfter: ' → Case Files. Check your case number, collect all 10 clues and complete both O/X categories before accusing. Choose a case below; answers stay hidden until you open them.',
+    answerAfter: ' → Case Files. Check your case number, collect all 10 clues and complete both O/X categories before accusing. Case 1–3 clue tables and reported culprits are in the sections below.',
     windowEnd: 'Case Files and the side story end 10 December 2026, 10:59 Asia/Shanghai (02:59 UTC).',
     windowBannerAfter: ' ended 19 November. Check the in-game timer before spending.',
     bannerDates: 'The separate Lucky Board and Moro Mystic banner',
