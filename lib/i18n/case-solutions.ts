@@ -1,8 +1,8 @@
 // Official rules and explicitly attributed community reports; no claim of in-game testing.
 export const CASE_TASK_COPY = {
   "en": {
-    "h1": "Epic Seven Case Files — Trusty Sidekick Alencia, Cases 1, 2 & 3",
-    "answer": "Open Lobby → Secret Rabbit♥Hole → Case Files. Check your case number, collect all 10 clues and complete both O/X categories before accusing. Choose a case below; answers stay hidden until you open them.",
+    "h1": "Epic Seven Case Files Guide — Trusty Sidekick Alencia, Cases 1, 2 & 3",
+    "answer": "Epic Seven Case Files guide: open Lobby → Secret Rabbit♥Hole → Case Files. Check your case number, collect all 10 clues and complete both O/X categories before accusing. Choose a case below; answers stay hidden until you open them.",
     "nav": "Choose your case",
     "brief": "How to enter, when it ends, and a spoiler note",
     "case": "Case",

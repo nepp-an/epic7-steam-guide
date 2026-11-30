@@ -3,10 +3,10 @@ import type { Locale } from '@/lib/site';
 export const CONTENT = {
   "/": {
     "en": {
-      "title": "Epic Seven Steam Guide | Transfer, Foundry & Download Hub",
-      "meta": "Epic Seven Steam guide hub: choose STOVE→Steam transfer to keep progress, the Foundry calendar, or the official download (app 5019180). FAQ + fixes. Unofficial.",
-      "h1": "Epic Seven on Steam — player guide",
-      "hero": "Steam store entry, STOVE↔Steam account transfer, Foundry calendar through 12/31, Secret Rabbit♥Hole, banners, and troubleshooting. Independent guide on epicsevensteam.com.",
+      "title": "Epic Seven Steam Player Guide — Transfer, Foundry, Download",
+      "meta": "Unofficial Epic Seven Steam player guide: transfer your STOVE account to keep progress, use the Foundry calendar, or download the official PC client (app 5019180).",
+      "h1": "Epic Seven Steam player guide — transfer, Foundry, download",
+      "hero": "Independent Steam player guide: STOVE to Steam transfer to keep progress, Foundry calendar through 12/31, Secret Rabbit Hole, banners, and troubleshooting. Not the official store.",
       "cta_store": "Official Steam store →",
       "cta_dl": "Download checklist",
       "cta_tr": "Transfer steps",
@@ -2135,9 +2135,9 @@ export const CONTENT = {
   },
   "/download/": {
     "en": {
-      "title": "Download Epic Seven on Steam | Official Store | E7",
-      "meta": "Epic Seven Steam download — official Steam store app 5019180 only. Pre-install transfer checklist, demo vs full, UNCHEATER notes. Unofficial guide.",
-      "h1": "Download Epic Seven on Steam",
+      "title": "Epic Seven PC Client Download — Official Steam Store Link",
+      "meta": "Download the official Epic Seven PC client from Steam (app 5019180). Pre-install transfer checklist, demo versus full client, and UNCHEATER notes. No installers hosted here.",
+      "h1": "Download the Epic Seven PC client on Steam",
       "hub_blurb": "Official Steam store app 5019180 — transfer-first and demo-vs-full check.",
       "lead": "Use only the official Steam store for any Epic Seven Steam download. This site does not host installers, cracks, or gray codes.",
       "cta": "Open official Steam store — Epic Seven (app 5019180)",
@@ -2947,9 +2947,9 @@ export const CONTENT = {
   },
   "/demo-delete-warning/": {
     "en": {
-      "title": "Epic Seven demo wipe: don't delete",
-      "meta": "Warning: Epic Seven Steam demo in-game deletion after Steam login transfer can wipe original-server progress. Cite STOVE.",
-      "h1": "Epic Seven Steam demo: delete after transfer can wipe progress",
+      "title": "Don't Delete Epic Seven After Steam Transfer — Progress Wipe",
+      "meta": "After an Epic Seven Steam transfer, do not use in-game account deletion on the demo — STOVE precaution says that can wipe original-server progress.",
+      "h1": "Don't delete Epic Seven after Steam transfer — it can wipe progress",
       "warn_title": "Official precaution (paraphrased):",
       "warn": "If you transferred your existing Epic Seven login to Steam Login, then used in-game account deletion in the Steam demo, all account data — including progress on the original server — can be deleted.",
       "do_h2": "What to do",
@@ -3685,9 +3685,9 @@ export const CONTENT = {
   },
   "/steam-transfer/": {
     "en": {
-      "title": "How to Link Epic Seven STOVE to Steam and Keep Progress",
-      "meta": "Link or transfer your Epic Seven STOVE account to Steam and keep your progress. Convert on STOVE first, or Steam may start a new empty save.",
-      "h1": "How to link Epic Seven STOVE to Steam and keep progress",
+      "title": "Epic Seven Steam Transfer — Link STOVE and Keep Progress",
+      "meta": "How to link or transfer your Epic Seven STOVE account to Steam and keep your progress. Convert on STOVE first, or Steam may start a new empty save.",
+      "h1": "Epic Seven Steam Transfer — Link STOVE and Keep Progress",
       "goal": "To keep your existing roster, convert the STOVE login to Steam Simple Login before you start a new Steam session. The steps below follow the public STOVE FAQ; use the live STOVE screens if the wording differs.",
       "diagram": [
         "Mobile / STOVE PC account",
@@ -3760,7 +3760,7 @@ export const CONTENT = {
         "Related after Epic Seven Steam transfer: demo warning, Steam notes, FAQ hub, and the download checklist."
       ],
       "src_h2": "Official sources",
-      "answer": "Epic Seven Steam transfer keeps progress by converting STOVE email/SNS to Steam Simple Login. Wrong-bind: do not delete the temporary Steam-linked STOVE account. Log in to STOVE with that Steam account (register via Steam login first if needed), open [My Profile Icon > Account Information] → Convert, convert the temporary account to a non-Steam login, then convert the original email/SNS account to Steam. Demo wipe can erase legacy progress after conversion. Transfer ≠ Foundry; Foundry is a separate server — see the [[Foundry server guide|/foundry/]].",
+      "answer": "Epic Seven Steam transfer keeps progress when you link your STOVE account by converting email/SNS to Steam Simple Login. Wrong-bind: do not delete the temporary Steam-linked STOVE account. Log in to STOVE with that Steam account (register via Steam login first if needed), open [My Profile Icon > Account Information] → Convert, convert the temporary account to a non-Steam login, then convert the original email/SNS account to Steam. Demo wipe can erase legacy progress after conversion. Transfer is not Foundry; Foundry is a separate server — see the [[Foundry server guide|/foundry/]].",
       "img_alt": "Self-drawn STOVE to Steam transfer steps diagram",
       "faq_h2": "Transfer FAQ",
       "faqs": [
@@ -5296,15 +5296,15 @@ export const CONTENT = {
   },
   "/faq/": {
     "en": {
-      "title": "Epic Seven Steam FAQ: Wrong Account, Demo Delete, Foundry",
-      "meta": "Answers for Epic Seven on Steam: a wrong STOVE bind, what not to delete after transfer, and why Foundry is not a transfer.",
-      "h1": "Epic Seven Steam FAQ & troubleshooting",
+      "title": "Epic Seven Steam FAQ — Transfer, Wrong Bind, and Demo Wipe",
+      "meta": "Epic Seven Steam FAQ: how to transfer a STOVE account, fix a wrong bind, avoid a demo wipe, and why Foundry is not a transfer. Independent answers citing STOVE.",
+      "h1": "Epic Seven Steam FAQ — Transfer, Bind, and Demo Wipe",
       "answer": "Start with account problems: a wrong bind usually means Steam made an empty Heir — do not delete it. Log in to STOVE with that Steam account, open [My Profile Icon > Account Information] → Convert the temporary account to a non-Steam login, then convert the original with the [[transfer guide|/steam-transfer/]]. If the Transfer button is still blocked or support is needed, use official STOVE customer service. The [[Case Files|/case-files/]] page covers the Secret Rabbit♥Hole event’s case deduction mini-game — it is not an account-recovery case archive. Demo in-game delete after conversion can wipe legacy progress — read the [[demo warning|/demo-delete-warning/]]. Foundry is a separate server, not a transfer — see the [[Foundry server guide|/foundry/]].",
       "img_alt": "Unofficial FAQ flowchart: wrong bind, convert the temporary account to a non-Steam login, then convert the original",
       "lead": "Use this Epic Seven Steam FAQ alongside the homepage cards. Trust STOVE screens over any third-party script.",
       "faqs": [
         [
-          "What does this Epic Seven Steam FAQ cover — and why a new Heir?",
+          "How do I fix a wrong Steam bind or a new empty Heir?",
           "This page covers transfer, Foundry, and launch issues. Steam transfer keeps progress via STOVE→Steam Simple Login. A brand-new Heir usually means Steam created an empty linked STOVE login — do not delete it. Log in to STOVE with that Steam account, open [My Profile Icon > Account Information] → Convert the temporary account to a non-Steam login, then convert the original (see [[transfer guide|/steam-transfer/]]). Foundry is a separate new server, not an account transfer ([[Foundry server guide|/foundry/#server-guide]]). Demo wipe after conversion can erase legacy progress ([[demo warning|/demo-delete-warning/]]). The [[Case Files|/case-files/]] page is the Secret Rabbit♥Hole event’s deduction mini-game, not an account-recovery archive."
         ],
         [
@@ -6902,7 +6902,7 @@ export const CONTENT = {
     "en": {
       "title": "Epic Seven Foundry Server Guide — Schedule, Buffs and Luna",
       "meta": "What is the Epic Seven Foundry server? Schedule, growth buffs, Guild War, Rank 70 Luna, World Arena after 10 December 2026, and why Foundry codes are not coupons.",
-      "h1": "Epic Seven Foundry server guide — schedule, buffs and rewards",
+      "h1": "Epic Seven Foundry server guide — schedule, buffs and Luna",
       "lead": "Draft Arena is temporarily replaced by The Call of Chaos during Season 2 and its grace period, ending 17 Dec, 02:59 UTC. World Arena is scheduled after the 10 Dec maintenance.",
       "as_of": "Schedule review: 23 November 2026, Asia/Shanghai. The Guild War status below describes official dates, not a live record of your guild’s match or reward delivery.",
       "unlock_h2": "Content unlock calendar",
@@ -7079,7 +7079,7 @@ export const CONTENT = {
       "side_h2": "Side story",
       "side": "Deep dive: Secret Rabbit♥Hole (Case Files, Lucky Board, lobby pack).",
       "src_h2": "Sources",
-      "answer": "New Foundry character: claim daily summons, check time-limited mail, then work toward Rank 70. Existing roster: use the transfer guide instead; changing login does not change servers.",
+      "answer": "The Epic Seven Foundry server is a new server with its own schedule, growth buffs, Guild War, and Rank 70 Luna path through 31 December 2026. World Arena is scheduled after the 10 December maintenance. A new Foundry character should claim daily summons and time-limited mail, then work toward Rank 70; login transfer does not move a legacy Heir onto Foundry.",
       "img_alt": "Self-drawn Foundry calendar visual covering launch buffs, Rabbit Hole, Guild War, and World Arena",
       "img_ss_alt": "Official Steam screenshot illustrating Epic Seven presentation — Steam CDN",
       "faq_h2": "Foundry FAQ",
@@ -10123,9 +10123,9 @@ export const CONTENT = {
   "/secret-rabbit-hole/": {
     "en": {
       "title": "Secret Rabbit Hole — Epic Seven Side Story & Case Files",
-      "meta": "Epic Seven Secret Rabbit Hole side story: Alencia Case Files, Lucky Board, and the lobby pack. Independent overview citing official STOVE.",
-      "h1": "Secret Rabbit♥Hole",
-      "lead": "Special side story with the Steam / Foundry launch window. Enter via lobby Secret Rabbit♥Hole icon. Summaries cite STOVE — schedules can change in-game.",
+      "meta": "Epic Seven Secret Rabbit Hole side story and Alencia Case Files run through 10 December 2026. The Lucky Board and Moro Mystic banner ended 19 November. Independent, citing STOVE.",
+      "h1": "Epic Seven Secret Rabbit Hole — Side Story and Case Files",
+      "lead": "Epic Seven Secret Rabbit Hole is the side-story hub. Enter via the lobby icon. Case Files and the side story run through 10 December 2026, 02:59 UTC; the Lucky Board ended 19 November. Summaries cite STOVE — timers can change in-game.",
       "deadline_h2": "Lucky Board / Moro — ended 2026-11-19 02:59 UTC",
       "deadline_text": "The Daily Investigation / Lucky Board and the parallel Bunny Girl Great Detective Moro Mystic banner both ended at 2026-11-19 02:59 UTC; the wishlist mail is about 11/19 03:00 UTC. The Secret Rabbit♥Hole side story and Case Files still run to 2026-12-10 02:59 UTC — that end date is unchanged. Board tickets and Leif milestones can no longer be earned, and missed days cannot be recovered. Confirm details in-game and on STOVE; Case Files answers are not published here. Equipment note: STOVE’s 10/29 Known Issues notice (added 11/9 06:08 UTC) says stat increases on Equipment rewarded from this Side Story were lower than before; Heirs who obtained it before the fix will receive the corrected Equipment as an additional reward. No item name or delivery time was published. See [[maintenance|/maintenance/]] and the [[official notice|https://page.onstove.com/epicSeven/global/view/14608118]].",
       "glance_h2": "At a glance",
@@ -10594,9 +10594,9 @@ export const CONTENT = {
   },
   "/banners/": {
     "en": {
-      "title": "Epic Seven Current Banner: Bunny Girl Maid Cecilia | Steam",
-      "meta": "Current Epic Seven pickup: Bunny Girl Maid Cecilia and Covert Service, through 17 December 2026, plus recent banner windows. Confirm dates on official STOVE.",
-      "h1": "Epic Seven current banner — Bunny Girl Maid Cecilia",
+      "title": "Epic Seven Banner Schedule — Current Cecilia Pickup",
+      "meta": "Epic Seven banner schedule: current pickup is Bunny Girl Maid Cecilia and Covert Service, through 17 December 2026, plus recent windows. Confirm dates on official STOVE.",
+      "h1": "Epic Seven banner schedule — current pickup, Bunny Maid Cecilia",
       "lead": "Official notices use UTC; Asia/Shanghai is UTC+8. Current: Bunny Girl Maid Cecilia & Covert Service, 11/26 03:00 – 12/17 02:59 UTC. Ended: Bunny Girl Mafia Yufine, 11/5 03:00 – 11/26 02:59 UTC. The official 11/19 post publishes Cecilia’s guaranteed-summon and 1% featured-rate rules; for ended or other banners, use the in-client banner for cost, rates, and pity. Then the Foundry launch baseline. We do not sell bookmarks or gray codes.",
       "pickup_kicker": "Ended pickup · closed 26 Nov 2026, 02:59 UTC",
       "pickup_h2": "Bunny Girl Mafia Yufine",
@@ -10931,9 +10931,9 @@ export const CONTENT = {
   },
   "/updates/": {
     "en": {
-      "title": "Epic Seven Patch Notes and Known Issues | Steam",
-      "meta": "Epic Seven patch notes and known issues for Steam and Foundry, from official STOVE posts: what changed, and which issues are still listed as open.",
-      "h1": "Epic Seven Patch Notes and Known Issues",
+      "title": "Epic Seven Patch Notes — Version 8.7 and Known Issues",
+      "meta": "Official Epic Seven patch notes for Version 8.7: the 11/19 update, the completed 11/20 patch, hero balance changes, and known issues still listed as open on STOVE.",
+      "h1": "Epic Seven Patch Notes — Version 8.7 and Known Issues",
       "lead": "These Epic Seven patch notes are listed newest first. Official notices use UTC; Asia/Shanghai is UTC+8 (02:59 UTC is 10:59, and 03:00 UTC is 11:00). Maintenance windows, known issues and patch history also live on [[the maintenance log|/maintenance/]]. We summarize public STOVE / Steam posts — not a full official patch mirror.",
       "cards": [
         [
@@ -12338,9 +12338,9 @@ export const CONTENT = {
   "/maintenance/": {
     "en": {
       "title": "Epic Seven Maintenance Time — Steam & Foundry Schedule",
-      "meta": "Epic Seven maintenance time for Steam and Foundry: current window, and where to confirm official STOVE and Steam notices. Patch notes are on the updates page.",
-      "h1": "Epic Seven maintenance time — Steam & Foundry",
-      "lead": "Track weekly patches affecting Steam clients, Foundry unlocks, and launch caveats (e.g. Japanese VO delay).",
+      "meta": "Epic Seven maintenance time: the latest official Steam and Foundry windows (11/19 and the 11/20 patch) have ended. Confirm any new notice on STOVE; patch notes are on the updates page.",
+      "h1": "Epic Seven maintenance time — Steam and Foundry schedule",
+      "lead": "No new official maintenance window is posted after the completed 11/20 (Fri) patch. Use this log for the latest Steam and Foundry windows, and confirm any new notice on STOVE.",
       "cards": [
         
         [
@@ -16359,10 +16359,10 @@ export const CONTENT = {
   "/quests/": {
     "en": {
       "title": "Epic Seven Foundry Quests and Events — Current Deadlines",
-      "meta": "Epic Seven Foundry quests and current events: daily summons, Catalyst Search, Dirge Rewind, Daily Life of a Palace Maid, and Case Files. Also covers what differs from a transferred legacy account.",
-      "h1": "Epic Seven Foundry Quests — Daily Tasks and Current Events",
+      "meta": "Current Epic Seven Foundry quest and event deadlines — Catalyst Search, Dirge Rewind, Palace Maid, and Case Files — and how they differ on a transferred legacy account.",
+      "h1": "Epic Seven Foundry Quests — Current Events and Deadlines",
       "lead": "Foundry quests follow a Steam-era rhythm: story unlocks, daily and weekly loops, and launch-window event hubs. Use the in-game clock and STOVE notices for timers, not this page. Foundry characters track quests separately from legacy Heirs.",
-      "answer": "Start with expiring claims, then daily summons and case clues. Use this five-task checklist to plan the current Foundry window; it is not a full list of every in-game daily.",
+      "answer": "Current Foundry event deadlines: Emergency Mission! Catalyst Search through 3 December 2026, 02:59 UTC; Case Files through 10 December, 02:59 UTC; Dirge of the End: Rewind and Daily Life of a Palace Maid through 17 December, 02:59 UTC. Start with expiring claims, then daily summons and case clues.",
       "img_alt": "Self-drawn quest rhythm diagram: main, daily, weekly, events",
       "img_ss_alt": "Official Steam screenshot of Epic Seven world presentation — Steam CDN",
       "main_h2": "Main story",
@@ -17247,8 +17247,8 @@ export const CONTENT = {
     "en": {
       "title": "Epic Seven Case Files Guide — Alencia Cases 1, 2 & 3",
       "meta": "Guide to Epic Seven Case Files in Secret Rabbit Hole: Trusty Sidekick Alencia, Cases 1–3, how to collect the 10 clues, and the 10 December 2026 deadline.",
-      "h1": "Epic Seven Case Files — Trusty Sidekick Alencia, Cases 1, 2 & 3",
-      "answer": "Trusty Sidekick Alencia's Case Files: open Lobby → Secret Rabbit Hole → Case Files. Check your case number, collect all 10 clues and complete both O/X categories before accusing. Choose a case below; answers stay hidden until you open them.",
+      "h1": "Epic Seven Case Files Guide — Trusty Sidekick Alencia, Cases 1, 2 & 3",
+      "answer": "Epic Seven Case Files guide: open Lobby → Secret Rabbit Hole → Case Files. Check your case number, collect all 10 clues and complete both O/X categories before accusing. Choose a case below; answers stay hidden until you open them.",
       "paras": [
         "Case Files and the side story end 10 December 2026, 10:59 Asia/Shanghai (02:59 UTC). The separate Lucky Board and Moro Mystic banner ended 19 November. Check the in-game timer before spending.",
         "Official STOVE explains the rules, not the culprit answer key. Community sources are linked inside each spoiler. Source review: 23 November 2026; not a claim of in-game completion."

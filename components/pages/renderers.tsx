@@ -628,6 +628,7 @@ export function HomeView({ locale }: { locale: Locale }) {
   const isPl = locale === 'pl';
   return (
     <PageShell locale={locale} path="/">
+      <WebPageJsonLd name={c.h1} description={c.meta} path="/" locale={locale} />
       <FaqJsonLd faqs={c.faqs} />
       <section className="hero">
         <h1>{c.h1}</h1>
@@ -893,6 +894,7 @@ export function DownloadView({ locale }: { locale: Locale }) {
   const faqs = c.faqs.map(([q, a]) => [q, faqPlain(a)] as const);
   return (
     <PageShell locale={locale} path="/download/">
+      <WebPageJsonLd name={c.h1} description={c.meta} path="/download/" locale={locale} />
       <FaqJsonLd faqs={faqs} />
       <h1>{c.h1}</h1>
       <IndepNotice locale={locale} compact />
@@ -1001,6 +1003,7 @@ export function TransferView({ locale }: { locale: Locale }) {
   const faqs = c.faqs.map(([q, a]) => [q, faqPlain(a)] as const);
   return (
     <PageShell locale={locale} path="/steam-transfer/">
+      <WebPageJsonLd name={c.h1} description={c.meta} path="/steam-transfer/" locale={locale} />
       <FaqJsonLd faqs={faqs} />
       <h1>{c.h1}</h1>
       <IndepNotice locale={locale} compact />
@@ -1207,6 +1210,7 @@ export function DemoView({ locale }: { locale: Locale }) {
   const c = CONTENT['/demo-delete-warning/'][locale];
   return (
     <PageShell locale={locale} path="/demo-delete-warning/">
+      <WebPageJsonLd name={c.h1} description={c.meta} path="/demo-delete-warning/" locale={locale} />
       <FaqJsonLd faqs={c.faqs} />
       <h1>{c.h1}</h1>
       <IndepNotice locale={locale} compact />
@@ -1297,6 +1301,7 @@ export function FaqView({ locale }: { locale: Locale }) {
   };
   return (
     <PageShell locale={locale} path="/faq/">
+      <WebPageJsonLd name={c.h1} description={c.meta} path="/faq/" locale={locale} />
       <script
         type="application/ld+json"
         dangerouslySetInnerHTML={{ __html: JSON.stringify(faqJsonLd) }}
@@ -1542,6 +1547,7 @@ export function FoundryView({ locale }: { locale: Locale }) {
   const faqs = c.faqs.map(([q, a]) => [q, faqPlain(a)] as const);
   return (
     <PageShell locale={locale} path="/foundry/">
+      <WebPageJsonLd name={c.h1} description={c.meta} path="/foundry/" locale={locale} />
       <FaqJsonLd faqs={faqs} />
       <h1>{c.h1}</h1>
       <IndepNotice locale={locale} compact />
@@ -1809,8 +1815,22 @@ export function RabbitView({ locale }: { locale: Locale }) {
   const c = CONTENT['/secret-rabbit-hole/'][locale];
   return (
     <PageShell locale={locale} path="/secret-rabbit-hole/">
+      <WebPageJsonLd
+        name={c.h1}
+        description={c.meta}
+        path="/secret-rabbit-hole/"
+        locale={locale}
+      />
       <h1>{c.h1}</h1>
       <IndepNotice locale={locale} compact />
+      {locale === 'en' ? (
+        <p className="quick-answer">
+          <strong>In short. </strong>
+          Epic Seven Secret Rabbit Hole is the side-story hub: Alencia Case
+          Files and the side story run through 10 December 2026, 02:59 UTC.
+          The Lucky Board and Moro Mystic banner ended 19 November.
+        </p>
+      ) : null}
       {locale === 'en' ? (
         <p className="answer">
           <strong>Case Files:</strong>{' '}
@@ -2070,6 +2090,7 @@ export function MaintenanceView({ locale }: { locale: Locale }) {
   const c = CONTENT['/maintenance/'][locale];
   return (
     <PageShell locale={locale} path="/maintenance/">
+      <WebPageJsonLd name={c.h1} description={c.meta} path="/maintenance/" locale={locale} />
       <h1>{c.h1}</h1>
       <IndepNotice locale={locale} compact />
       <QuickAnswer text={c.answer} locale={locale} rich />
@@ -2484,6 +2505,7 @@ export function QuestsView({ locale }: { locale: Locale }) {
   ];
   return (
     <PageShell locale={locale} path="/quests/">
+      <WebPageJsonLd name={c.h1} description={c.meta} path="/quests/" locale={locale} />
       <FaqJsonLd faqs={c.faqs} />
       <h1>{c.h1}</h1>
       <IndepNotice locale={locale} compact />

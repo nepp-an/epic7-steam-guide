@@ -7,10 +7,10 @@ import { SiteFig } from '@/components/SiteFig';
 import { BRAND, OFFICIAL, SITE_ORIGIN, absoluteUrl, pageMetadata } from '@/lib/site';
 
 const PATH = '/e7wc-2026-grand-final/';
-const TITLE = 'E7WC 2026 Grand Final Time & Cheer Comment Event';
-const H1 = 'E7WC 2026 Grand Final and cheer comment event';
+const TITLE = 'E7WC 2026 Grand Final Schedule — Watch Links, 4 Dec Rewards';
+const H1 = 'E7WC 2026 Grand Final schedule, watch links, and cheer rewards';
 const DESCRIPTION =
-  'E7WC 2026 Grand Final: 28 Nov 2026, 03:00 UTC. Official 11/27 notice lists YouTube livestreams (KR/EN/TW/JP). The cheer comment event ended 28 Nov 2026, 09:00 UTC. Eligible participants receive 2 Leif in the in-game mailbox on 4 Dec, stored for 7 days. Independent guide — verify on STOVE.';
+  'E7WC 2026 Grand Final day was 28 Nov 2026, 03:00 UTC, with official YouTube livestreams (KR/EN/TW/JP). The cheer comment event ended 28 Nov 2026, 09:00 UTC. Eligible participants receive 2 Leif in the in-game mailbox on 4 Dec, stored for 7 days. Independent guide — verify on STOVE.';
 
 export const metadata: Metadata = pageMetadata({
   title: TITLE,

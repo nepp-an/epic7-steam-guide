@@ -8,9 +8,9 @@ import { HERO_BUILDS } from '@/lib/hero-builds';
 import { BRAND, SITE_ORIGIN, absoluteUrl, pageMetadata } from '@/lib/site';
 
 const PATH = '/hero-builds/';
-const TITLE = 'Epic Seven Hero Builds — Starter & Hunt Library (Unofficial)';
+const TITLE = 'Epic Seven Builds Guide — Starter and Hunt Hero Notes';
 const DESCRIPTION =
-  'Unofficial Epic Seven hero builds and character build notes for starter and hunt units. Sourced library, not Smilegate official.';
+  'Unofficial Epic Seven builds guide with sourced starter and hunt hero notes. Character fields stay blank without a source. Not a Smilegate official list and not a full-roster tier table.';
 
 const FAQS = [
   [
@@ -91,7 +91,7 @@ export default function Page() {
       />
       <FaqJsonLd faqs={FAQS} />
 
-      <h1>Epic Seven hero builds</h1>
+      <h1>Epic Seven builds — starter and hunt guides</h1>
       <IndepNotice locale="en" compact />
       <p className="last-verified">
         Sources checked <time dateTime="2026-11-26">2026-11-26</time> (Asia/Shanghai).
