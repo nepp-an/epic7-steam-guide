@@ -5,7 +5,7 @@ import { pageMetadata } from '@/lib/site';
 export const metadata: Metadata = pageMetadata({
   title: 'Epic Seven Tier List Resources — PvE, RTA & Guild War',
   description:
-    'Compare Epic Seven tier-list sources by mode: PvE, RTA and Guild War. Source dates, methods, limits and direct links, checked 2026-11-10. Guild War full board not verified; no invented letter grades.',
+    'Compare Epic Seven tier-list sources by mode: PvE, RTA and Guild War, with source dates, methods, limits and direct links. This page does not invent letter grades, and the Guild War full board is not verified.',
   path: '/tier-list/',
   locale: 'en',
   absoluteTitle: true,

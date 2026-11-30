@@ -3686,7 +3686,7 @@ export const CONTENT = {
   "/steam-transfer/": {
     "en": {
       "title": "How to Link Epic Seven STOVE to Steam and Keep Progress",
-      "meta": "How to link your Epic Seven STOVE account to Steam and keep progress. Convert on STOVE first, or Steam may start a new empty save.",
+      "meta": "Link or transfer your Epic Seven STOVE account to Steam and keep your progress. Convert on STOVE first, or Steam may start a new empty save.",
       "h1": "How to link Epic Seven STOVE to Steam and keep progress",
       "goal": "To keep your existing roster, convert the STOVE login to Steam Simple Login before you start a new Steam session. The steps below follow the public STOVE FAQ; use the live STOVE screens if the wording differs.",
       "diagram": [
@@ -6900,9 +6900,9 @@ export const CONTENT = {
   },
   "/foundry/": {
     "en": {
-      "title": "Epic Seven Foundry Server Guide: Calendar & Guild War | E7",
-      "meta": "Foundry server guide for Epic Seven: calendar, unlocks, Guild War, and World Arena after the 10 December 2026 maintenance. Foundry codes are not coupons.",
-      "h1": "Foundry server guide — schedule & rewards",
+      "title": "Epic Seven Foundry Server Guide — Schedule, Buffs and Luna",
+      "meta": "What is the Epic Seven Foundry server? Schedule, growth buffs, Guild War, Rank 70 Luna, World Arena after 10 December 2026, and why Foundry codes are not coupons.",
+      "h1": "Epic Seven Foundry server guide — schedule, buffs and rewards",
       "lead": "Draft Arena is temporarily replaced by The Call of Chaos during Season 2 and its grace period, ending 17 Dec, 02:59 UTC. World Arena is scheduled after the 10 Dec maintenance.",
       "as_of": "Schedule review: 23 November 2026, Asia/Shanghai. The Guild War status below describes official dates, not a live record of your guild’s match or reward delivery.",
       "unlock_h2": "Content unlock calendar",
@@ -16358,9 +16358,9 @@ export const CONTENT = {
   },
   "/quests/": {
     "en": {
-      "title": "Epic Seven Foundry Quests vs Legacy — Daily/Weekly Guide",
-      "meta": "A Foundry quests guide for Epic Seven: daily and weekly resets, Foundry-only missions, and what stays different from a transferred legacy account.",
-      "h1": "Epic Seven Foundry Quests — Daily and Weekly",
+      "title": "Epic Seven Foundry Quests and Events — Current Deadlines",
+      "meta": "Epic Seven Foundry quests and current events: daily summons, Catalyst Search, Dirge Rewind, Daily Life of a Palace Maid, and Case Files. Also covers what differs from a transferred legacy account.",
+      "h1": "Epic Seven Foundry Quests — Daily Tasks and Current Events",
       "lead": "Foundry quests follow a Steam-era rhythm: story unlocks, daily and weekly loops, and launch-window event hubs. Use the in-game clock and STOVE notices for timers, not this page. Foundry characters track quests separately from legacy Heirs.",
       "answer": "Start with expiring claims, then daily summons and case clues. Use this five-task checklist to plan the current Foundry window; it is not a full list of every in-game daily.",
       "img_alt": "Self-drawn quest rhythm diagram: main, daily, weekly, events",
@@ -17245,9 +17245,9 @@ export const CONTENT = {
   },
   "/case-files/": {
     "en": {
-      "title": "Trusty Sidekick Alencia's Case Files | Epic Seven",
-      "meta": "Walk through Trusty Sidekick Alencia's Case Files in Secret Rabbit Hole, including Cases 1–3 and the 10 December 2026 deadline.",
-      "h1": "Trusty Sidekick Alencia's Case Files — Cases 1, 2 & 3",
+      "title": "Epic Seven Case Files Guide — Alencia Cases 1, 2 & 3",
+      "meta": "Guide to Epic Seven Case Files in Secret Rabbit Hole: Trusty Sidekick Alencia, Cases 1–3, how to collect the 10 clues, and the 10 December 2026 deadline.",
+      "h1": "Epic Seven Case Files — Trusty Sidekick Alencia, Cases 1, 2 & 3",
       "answer": "Trusty Sidekick Alencia's Case Files: open Lobby → Secret Rabbit Hole → Case Files. Check your case number, collect all 10 clues and complete both O/X categories before accusing. Choose a case below; answers stay hidden until you open them.",
       "paras": [
         "Case Files and the side story end 10 December 2026, 10:59 Asia/Shanghai (02:59 UTC). The separate Lucky Board and Moro Mystic banner ended 19 November. Check the in-game timer before spending.",
