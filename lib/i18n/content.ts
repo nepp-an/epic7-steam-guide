@@ -85,23 +85,23 @@ export const CONTENT = {
       "rows": [
         [
           "Steam launch + Foundry open",
-          "2026-10-29 after maintenance"
+          "Opened after the 29 October 2026 maintenance."
         ],
         [
           "Draft Arena (Foundry)",
-          "2026-10-29 after maintenance"
+          "Opened after the 29 October 2026 maintenance; currently replaced by Call of Chaos Season 2."
         ],
         [
           "Guild War (Foundry)",
-          "Intro 2026-11-19 after maintenance; Form Defense Team 2026-11-21 03:00 UTC; Matchmaking 2026-11-23 03:00 UTC"
+          "Introduced 19 November 2026; defense setup 21 November; official matchmaking start 23 November. Confirm your guild in-game."
         ],
         [
           "World Arena (Foundry)",
-          "2026-12-10 after maintenance (official notices used both KST and UTC)"
+          "Scheduled after the 10 December 2026 maintenance."
         ],
         [
           "Starter buffs / many Foundry events",
-          "Through ~2026-12-31 02:59 UTC"
+          "Posted through 31 December 2026. Verify on STOVE."
         ]
       ],
       "foundry_p": "Highlights: growth buffs, daily free Covenant summons (up to 1,260), Rank 70 Luna join, login gifts. Full Foundry server guide breakdown on the Foundry page.",
@@ -231,7 +231,7 @@ export const CONTENT = {
         ]
       ],
       "sources_h2": "Official sources",
-      "answer": "Epic Seven Steam hub in three paths: [[Steam transfer|/steam-transfer/]] converts STOVE email/SNS → Steam Simple Login to keep progress; [[Foundry|/foundry/]] is the new-server calendar through Dec 31 (not a transfer); [[Download|/download/]] is the official store entry for app 5019180. Unofficial guide — verify on STOVE.",
+      "answer": "Epic Seven Steam hub in three paths: [[Steam transfer|/steam-transfer/]] converts a STOVE email/SNS login to Steam Simple Login to keep progress; [[Foundry|/foundry/]] is the new-server calendar through 31 December (not a transfer); [[Download|/download/]] is the official store entry for app 5019180. Unofficial guide — verify on STOVE.",
       "img_header_alt": "Official Steam store header art for Epic Seven (app 5019180), cited from Steam CDN",
       "img_ss_alt": "Official Steam store screenshot of Epic Seven combat — Steam CDN",
       "img_transfer_alt": "Self-drawn overview diagram of STOVE to Steam account transfer steps",
@@ -2179,7 +2179,7 @@ export const CONTENT = {
       ],
       "refs_h2": "Official launch references",
       "related_h2": "Related hub pages",
-      "answer": "Get the Epic Seven Steam download only from the official Steam store page for app 5019180. Convert STOVE→Steam first if you need existing progress, compare demo vs full carefully, and read the demo deletion warning before any delete UI.",
+      "answer": "Get the Epic Seven Steam download only from the official Steam store page for app 5019180. Convert STOVE to Steam first if you need existing progress, compare demo versus full carefully, and read the demo deletion warning before any delete UI.",
       "img_alt": "Official Steam header for Epic Seven app 5019180",
       "img_cap_alt": "Official Steam capsule art for Epic Seven",
       "faq_h2": "Download FAQ — Epic Seven on Steam",
@@ -3831,7 +3831,7 @@ export const CONTENT = {
       ],
       "vs_h2": "Transfer vs Foundry",
       "vs": "Account transfer only changes how you log in (email/SNS → Steam Simple Login) and keeps legacy-server progress. Foundry is a separate new server with its own characters, buffs, and PvP schedule — converting login does not move you there. Choose Foundry deliberately after reading the",
-      "vs_more": "If the roster you care about is the legacy Heir — heroes, purchases, and Epic Pass — finish the STOVE email/SNS to Steam Simple Login convert and stay on that server. If you want Foundry celebration buffs and Guild War, create a Foundry character on purpose; conversion does not move the old Heir. Read the [[Foundry server guide|/foundry/#server-guide]] and [[Guild War on Foundry|/foundry/#guild-war]] (STOVE Foundry view/14571828, about 2026-11-19 (introduction) → 2026-11-21 03:00 UTC (Form Defense Team) → 2026-11-23 03:00 UTC (matchmaking)) before you spend the first week there.",
+      "vs_more": "If the roster you care about is the legacy Heir — heroes, purchases, and Epic Pass — finish the STOVE email/SNS to Steam Simple Login convert and stay on that server. If you want Foundry celebration buffs and Guild War, create a Foundry character on purpose; conversion does not move the old Heir. Read the [[Foundry server guide|/foundry/#server-guide]] and [[Guild War on Foundry|/foundry/#guild-war]] (STOVE Foundry view/14571828, introduced 19 November, defense setup 21 November, official matchmaking start 23 November) before you spend the first week there.",
       "vs_steps": [
         "Keep legacy progress: on STOVE PC, convert the email or SNS that owns your heroes to Steam Simple Login before you press Play on a fresh Steam session. Follow STOVE Steam FAQ view/14378309, not a third-party binder.",
         "Foundry fresh start: after Steam is on the login you intend, create a Foundry character for celebration buffs and Guild War. Dates follow STOVE Foundry view/14571828 and Launch view/14606481 — see [[Guild War on Foundry|/foundry/#guild-war]].",
@@ -6903,7 +6903,7 @@ export const CONTENT = {
       "title": "Epic Seven Foundry Server Guide — Schedule, Buffs and Luna",
       "meta": "What is the Epic Seven Foundry server? Schedule, growth buffs, Guild War, Rank 70 Luna, World Arena after 10 December 2026, and why Foundry codes are not coupons.",
       "h1": "Epic Seven Foundry server guide — schedule, buffs and Luna",
-      "lead": "Draft Arena is temporarily replaced by The Call of Chaos during Season 2 and its grace period, ending 17 Dec, 02:59 UTC. World Arena is scheduled after the 10 Dec maintenance.",
+      "lead": "Draft Arena is temporarily replaced by The Call of Chaos during Season 2 and its grace period, through 17 December 2026. World Arena is scheduled after the 10 December maintenance.",
       "as_of": "Schedule review: 23 November 2026, Asia/Shanghai. The Guild War status below describes official dates, not a live record of your guild’s match or reward delivery.",
       "unlock_h2": "Content unlock calendar",
       "th": [
@@ -7152,38 +7152,38 @@ export const CONTENT = {
       "guide_h2": "Foundry server guide — key dates",
       "guide_th": [
         "Milestone",
-        "Date (UTC)",
+        "When",
         "Verify"
       ],
       "guide": [
         [
           "Draft Arena",
-          "Unavailable during Call of Chaos S2 (11/19–12/10; grace to 12/17)",
+          "Unavailable while Call of Chaos Season 2 is running, through 10 December, with a grace period to 17 December.",
           "STOVE 14638143"
         ],
         [
           "Guild War introduced",
-          "2026-11-19 after maint",
+          "Opened after the 19 November 2026 maintenance.",
           "Per Steam 11/07"
         ],
         [
           "World Arena",
-          "2026-12-10 after maint",
+          "Scheduled after the 10 December 2026 maintenance.",
           "Per STOVE"
         ],
         [
           "Guild War — Form Defense Team",
-          "2026-11-21 03:00",
+          "Opened 21 November 2026.",
           "Per Steam 11/07"
         ],
         [
           "Guild War — Matchmaking",
-          "2026-11-23 03:00",
+          "Official start was 23 November 2026. Confirm your own guild in-game.",
           "Per Steam 11/07"
         ],
         [
           "Celebration buffs window",
-          "Through ~2026-12-31 02:59",
+          "Posted through 31 December 2026. Verify on STOVE.",
           "Per STOVE"
         ]
       ],
@@ -10125,35 +10125,35 @@ export const CONTENT = {
       "title": "Secret Rabbit Hole — Epic Seven Side Story & Case Files",
       "meta": "Epic Seven Secret Rabbit Hole side story and Alencia Case Files run through 10 December 2026. The Lucky Board and Moro Mystic banner ended 19 November. Independent, citing STOVE.",
       "h1": "Epic Seven Secret Rabbit Hole — Side Story and Case Files",
-      "lead": "Epic Seven Secret Rabbit Hole is the side-story hub. Enter via the lobby icon. Case Files and the side story run through 10 December 2026, 02:59 UTC; the Lucky Board ended 19 November. Summaries cite STOVE — timers can change in-game.",
-      "deadline_h2": "Lucky Board / Moro — ended 2026-11-19 02:59 UTC",
-      "deadline_text": "The Daily Investigation / Lucky Board and the parallel Bunny Girl Great Detective Moro Mystic banner both ended at 2026-11-19 02:59 UTC; the wishlist mail is about 11/19 03:00 UTC. The Secret Rabbit♥Hole side story and Case Files still run to 2026-12-10 02:59 UTC — that end date is unchanged. Board tickets and Leif milestones can no longer be earned, and missed days cannot be recovered. Confirm details in-game and on STOVE; Case Files answers are not published here. Equipment note: STOVE’s 10/29 Known Issues notice (added 11/9 06:08 UTC) says stat increases on Equipment rewarded from this Side Story were lower than before; Heirs who obtained it before the fix will receive the corrected Equipment as an additional reward. No item name or delivery time was published. See [[maintenance|/maintenance/]] and the [[official notice|https://page.onstove.com/epicSeven/global/view/14608118]].",
+      "lead": "Epic Seven Secret Rabbit Hole is the side-story hub. Enter via the lobby icon. Case Files and the side story run through 10 December 2026. The Lucky Board ended 19 November. Summaries cite STOVE — timers can change in-game.",
+      "deadline_h2": "Lucky Board and Moro — ended 19 November 2026",
+      "deadline_text": "The Lucky Board (Daily Investigation) and the parallel Moro Mystic banner ended on 19 November 2026. Tickets and Leif from that track can no longer be earned, and missed days cannot be recovered. The Secret Rabbit♥Hole side story and Case Files still run through 10 December 2026. Confirm details in-game and on STOVE; Case Files answers are not published here. Equipment note: STOVE’s 10/29 Known Issues notice (added 11/9 06:08 UTC) says stat increases on Equipment rewarded from this Side Story were lower than before; Heirs who obtained it before the fix will receive the corrected Equipment as an additional reward. No item name or delivery time was published. See [[maintenance|/maintenance/]] and the [[official notice|https://page.onstove.com/epicSeven/global/view/14608118]].",
       "glance_h2": "At a glance",
       "th": [
-        "Piece",
-        "Window (as posted)",
+        "Event",
+        "Status",
         "Notes"
       ],
       "rows": [
         [
-          "Side story Secret Rabbit♥Hole",
-          "2026-10-29 → 2026-12-10 02:59 UTC",
-          "Lobby icon → event hub"
+          "Side story",
+          "Open through 10 December 2026.",
+          "Enter from the lobby Secret Rabbit Hole icon."
         ],
         [
-          "Trusty Sidekick Alencia's Case Files",
-          "Same as side story → 2026-12-10 02:59 UTC",
-          "3 cases unlock in sequence"
+          "Alencia Case Files",
+          "Same window as the side story, through 10 December 2026.",
+          "Three cases unlock in sequence. The walkthrough is on the Case Files guide."
         ],
         [
-          "Great Detective Daily Investigation & Lucky Board",
-          "10/29 after maint → 11/19 02:59 UTC",
-          "Daily points → tickets / Leif"
+          "Lucky Board and Daily Investigation",
+          "Ended 19 November 2026.",
+          "Daily points, tickets, and Leif from this track can no longer be earned."
         ],
         [
           "Bunny Girl Party Hall Lobby Pack",
-          "10/29 after maint → 12/10 02:59 UTC",
-          "Optional Skystone pack (shop)"
+          "Optional shop pack, posted through 10 December 2026.",
+          "A Skystone purchase, not a free event track."
         ]
       ],
       "case_h2": "Case Files — how it plays",
@@ -10165,7 +10165,7 @@ export const CONTENT = {
       ],
       "case_note": "Paraphrased from STOVE — Alencia Case Files. Not a spoiler guide for culprit answers.",
       "daily_h2": "Daily Investigation & Lucky Board",
-      "daily": "During the event (ended 11/19 02:59 UTC), adventure / battle / Arena gave daily points (cap 720/day per STOVE), and milestones included Lucky Board tickets and Leif. Path: Lobby → Event → Special Event → Secret Rabbit♥Hole. The side story and Case Files still run to 12/10 02:59 UTC.",
+      "daily": "During the event (ended 19 November 2026), adventure, battle, and Arena gave daily points (cap 720/day per STOVE), and milestones included Lucky Board tickets and Leif. Enter from the lobby event hub. The side story and Case Files still run through 10 December 2026.",
       "related_h2": "Related"
     },
     "ko": {
@@ -10597,18 +10597,18 @@ export const CONTENT = {
       "title": "Epic Seven Banner Schedule — Current Cecilia Pickup",
       "meta": "Epic Seven banner schedule: current pickup is Bunny Girl Maid Cecilia and Covert Service, through 17 December 2026, plus recent windows. Confirm dates on official STOVE.",
       "h1": "Epic Seven banner schedule — current pickup, Bunny Maid Cecilia",
-      "lead": "Official notices use UTC; Asia/Shanghai is UTC+8. Current: Bunny Girl Maid Cecilia & Covert Service, 11/26 03:00 – 12/17 02:59 UTC. Ended: Bunny Girl Mafia Yufine, 11/5 03:00 – 11/26 02:59 UTC. The official 11/19 post publishes Cecilia’s guaranteed-summon and 1% featured-rate rules; for ended or other banners, use the in-client banner for cost, rates, and pity. Then the Foundry launch baseline. We do not sell bookmarks or gray codes.",
-      "pickup_kicker": "Ended pickup · closed 26 Nov 2026, 02:59 UTC",
+      "lead": "The current pickup is Bunny Girl Maid Cecilia and Covert Service, through 17 December 2026. The Yufine pickup ended 26 November. Official 11/19 notes publish Cecilia’s guaranteed-summon and 1% featured-rate rules; for ended or other banners, use the in-client banner for cost, rates, and pity. We do not sell bookmarks or gray codes.",
+      "pickup_kicker": "Ended pickup · closed 26 November 2026",
       "pickup_h2": "Bunny Girl Mafia Yufine",
       "pickup_artifact": "5★ artifact A Boss's Dignity",
-      "pickup_window": "2026-11-05 03:00 → 2026-11-26 02:59 UTC",
-      "pickup_body": "This limited pickup window has ended. For Yufine, the in-client banner was the authority for cost, rates, pity, and eligible characters; this page only tracks the public schedule. The published Cecilia rules in the next card apply only to that banner. Check the [[Foundry calendar|/foundry/]], [[Guild War on Foundry|/foundry/#guild-war]], and [[heroes|/heroes/]] before spending.",
-      "pickup_note": "Window ended 26 Nov 2026, 02:59 UTC, official notice 14606225. The Cecilia rules in the next card apply only to that banner. Luna is not this pickup.",
+      "pickup_window": "Ended 26 November 2026 (ran 5–26 November).",
+      "pickup_body": "This limited pickup window has ended. For Yufine, the in-client banner was the authority for cost, rates, pity, and eligible characters; this page only tracks the public schedule. The published Cecilia rules apply only to the current pickup, not to this ended banner. Check the [[Foundry calendar|/foundry/]], [[Guild War on Foundry|/foundry/#guild-war]], and [[heroes|/heroes/]] before spending.",
+      "pickup_note": "This window ended 26 November 2026 (official notice 14606225). The published Cecilia rules apply only to the current pickup, not to Yufine. Luna is not this pickup.",
       "next_kicker": "Current pickup · open now",
       "next_h2": "Bunny Girl Maid Cecilia & Covert Service",
-      "next_window": "2026-11-26 03:00 → 2026-12-17 02:59 UTC",
+      "next_window": "Open through 17 December 2026.",
       "next_body": "Covenant rate-up. The official 11/19 post gives the rules for this banner: each summon reduces the counter by 1 (maximum 120); if you do not receive the featured Hero after 120 summons, the next summon is 100% guaranteed to be that Hero; summoning the featured Hero resets the counter. On this banner the featured 5★ Bunny Girl Maid Cecilia has a 1% rate, and no other 5★ Hero can be summoned. These rules apply only to this Cecilia banner — do not apply them to Yufine or other banners. Your personal counter and account state are still visible only in the client.",
-      "next_note": "Open as of 26 Nov 2026, 03:00 UTC. Re-check the STOVE notice and the in-client banner before pulling.",
+      "next_note": "Open as of 26 November 2026. Re-check the STOVE notice and the in-client banner before pulling.",
       "next_source": "STOVE 14638143",
       "pickup_source": "STOVE 14606225",
       "launch_h2": "Foundry launch baseline (2026-10-29+)",
@@ -10628,7 +10628,7 @@ export const CONTENT = {
       ],
       "also": "Also see updates and maintenance.",
       "img_alt": "Steam store screenshot for Epic Seven — Steam CDN citation",
-      "answer": "Current pickup: Bunny Girl Maid Cecilia & Covert Service Covenant rate-up, 11/26 03:00 – 12/17 02:59 UTC, now open. Ended: Bunny Girl Mafia Yufine + 5★ artifact A Boss's Dignity, 2026-11-05 03:00 → 11-26 02:59 UTC. Foundry launch rewards (Rank 70 Luna, daily free Covenant summons) run through 12/31 (Thu) 02:59 UTC. The official Cecilia guaranteed-summon/1% rules are in the current card and apply only to that banner. Verify STOVE before pulling. Parallel Mystic: Bunny Girl Great Detective Moro ended 2026-11-19 02:59 UTC (not the Covenant pickup).",
+      "answer": "The current Epic Seven pickup is Bunny Girl Maid Cecilia and Covert Service, open through 17 December 2026. The previous Yufine pickup ended on 26 November. Foundry launch rewards, including Rank 70 Luna and daily free Covenant summons, run through 31 December. Official Cecilia rate and guarantee rules apply only to this banner — confirm them on STOVE before pulling. The parallel Moro Mystic banner ended 19 November; it is not this Covenant pickup.",
       "last_verified": "2026-11-26"
     },
     "ko": {
@@ -10934,7 +10934,7 @@ export const CONTENT = {
       "title": "Epic Seven Patch Notes — Version 8.7 and Known Issues",
       "meta": "Official Epic Seven patch notes for Version 8.7: the 11/19 update, the completed 11/20 patch, hero balance changes, and known issues still listed as open on STOVE.",
       "h1": "Epic Seven Patch Notes — Version 8.7 and Known Issues",
-      "lead": "These Epic Seven patch notes are listed newest first. Official notices use UTC; Asia/Shanghai is UTC+8 (02:59 UTC is 10:59, and 03:00 UTC is 11:00). Maintenance windows, known issues and patch history also live on [[the maintenance log|/maintenance/]]. We summarize public STOVE / Steam posts — not a full official patch mirror.",
+      "lead": "These Epic Seven patch notes are listed newest first. Official notices use UTC (Asia/Shanghai is UTC+8). Maintenance windows, known issues, and patch history also live on [[the maintenance log|/maintenance/]]. We summarize public STOVE / Steam posts — this is not a full official patch mirror.",
       "cards": [
         [
           "2026-11-29 — E7WC cheer comment window has ended",
@@ -11102,7 +11102,7 @@ export const CONTENT = {
       ],
       "cont": "Living log — last verified 2026-11-29, Asia/Shanghai. Updated when an official STOVE/Steam post changes a date or status.",
       "img_alt": "Steam store screenshot for Epic Seven — Steam CDN citation",
-      "answer": "Newest patch: the 11/20 (Fri) patch is completed; its 08:30–09:30 UTC window has ended. Latest: the 11/19 maintenance is completed. It was posted for 03:00–10:00 UTC and ended early at 09:30 UTC. Compensation was Leif ×6 to the in-game mailbox, storage 7 days; the claim period ended 11/20 14:59 UTC, so it is past, not a live claim. Version 8.7 2nd update followed: the 2 Leif update-mail collection ended 11/21 10:30 UTC; Bunny Girl Maid Cecilia & Covert Service Covenant rate-up runs 11/26 03:00 – 12/17 02:59 UTC (now open); Call of Chaos Season 2 runs after maintenance – 12/10 02:59 UTC; seven Heroes were balanced after maintenance. The 3,000-day comment event ended 11/18 14:59 UTC (2 Leif scheduled 11/20, no hour published); carrots ended 11/26 02:59 UTC. Moro Mystic and Lucky Board ended 11/19 02:59 UTC; the side story and Case Files run to 12/10 02:59 UTC. Last verified 2026-11-26, Asia/Shanghai."
+      "answer": "The latest official Epic Seven patches have already gone live: Version 8.7’s 19 November update and the completed 20 November patch. Cecilia’s rate-up is open through 17 December 2026, and Call of Chaos Season 2 runs through 10 December. Past compensation mails are closed. Known issues and the full official notes are summarized below — confirm any newer post on STOVE."
     },
     "ko": {
       "title": "업데이트 — 영웅·이벤트",
@@ -12441,7 +12441,7 @@ export const CONTENT = {
         "Call out Foundry-only schedule slips separately from legacy servers."
       ],
       "img_alt": "Steam store screenshot for Epic Seven — Steam CDN citation",
-      "answer": "Newest patch: the 11/20 (Fri) patch is completed; its 08:30–09:30 UTC (16:30–17:30 Asia/Shanghai) window has ended. Most recent window: the 11/19 (Thu) maintenance is completed. It was posted for 03:00–10:00 UTC (11:00–18:00 Asia/Shanghai) and ended early at 09:30 UTC (17:30 Asia/Shanghai). Compensation was Leif ×6 to the in-game mailbox, storage 7 days; the claim period ended 11/20 14:59 UTC (22:59 Asia/Shanghai), so it is past, not a live claim. The notice points to the Version 8.7 2nd Update Content: the 2 Leif update-mail collection ended 11/21 10:30 UTC; Bunny Girl Maid Cecilia rate-up 11/26 03:00 – 12/17 02:59 UTC; Call of Chaos Season 2 after maintenance – 12/10 02:59 UTC; seven Heroes were balanced after maintenance. The 3,000-day comment event ended 11/18 14:59 UTC; carrots ended 11/26 02:59 UTC. Moro and the Lucky Board ended 11/19 02:59 UTC; the side story and Case Files run to 12/10 02:59 UTC. Historical maintenance/event snapshot checked 2026-11-21 21:45 Asia/Shanghai; the separately dated current GW update follows. Guild War update checked 23 November 2026: The official Foundry Guild War matchmaking start, 23 November 2026 at 11:00 Asia/Shanghai (03:00 UTC), has been reached. This confirms the timetable, not an actual match, attack opportunity or battle result; check your guild in-game. The separate Guild War login gift ended on 23 November 2026 at 11:00 Asia/Shanghai (03:00 UTC). Its historical rewards were Commander’s Armband ×1,000 and Brave Crest ×3,000; logging in now does not qualify for that window."
+      "answer": "The latest official Epic Seven maintenance windows have ended. The 20 November patch and the 19 November maintenance are both complete, and no new window is posted — confirm any new notice on STOVE. Cecilia’s rate-up is open through 17 December 2026, and Call of Chaos Season 2 runs through 10 December. Past compensation mails and claim windows are closed. Exact UTC hours, known issues, and Guild War notes are in the log below."
     },
     "ko": {
       "title": "점검·버전 노트",
@@ -16362,7 +16362,7 @@ export const CONTENT = {
       "meta": "Current Epic Seven Foundry quest and event deadlines — Catalyst Search, Dirge Rewind, Palace Maid, and Case Files — and how they differ on a transferred legacy account.",
       "h1": "Epic Seven Foundry Quests — Current Events and Deadlines",
       "lead": "Foundry quests follow a Steam-era rhythm: story unlocks, daily and weekly loops, and launch-window event hubs. Use the in-game clock and STOVE notices for timers, not this page. Foundry characters track quests separately from legacy Heirs.",
-      "answer": "Current Foundry event deadlines: Emergency Mission! Catalyst Search through 3 December 2026, 02:59 UTC; Case Files through 10 December, 02:59 UTC; Dirge of the End: Rewind and Daily Life of a Palace Maid through 17 December, 02:59 UTC. Start with expiring claims, then daily summons and case clues.",
+      "answer": "Current Foundry event deadlines: Emergency Mission! Catalyst Search through 3 December 2026; Case Files through 10 December; Dirge of the End: Rewind and Daily Life of a Palace Maid through 17 December. Start with expiring claims, then daily summons and case clues.",
       "img_alt": "Self-drawn quest rhythm diagram: main, daily, weekly, events",
       "img_ss_alt": "Official Steam screenshot of Epic Seven world presentation — Steam CDN",
       "main_h2": "Main story",

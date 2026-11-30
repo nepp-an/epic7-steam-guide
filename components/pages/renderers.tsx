@@ -1936,24 +1936,6 @@ export function BannersView({ locale }: { locale: Locale }) {
       ) : null}
       <QuickAnswer text={c.answer} locale={locale} />
       <p>{c.lead}</p>
-      <article className="card pickup">
-        <p className="as-of">{c.pickup_kicker}</p>
-        <h2>{c.pickup_h2}</h2>
-        <p>
-          <strong>{c.pickup_artifact}</strong>
-        </p>
-        <p className="pickup-window">{c.pickup_window}</p>
-        <p>
-          <RichInline locale={locale} marked={c.pickup_body} />
-        </p>
-        <p className="muted">{c.pickup_note}</p>
-        <p className="sources">
-          <ExternalLink href={OFFICIAL.stoveAnnouncements}>
-            {c.pickup_source}
-          </ExternalLink>
-        </p>
-      </article>
-      <AdBanner468 />
       {next ? (
         <article className="card pickup">
           <p className="as-of">{next.next_kicker}</p>
@@ -1981,6 +1963,24 @@ export function BannersView({ locale }: { locale: Locale }) {
           ) : null}
         </article>
       ) : null}
+      <AdBanner468 />
+      <article className="card pickup">
+        <p className="as-of">{c.pickup_kicker}</p>
+        <h2>{c.pickup_h2}</h2>
+        <p>
+          <strong>{c.pickup_artifact}</strong>
+        </p>
+        <p className="pickup-window">{c.pickup_window}</p>
+        <p>
+          <RichInline locale={locale} marked={c.pickup_body} />
+        </p>
+        <p className="muted">{c.pickup_note}</p>
+        <p className="sources">
+          <ExternalLink href={OFFICIAL.stoveAnnouncements}>
+            {c.pickup_source}
+          </ExternalLink>
+        </p>
+      </article>
       <article className="card">
         <h2>{c.launch_h2}</h2>
         <ul>

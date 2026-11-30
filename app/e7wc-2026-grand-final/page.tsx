@@ -10,7 +10,7 @@ const PATH = '/e7wc-2026-grand-final/';
 const TITLE = 'E7WC 2026 Grand Final Schedule — Watch Links, 4 Dec Rewards';
 const H1 = 'E7WC 2026 Grand Final schedule, watch links, and cheer rewards';
 const DESCRIPTION =
-  'E7WC 2026 Grand Final day was 28 Nov 2026, 03:00 UTC, with official YouTube livestreams (KR/EN/TW/JP). The cheer comment event ended 28 Nov 2026, 09:00 UTC. Eligible participants receive 2 Leif in the in-game mailbox on 4 Dec, stored for 7 days. Independent guide — verify on STOVE.';
+  'E7WC 2026 Grand Final was 28 November 2026 (YouTube KR/EN/TW/JP). The cheer event has ended. Eligible players receive 2 Leif on 4 December, stored 7 days.';
 
 export const metadata: Metadata = pageMetadata({
   title: TITLE,
