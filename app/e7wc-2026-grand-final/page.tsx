@@ -7,10 +7,10 @@ import { SiteFig } from '@/components/SiteFig';
 import { BRAND, OFFICIAL, SITE_ORIGIN, absoluteUrl, pageMetadata } from '@/lib/site';
 
 const PATH = '/e7wc-2026-grand-final/';
-const TITLE = 'E7WC 2026 Grand Final Schedule — Watch Links, 4 Dec Rewards';
-const H1 = 'E7WC 2026 Grand Final schedule, watch links, and cheer rewards';
+const TITLE = 'E7WC 2026 Grand Final Result — Champion Keith, 4 Dec Rewards';
+const H1 = 'E7WC 2026 Grand Final results — champion Keith, watch links, and 4 Dec rewards';
 const DESCRIPTION =
-  'E7WC 2026 Grand Final was 28 November 2026 (YouTube KR/EN/TW/JP). The cheer event has ended. Eligible players receive 2 Leif on 4 December, stored 7 days.';
+  'Official STOVE results (30 Nov 2026): E7WC 2026 champion is Keith ($50,000 USD plus special champion rewards). Grand Final was 28 Nov. Rewatch on official YouTube. Cheer event ended; eligible players receive 2 Leif on 4 Dec, stored 7 days.';
 
 export const metadata: Metadata = pageMetadata({
   title: TITLE,
@@ -45,19 +45,21 @@ export default function Page() {
       <IndepNotice locale="en" compact />
       <p className="last-verified">
         Official STOVE notices reopened{' '}
-        <time dateTime="2026-11-29">2026-11-29</time> (Asia/Shanghai). No newer
-        official results post than the 11/27 match and broadcast notice.
+        <time dateTime="2026-12-01">2026-12-01</time> (Asia/Shanghai), including
+        the official results post published 30 Nov 2026, 10:00 UTC (STOVE 14657729).
       </p>
       <p className="quick-answer">
-        <strong>The cheer comment event has ended. </strong>
-        The window ran from 26 Nov through 28 Nov 2026, 09:00 UTC. The Grand
-        Final broadcast day started at 28 Nov 2026, 03:00 UTC and also includes
-        the Winners Bracket Finals and Losers Bracket Finals. Official 11/27
-        livestreams are on YouTube (KR/EN/TW/JP). Official rewards of 2 Leif
-        for all eligible participants will be sent to the in-game mailbox on
-        2026/12/4 (Fri). Storage period: 7 days.
+        <strong>Official result: the E7WC 2026 champion is Heir Keith. </strong>
+        STOVE notice 14657729 (posted 30 Nov 2026, 10:00 UTC) says the final
+        champion, [Keith], will receive a $50,000 USD prize along with special
+        champion rewards, and that the Grand Final can be re-watched on the
+        official Epic Seven YouTube channel. The Grand Final day started at 28
+        Nov 2026, 03:00 UTC. The cheer comment event ended 28 Nov 2026, 09:00
+        UTC. Official rewards of 2 Leif for eligible participants will be sent
+        to the in-game mailbox on 2026/12/4 (Fri). Storage period: 7 days.
       </p>
       <nav className="anchor-nav" aria-label="On this page">
+        <a href="#results">Official results</a>
         <a href="#schedule">Schedule</a>
         <a href="#cheer">Cheer comment event</a>
         <a href="#watch">Watching</a>
@@ -73,6 +75,32 @@ export default function Page() {
         alt="Self-drawn independent diagram: the E7WC 2026 cheer comment event ran through 28 Nov 2026, 09:00 UTC and is now closed; Grand Final day was scheduled for 28 Nov 2026, 03:00 UTC with Winners and Losers Bracket Finals plus the Grand Final; all valid participants receive 2 Leif on 4 Dec 2026, stored for 7 days. Not official Smilegate art."
         credit="Independent diagram · epicsevensteam.com · not Smilegate/STOVE/Steam"
       />
+
+      <section id="results" aria-labelledby="results-title">
+        <h2 id="results-title">Official results</h2>
+        <p>
+          Official STOVE post{' '}
+          <ExternalLink href={OFFICIAL.stoveE7wcResults}>
+            14657729 — E7WC 2026 Grand Final Match Result
+          </ExternalLink>
+          , published 30 Nov 2026 at 10:00 UTC (18:00 Asia/Shanghai) by GM
+          Dominiel.
+        </p>
+        <p>
+          Official plaintext from that post: after many intense matches, the
+          winner who reached the pinnacle of E7WC 2026 is Heir “Keith”. The
+          final champion, [Keith], will receive a $50,000 USD prize along with
+          special champion rewards. The same post says you can re-watch the
+          Grand Final on the official Epic Seven YouTube channel.
+        </p>
+        <p className="muted">
+          That official post also includes images under “E7WC 2026 Grand Final
+          Match Result” and “E7WC 2026 Champion &amp; Final Standings”. This
+          page records only the official plaintext and does not transcribe
+          those images, invent a match score, or add a runner-up that the
+          plaintext does not name.
+        </p>
+      </section>
 
       <section id="schedule" aria-labelledby="schedule-title">
         <h2 id="schedule-title">Schedule</h2>
@@ -245,6 +273,11 @@ export default function Page() {
         <h2 id="sources-title">Official sources opened for this page</h2>
         <ul>
           <li>
+            <ExternalLink href={OFFICIAL.stoveE7wcResults}>
+              STOVE 14657729 — E7WC 2026 Grand Final Match Result
+            </ExternalLink>
+          </li>
+          <li>
             <ExternalLink href={OFFICIAL.stoveE7wcBroadcast}>
               STOVE 14653314 — E7WC 2026 Grand Final Match and Broadcast
               Information
@@ -268,8 +301,9 @@ export default function Page() {
           </li>
         </ul>
         <p className="muted">
-          This page does not predict a champion, quote odds, or list store
-          bundles.
+          This page records only official plaintext from the 11/30 results
+          post. It does not transcribe the official result or standings
+          images, quote odds, or list store bundles.
         </p>
       </section>
     </PageShell>

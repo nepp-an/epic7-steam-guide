@@ -273,6 +273,8 @@ export const OFFICIAL = {
     'https://page.onstove.com/epicseven/global/view/14499965',
   stoveE7wcBroadcast:
     'https://page.onstove.com/epicseven/global/view/14653314',
+  stoveE7wcResults:
+    'https://page.onstove.com/epicseven/global/view/14657729',
 } as const;
 
 export const DOMAIN_CANDIDATES = [

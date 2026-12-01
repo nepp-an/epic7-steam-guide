@@ -10937,6 +10937,17 @@ export const CONTENT = {
       "lead": "These Epic Seven patch notes are listed newest first. Official notices use UTC (Asia/Shanghai is UTC+8). Maintenance windows, known issues, and patch history also live on [[the maintenance log|/maintenance/]]. We summarize public STOVE / Steam posts — this is not a full official patch mirror.",
       "cards": [
         [
+          "2026-12-01 — Official E7WC 2026 Grand Final results posted; Known Issues edited 11/30 08:09 UTC",
+          [
+            "Checked 1 December 2026, Asia/Shanghai, against official STOVE notices reopened this run. Official results post (STOVE 14657729), titled “E7WC 2026 Grand Final Match Result”, was published 30 Nov 2026, 10:00 UTC (18:00 Asia/Shanghai) by GM Dominiel. The Known Issues post (STOVE 14640458) is now titled Edited on 11/30 08:09 UTC (body last updated 11/30 07:09 UTC). The Foundry event notice is still titled Edited 11/24 06:03 UTC (STOVE 14571828). Steam news (appid 5019180) still has no post newer than the 18 Nov 2026, 18:30 Asia/Shanghai Version 8.7 update. This page does not invent a fix, a match score, or standings that the official plaintext does not state.",
+            "Official 11/30 results post (STOVE 14657729): the E7WC 2026 champion is Heir “Keith”. The post says the final champion, [Keith], will receive a $50,000 USD prize along with special champion rewards, and that the Grand Final can be re-watched on the official Epic Seven YouTube channel. That post also includes official images under “E7WC 2026 Grand Final Match Result” and “E7WC 2026 Champion & Final Standings”; this card records only the official plaintext and does not transcribe those images. 2 Leif for eligible cheer-comment participants is still scheduled for the in-game mailbox on 2026/12/4 (Fri), storage 7 days — still ahead; this is not an instruction to claim now.",
+            "Official Known Issues edit (STOVE 14640458, title “Edited on 11/30 08:09 UTC”): the issue lines for items 1 (2+1 Mana Stone Hot Deal Pack granting a Lv.85 Mana Stone Selection Chest) and 2 ([CHT] 6th World Episode Chapter 4-8 cannot continue after the cutscene) are struck through. The official sentences under those items are not struck through: item 1 still says the issue “will be fixed” and that Heirs can contact Customer Service for an exchange; item 2 still asks players to switch language temporarily until it is resolved. This page does not treat strikethrough alone as a separate official “fixed” announcement. Not struck through: (3) [The Call of Chaos] the game stops when a [Guardian: Kazran] Fate skill activates while Yuna has a skin equipped — no official workaround or fix time; (4) an issue affecting the registration of some coupons — the in-game coupon registration banner has been temporarily disabled while they investigate.",
+            "Unchanged and still current: Cecilia and Covert Service Covenant Drop Rate Up through 12/17 02:59 UTC (STOVE 14638143); Emergency Mission! Catalyst Search through 12/3 02:59 UTC (STOVE 14638258); Daily Life of a Palace Maid through 17 Dec at each server's reset, Party Lost and Found until 17 Dec 2026, 02:59 UTC (STOVE 14638262); Dirge of the End: Rewind through 17 Dec 2026, 02:59 UTC (STOVE 14638347); Call of Chaos Season 2 through 12/10 02:59 UTC, grace to 12/17 02:59 UTC. Foundry growth-mail and Steam wishlist latest 7-day storage windows remain ended. No official 12/10 maintenance clock has been published.",
+            "Current routes: [[E7WC Grand Final|/e7wc-2026-grand-final/]], [[banners|/banners/]], [[event routes|/quests/#event-routes]], [[claim windows|/quests/#claim-windows]]."
+          ],
+          "STOVE 14657729 · 14640458 · 14571828 · 14650455 · 14638258 · 14638262 · 14638347 · 14638143"
+        ],
+        [
           "2026-11-29 — E7WC cheer comment window has ended",
           [
             "Checked 29 November 2026, Asia/Shanghai, against official STOVE notices reopened this run. The Known Issues post is still titled Edited on 11/23 09:10 UTC (STOVE 14640458). The Foundry event notice is still titled Edited 11/24 06:03 UTC (STOVE 14571828). The newest official Dominiel post on the general news board remains 14653314, posted 27 Nov 2026. Steam news was not readable at this check (API HTTP 403). This page does not invent a fix or a Grand Final winner.",
@@ -10991,13 +11002,14 @@ export const CONTENT = {
           "STOVE official 2026-11-20"
         ],
         [
-          "2026-11-19 — Known Issues following the update (edited 11/23 09:10 UTC)",
+          "2026-11-19 — Known Issues following the update (edited 11/30 08:09 UTC)",
           [
-            "Official notice: [[STOVE 14640458|https://page.onstove.com/epicseven/global/view/14640458]] — “11/19(Thu) Known Issues Following the Update (Edited on 11/23 09:10 UTC)”.",
-            "As of the official 11/23 09:10 UTC edit, the post lists three items and does not mark them resolved: (1) the 2+1 Mana Stone Hot Deal Pack still grants a Lv.85 Mana Stone Selection Chest — the post still says this “will be fixed”, and affected Heirs can contact Customer Service for an exchange; (2) [CHT] Traditional Chinese 6th World Episode Chapter 4-8 still cannot continue after the cutscene — the post still asks players to switch language temporarily until it is resolved; (3) [The Call of Chaos] the game stops when a [Guardian: Kazran] Fate skill activates while Yuna has a skin equipped. The official post does not publish a workaround or a fix time for item 3.",
-            "The Ban Pick forfeit settlement-screen item named in the 11/20 patch notice (14641953) is no longer listed in this Known Issues post after the 11/23 09:10 UTC edit. This page does not treat that absence as a confirmed fix. Current status is governed by this Known Issues post (including the 11/23 09:10 UTC edit). This page does not claim that every listed item is resolved.",
+            "Official notice: [[STOVE 14640458|https://page.onstove.com/epicseven/global/view/14640458]] — “11/19(Thu) Known Issues Following the Update (Edited on 11/30 08:09 UTC)”.",
+            "As of the official 11/30 08:09 UTC edit, the issue lines for items 1 and 2 are struck through: (1) the 2+1 Mana Stone Hot Deal Pack granting a Lv.85 Mana Stone Selection Chest; (2) [CHT] Traditional Chinese 6th World Episode Chapter 4-8 cannot continue after the cutscene. The official sentences under those items are not struck through: item 1 still says this “will be fixed” and that affected Heirs can contact Customer Service for an exchange; item 2 still asks players to switch language temporarily until it is resolved. This page does not treat strikethrough alone as a separate official “fixed” announcement.",
+            "Not struck through: (3) [The Call of Chaos] the game stops when a [Guardian: Kazran] Fate skill activates while Yuna has a skin equipped — the official post does not publish a workaround or a fix time; (4) an issue affecting the registration of some coupons — the in-game coupon registration banner has been temporarily disabled while they investigate.",
+            "The Ban Pick forfeit settlement-screen item named in the 11/20 patch notice (14641953) remains absent from this Known Issues post (it was already removed in the earlier 11/23 09:10 UTC edit). This page does not treat that absence as a confirmed fix. Current status is governed by this Known Issues post, including the 11/30 08:09 UTC edit. This page does not claim that every listed item is resolved.",
             "Links: [[STOVE 14640458|https://page.onstove.com/epicseven/global/view/14640458]] · [[STOVE 14641953|https://page.onstove.com/epicseven/global/view/14641953]].",
-            "Last verified: 2026-11-24 10:10 Asia/Shanghai."
+            "Last verified: 2026-12-01 Asia/Shanghai."
           ],
           "STOVE 14640458 · 14641953"
         ],
@@ -11100,7 +11112,7 @@ export const CONTENT = {
           null
         ]
       ],
-      "cont": "Living log — last verified 2026-11-29, Asia/Shanghai. Updated when an official STOVE/Steam post changes a date or status.",
+      "cont": "Living log — last verified 2026-12-01, Asia/Shanghai. Updated when an official STOVE/Steam post changes a date or status.",
       "img_alt": "Steam store screenshot for Epic Seven — Steam CDN citation",
       "answer": "The latest official Epic Seven patches have already gone live: Version 8.7’s 19 November update and the completed 20 November patch. Cecilia’s rate-up is open through 17 December 2026, and Call of Chaos Season 2 runs through 10 December. Past compensation mails are closed. Known issues and the full official notes are summarized below — confirm any newer post on STOVE."
     },
@@ -11110,6 +11122,17 @@ export const CONTENT = {
       "h1": "업데이트 — 영웅·이벤트",
       "lead": "공식 공지는 UTC를 사용합니다. Asia/Shanghai는 UTC+8입니다. 최신 우선. 공개 STOVE/Steam 요약 — 전체 패치 미러 아님.",
       "cards": [
+        [
+          "2026-12-01 — 공식 E7WC 2026 결승 결과 게시, Known Issues는 11/30 08:09 UTC 편집",
+          [
+            "2026년 12월 1일 Asia/Shanghai, 이번 실행에서 공식 STOVE 글을 다시 열었습니다. 공식 결과 공지(STOVE 14657729) 제목은 “E7WC 2026 Grand Final Match Result”이며, 2026년 11월 30일 10:00 UTC(Asia/Shanghai 18:00)에 GM Dominiel이 게시했습니다. Known Issues 글(STOVE 14640458) 제목은 이제 Edited on 11/30 08:09 UTC입니다(본문 최종 수정 11/30 07:09 UTC). Foundry 이벤트 공지 제목은 여전히 Edited 11/24 06:03 UTC(STOVE 14571828)입니다. Steam 뉴스(appid 5019180)는 여전히 2026년 11월 18일 18:30 Asia/Shanghai Version 8.7 업데이트보다 새로운 글이 없습니다. 이 페이지는 수정 완료, 경기 점수, 공식 본문에 없는 순위를 만들어 내지 않습니다.",
+            "공식 11/30 결과 공지(STOVE 14657729): E7WC 2026 우승자는 Heir “Keith”입니다. 공지는 최종 우승자 [Keith]에게 50,000 USD 상금과 우승자 특전이 지급되며, 결승전은 공식 Epic Seven YouTube 채널에서 다시 볼 수 있다고 적습니다. 같은 공지에는 “E7WC 2026 Grand Final Match Result”와 “E7WC 2026 Champion & Final Standings” 아래 공식 이미지가 있습니다. 이 카드는 공식 본문만 기록하며 해당 이미지를 옮겨 적지 않습니다. 자격 있는 응원 댓글 참가자의 2 Leif는 여전히 2026/12/4 (금) 게임 내 우편함 지급, 보관 7일입니다. 지급은 아직 앞이며, 지금 수령하라는 안내가 아닙니다.",
+            "공식 Known Issues 편집(STOVE 14640458, 제목 “Edited on 11/30 08:09 UTC”): 항목 1(2+1 마석 핫딜 패키지 구매 시 Lv.85 마석 선택 상자 지급)과 항목 2([번체] 6시대 에피소드 4-8 컷신 후 진행 불가)의 문제 문장은 취소선 처리되어 있습니다. 그 아래 공식 문장은 취소선이 없습니다. 1번은 여전히 “will be fixed”이며 교환은 고객센터에 문의하라고 하고, 2번은 수정될 때까지 잠시 다른 언어로 바꾸라고 합니다. 이 페이지는 취소선만으로 별도의 공식 ‘수정 완료’ 발표로 보지 않습니다. 취소선이 없는 항목: (3) [혼돈의 부름] 유나가 스킨을 착용한 상태로 [신수: 카즈란] 숙명의 스킬 발동 시 게임이 중단됨 — 우회 방법이나 수정 시각 없음; (4) 일부 쿠폰 등록 문제 — 조사 동안 게임 내 쿠폰 등록 배너가 일시적으로 비활성화됨.",
+            "변동 없이 현재 진행 중: Cecilia & Covert Service 계약 드롭률 업은 12/17 02:59 UTC까지(STOVE 14638143), Emergency Mission! Catalyst Search는 12/3 02:59 UTC까지(STOVE 14638258), Daily Life of a Palace Maid는 각 서버 리셋 기준 12월 17일까지·Party Lost and Found는 2026년 12월 17일 02:59 UTC까지(STOVE 14638262), Dirge of the End: Rewind는 2026년 12월 17일 02:59 UTC까지(STOVE 14638347), Call of Chaos 시즌 2는 12/10 02:59 UTC까지·그레이스는 12/17 02:59 UTC까지. Foundry 성장 메일과 Steam 위시리스트의 가장 늦은 7일 보관 창은 종료된 상태입니다. 12/10 점검 시각은 아직 공식 게시되지 않았습니다.",
+            "현재 경로: [[E7WC Grand Final|/e7wc-2026-grand-final/]], [[배너|/banners/]], [[이벤트 경로|/quests/#event-routes]], [[수령 창|/quests/#claim-windows]]."
+          ],
+          "STOVE 14657729 · 14640458 · 14571828 · 14650455 · 14638258 · 14638262 · 14638347 · 14638143"
+        ],
         [
           "2026-11-29 — E7WC 응원 댓글 창이 종료됨",
           [
@@ -11164,13 +11187,14 @@ export const CONTENT = {
           "STOVE 공식 2026-11-20"
         ],
         [
-          "2026-11-19 — 업데이트 후 알려진 문제(11/23 09:10 UTC 편집)",
+          "2026-11-19 — 업데이트 후 알려진 문제(11/30 08:09 UTC 편집)",
           [
-            "공식 공지: [[STOVE 14640458|https://page.onstove.com/epicseven/global/view/14640458]] — “11/19(Thu) Known Issues Following the Update (Edited on 11/23 09:10 UTC)”.",
-            "공식 11/23 09:10 UTC 편집(한국어 공지 14640457은 11/23 18:03 수정) 기준으로, 글은 세 항목을 적고 해결되었다고 하지 않습니다. (1) 2+1 마석 핫딜 패키지 구매 시 여전히 Lv.85 마석 선택 상자가 지급되며, 공지는 수정 예정이고 교환은 고객센터를 통해 문의하라고 합니다. (2) [번체] 6시대 에피소드 4-8은 컷신 후 진행이 불가할 수 있으며, 수정 전까지 다른 언어로 잠시 바꾸라고 안내합니다. (3) [혼돈의 부름] 유나가 스킨을 착용한 상태로 [신수: 카즈란] 숙명의 스킬 발동 시 게임이 중단되는 현상. 이 3번에 대한 우회 방법이나 수정 시각은 공지에 없습니다.",
-            "11/20 패치 공지(14641953)에 있던 Ban Pick 포기 후 결산 화면 항목은 11/23 09:10 UTC 편집 이후 이 Known Issues 글에 더 이상 없습니다. 목록에서 빠졌다는 것만으로 수정 완료라고 보지 않습니다. 현재 상태는 이 Known Issues 글(11/23 09:10 UTC 편집 포함)을 기준으로 하며, 모든 항목이 해결되었다고 주장하지 않습니다.",
+            "공식 공지: [[STOVE 14640458|https://page.onstove.com/epicseven/global/view/14640458]] — “11/19(Thu) Known Issues Following the Update (Edited on 11/30 08:09 UTC)”.",
+            "공식 11/30 08:09 UTC 편집 기준으로, 항목 1·2의 문제 문장은 취소선 처리되어 있습니다. (1) 2+1 마석 핫딜 패키지 구매 시 Lv.85 마석 선택 상자 지급; (2) [번체] 6시대 에피소드 4-8 컷신 후 진행 불가. 그 아래 공식 문장은 취소선이 없습니다. 1번은 여전히 “will be fixed”이며 교환은 고객센터에 문의하라고 하고, 2번은 수정될 때까지 잠시 다른 언어로 바꾸라고 합니다. 이 페이지는 취소선만으로 별도의 공식 ‘수정 완료’ 발표로 보지 않습니다.",
+            "취소선이 없는 항목: (3) [혼돈의 부름] 유나가 스킨을 착용한 상태로 [신수: 카즈란] 숙명의 스킬 발동 시 게임이 중단됨 — 우회 방법이나 수정 시각 없음; (4) 일부 쿠폰 등록 문제 — 조사 동안 게임 내 쿠폰 등록 배너가 일시적으로 비활성화됨.",
+            "11/20 패치 공지(14641953)에 있던 Ban Pick 포기 후 결산 화면 항목은 이 Known Issues 글에 여전히 없습니다(이미 11/23 09:10 UTC 편집에서 빠짐). 목록에서 빠졌다는 것만으로 수정 완료라고 보지 않습니다. 현재 상태는 이 Known Issues 글(11/30 08:09 UTC 편집 포함)을 기준으로 하며, 모든 항목이 해결되었다고 주장하지 않습니다.",
             "링크: [[STOVE 14640458|https://page.onstove.com/epicseven/global/view/14640458]] · [[STOVE 14641953|https://page.onstove.com/epicseven/global/view/14641953]].",
-            "Last verified: 2026-11-24 10:10 Asia/Shanghai."
+            "Last verified: 2026-12-01 Asia/Shanghai."
           ],
           "STOVE 14640458 · 14641953"
         ],
@@ -11274,7 +11298,7 @@ export const CONTENT = {
           null
         ]
       ],
-      "cont": "활페이지 — Last verified 2026-11-29, Asia/Shanghai. 공식 STOVE/Steam 글이 날짜나 상태를 바꿀 때 갱신합니다.",
+      "cont": "활페이지 — Last verified 2026-12-01, Asia/Shanghai. 공식 STOVE/Steam 글이 날짜나 상태를 바꿀 때 갱신합니다.",
       "img_alt": "Epic Seven Steam 스크린샷 — Steam CDN",
       "answer": "최신 패치: 11/20 (금) 패치가 완료되었습니다. 08:30–09:30 UTC(16:30–17:30 Asia/Shanghai) 창은 종료되었습니다. 최신: 11/19 점검은 완료되었습니다. 공지된 창은 03:00–10:00 UTC(11:00–18:00 Asia/Shanghai)였고 09:30 UTC(17:30 Asia/Shanghai)에 조기 종료되었습니다. 보상은 게임 내 우편함으로 Leif ×6, 보관 7일이었으며 수령 기간은 11/20 14:59 UTC(22:59 Asia/Shanghai)에 끝났습니다. 지금 받는 안내가 아니라 지난 기록입니다. Version 8.7 2nd 업데이트: 2 Leif 업데이트 메일 수령은 11/21 10:30 UTC에 종료; Bunny Girl Maid Cecilia & Covert Service 계약 드롭률 업은 11/26 03:00 – 12/17 02:59 UTC(지금 열림); Call of Chaos 시즌 2는 점검 후 – 12/10 02:59 UTC; 영웅 7명 밸런스는 점검 후 적용. 3,000일 댓글 이벤트는 11/18 14:59 UTC 종료(2 Leif는 11/20 지급 예정, 시각 미공지); 당근 이벤트는 11/26 02:59 UTC에 종료. Moro Mystic과 Lucky Board는 11/19 02:59 UTC 종료, 사이드/Case Files는 12/10 02:59 UTC까지. Last verified 2026-11-26, Asia/Shanghai."
     },
@@ -11403,6 +11427,17 @@ export const CONTENT = {
       "lead": "官方公告使用 UTC；Asia/Shanghai 為 UTC+8。最新在上。摘要公開 STOVE／Steam——非完整補丁鏡像。",
       "cards": [
         [
+          "2026-12-01 — 官方已發布 E7WC 2026 決賽結果；Known Issues 已於 11/30 08:09 UTC 修訂",
+          [
+            "2026 年 12 月 1 日 Asia/Shanghai，本輪重新打開官方 STOVE 公告核對。官方結果公告（STOVE 14657729）標題為「E7WC 2026 Grand Final Match Result」，由 GM Dominiel 於 2026 年 11 月 30 日 10:00 UTC（Asia/Shanghai 18:00）發布。Known Issues 公告（STOVE 14640458）標題現為 Edited on 11/30 08:09 UTC（正文最後更新 11/30 07:09 UTC）。Foundry 活動公告標題仍為 Edited 11/24 06:03 UTC（STOVE 14571828）。Steam 新聞（appid 5019180）仍無晚於 2026 年 11 月 18 日 18:30 Asia/Shanghai Version 8.7 更新的新帖。本頁不編造修復、比分，或官方正文未寫出的名次。",
+            "官方 11/30 結果公告（STOVE 14657729）：E7WC 2026 冠軍為 Heir「Keith」。公告寫最終冠軍 [Keith] 將獲得 50,000 USD 獎金與冠軍特典，並可在官方 Epic Seven YouTube 頻道重看決賽。同一公告在「E7WC 2026 Grand Final Match Result」與「E7WC 2026 Champion & Final Standings」下另有官方圖片；本卡只記錄官方正文，不轉寫那些圖片。符合資格的應援留言參與者，2 Leif 仍訂於 2026/12/4（週五）發至遊戲內信箱，保存 7 天——發放尚未開始，這不是現在去領的指示。",
+            "官方 Known Issues 修訂（STOVE 14640458，標題「Edited on 11/30 08:09 UTC」）：第 1 項（購買 2+1 魔石優惠禮包時發放 Lv.85 魔石選擇箱）與第 2 項（[繁體中文] 第6時代故事 4-8 影片結束後無法繼續）的問題句已加刪除線。其下方官方說明未加刪除線：第 1 項仍寫「will be fixed」，並請向客服申請更換；第 2 項仍請在修復前暫時切換其他語言。本頁不把刪除線單獨當成另一次官方「已修復」宣布。未加刪除線：（3）【混沌的呼喚】尤娜穿戴造型時，發動宿命「神獸：卡茲瀾」的技能會導致遊戲中斷——公告未提供迴避方法或修復時刻；（4）部分兌換碼／優惠券登記異常——調查期間遊戲內兌換碼登記橫幅已暫時關閉。",
+            "未變且仍在進行：Cecilia 與 Covert Service 契約機率提升至 12/17 02:59 UTC（STOVE 14638143）；Emergency Mission! Catalyst Search 至 12/3 02:59 UTC（STOVE 14638258）；Daily Life of a Palace Maid 至各伺服器 12 月 17 日重置、Party Lost and Found 至 2026 年 12 月 17 日 02:59 UTC（STOVE 14638262）；Dirge of the End: Rewind 至 2026 年 12 月 17 日 02:59 UTC（STOVE 14638347）；Call of Chaos 第 2 季至 12/10 02:59 UTC，寬限期至 12/17 02:59 UTC。Foundry 成長郵件與 Steam 願望清單最晚 7 日保管窗仍已結束。尚未公布 12/10 維護時段。",
+            "目前路徑：[[E7WC 決賽|/e7wc-2026-grand-final/]]、[[卡池|/banners/]]、[[活動路線|/quests/#event-routes]]、[[領獎窗口|/quests/#claim-windows]]。"
+          ],
+          "STOVE 14657729 · 14640458 · 14571828 · 14650455 · 14638258 · 14638262 · 14638347 · 14638143"
+        ],
+        [
           "2026-11-29 — E7WC 應援留言窗已結束",
           [
             "2026 年 11 月 29 日 Asia/Shanghai，本輪重新打開官方 STOVE 公告核對。Known Issues 標題仍為 Edited on 11/23 09:10 UTC（STOVE 14640458）；Foundry 活動公告標題仍為 Edited 11/24 06:03 UTC（STOVE 14571828）。一般新聞看板最新的官方 Dominiel 帖仍是 2026 年 11 月 27 日發布的 14653314。本次無法讀取 Steam 新聞（API HTTP 403）。本頁不自創修復或決賽冠軍。",
@@ -11456,13 +11491,14 @@ export const CONTENT = {
           "STOVE 官方 2026-11-20"
         ],
         [
-          "2026-11-19 — 更新後已知問題（11/23 09:10 UTC 編輯）",
+          "2026-11-19 — 更新後已知問題（11/30 08:09 UTC 編輯）",
           [
-            "官方公告：[[STOVE 14640458|https://page.onstove.com/epicseven/global/view/14640458]] —「11/19(Thu) Known Issues Following the Update (Edited on 11/23 09:10 UTC)」。",
-            "依官方 11/23 09:10 UTC 編輯（繁中公告 14640455 標題為 11/23 17:05 修正），文中列出三項，並未寫成已修復。（1）購買「2+1魔石優惠禮包」時仍可能發放「Lv.85魔石選擇箱」，公告寫預計修正，若要更換請洽客服中心。（2）[繁體中文] 第6時代故事 4-8 影片結束後可能無法繼續，修正前請暫時切換其他語言進行該關。（3）【混沌的呼喚】尤娜穿戴造型時，發動宿命「神獸：卡茲瀾」的技能會導致遊戲中斷。第 3 項公告未提供迴避方法或修復時刻。",
-            "11/20 補丁公告（14641953）曾列出的 Ban Pick 放棄後結算畫面項目，在 11/23 09:10 UTC 編輯後的此 Known Issues 公告中已不再列出。本頁不把「未再列出」當成已修復。當前狀態以此 Known Issues 公告（含 11/23 09:10 UTC 編輯）為準，不主張所有列出項目均已解決。",
+            "官方公告：[[STOVE 14640458|https://page.onstove.com/epicseven/global/view/14640458]] —「11/19(Thu) Known Issues Following the Update (Edited on 11/30 08:09 UTC)」。",
+            "依官方 11/30 08:09 UTC 修訂，第 1、2 項的問題句已加刪除線。（1）購買「2+1魔石優惠禮包」時發放「Lv.85魔石選擇箱」；（2）[繁體中文] 第6時代故事 4-8 影片結束後無法繼續。其下方官方說明未加刪除線：第 1 項仍寫「will be fixed」，並請向客服申請更換；第 2 項仍請在修復前暫時切換其他語言。本頁不把刪除線單獨當成另一次官方「已修復」宣布。",
+            "未加刪除線：（3）【混沌的呼喚】尤娜穿戴造型時，發動宿命「神獸：卡茲瀾」的技能會導致遊戲中斷——公告未提供迴避方法或修復時刻；（4）部分兌換碼／優惠券登記異常——調查期間遊戲內兌換碼登記橫幅已暫時關閉。",
+            "11/20 補丁公告（14641953）曾列出的 Ban Pick 放棄後結算畫面項目，仍未出現在此 Known Issues 公告中（先前已在 11/23 09:10 UTC 編輯中移除）。本頁不把「未再列出」當成已修復。當前狀態以此 Known Issues 公告（含 11/30 08:09 UTC 編輯）為準，不主張所有列出項目均已解決。",
             "連結：[[STOVE 14640458|https://page.onstove.com/epicseven/global/view/14640458]] · [[STOVE 14641953|https://page.onstove.com/epicseven/global/view/14641953]]。",
-            "Last verified: 2026-11-24 10:10 Asia/Shanghai。"
+            "Last verified: 2026-12-01 Asia/Shanghai。"
           ],
           "STOVE 14640458 · 14641953"
         ],
@@ -11566,7 +11602,7 @@ export const CONTENT = {
           null
         ]
       ],
-      "cont": "活頁日誌 — Last verified 2026-11-29, Asia/Shanghai。官方 STOVE／Steam 貼文改變日期或狀態時更新。",
+      "cont": "活頁日誌 — Last verified 2026-12-01, Asia/Shanghai。官方 STOVE／Steam 貼文改變日期或狀態時更新。",
       "img_alt": "Epic Seven Steam 截圖 — Steam CDN",
       "answer": "最新補丁：11/20（週五）補丁已完成，08:30–09:30 UTC（16:30–17:30 Asia/Shanghai）窗口已結束。最新：11/19 維護已完成。公告窗口為 03:00–10:00 UTC（11:00–18:00 Asia/Shanghai），實際於 09:30 UTC（17:30 Asia/Shanghai）提前結束。補償為遊戲內信箱 Leif ×6、保存 7 天；領取期已於 11/20 14:59 UTC（22:59 Asia/Shanghai）結束，是過去的紀錄，不是現在可領。Version 8.7 第 2 彈：2 Leif 更新郵件領取已於 11/21 10:30 UTC 結束；Bunny Girl Maid Cecilia & Covert Service 契約提高掉率 11/26 03:00 – 12/17 02:59 UTC（現已開放）；Call of Chaos 第 2 賽季維護後 – 12/10 02:59 UTC；7 名英雄平衡於維護後套用。3,000 天留言活動已於 11/18 14:59 UTC 結束（2 Leif 預定 11/20 發放，未公布時刻）；收胡蘿蔔已於 11/26 02:59 UTC 結束。Moro Mystic 與 Lucky Board 已於 11/19 02:59 UTC 結束，支線／Case Files 仍至 12/10 02:59 UTC。Last verified 2026-11-26, Asia/Shanghai。"
     },
@@ -11576,6 +11612,17 @@ export const CONTENT = {
       "h1": "อัปเดต — ฮีโร่และอีเวนต์",
       "lead": "ประกาศทางการใช้เวลา UTC (Asia/Shanghai คือ UTC+8) ใหม่สุดขึ้นก่อน เราสรุปโพสต์สาธารณะของ STOVE / Steam — ไม่ใช่การมิเรอร์แพตช์ทั้งหมด",
       "cards": [
+        [
+          "2026-12-01 — ประกาศผล E7WC 2026 Grand Final ทางการแล้ว; Known Issues แก้ไข 11/30 08:09 UTC",
+          [
+            "ตรวจเมื่อ 1 ธันวาคม 2026, Asia/Shanghai โดยเปิดประกาศ STOVE ทางการในรอบนี้ โพสต์ผลทางการ (STOVE 14657729) ชื่อ “E7WC 2026 Grand Final Match Result” เผยแพร่ 30 พ.ย. 2026 10:00 UTC (18:00 Asia/Shanghai) โดย GM Dominiel โพสต์ Known Issues (STOVE 14640458) ตอนนี้ชื่อ Edited on 11/30 08:09 UTC (เนื้อหาอัปเดตล่าสุด 11/30 07:09 UTC) ประกาศอีเวนต์ Foundry ยังใช้ชื่อ Edited 11/24 06:03 UTC (STOVE 14571828) ข่าว Steam (appid 5019180) ยังไม่มีโพสต์ใหม่กว่าอัปเดต Version 8.7 วันที่ 18 พ.ย. 2026, 18:30 Asia/Shanghai หน้านี้ไม่สมมติการแก้ไข คะแนนแมตช์ หรืออันดับที่ข้อความทางการไม่ได้ระบุ",
+            "โพสต์ผลทางการ 11/30 (STOVE 14657729): แชมป์ E7WC 2026 คือ Heir “Keith” ประกาศระบุว่าแชมป์สุดท้าย [Keith] จะได้รับรางวัล 50,000 USD พร้อมรางวัลพิเศษของแชมป์ และสามารถดู Grand Final ย้อนหลังได้บนช่อง YouTube อย่างเป็นทางการของ Epic Seven โพสต์เดียวกันมีภาพทางการใต้ “E7WC 2026 Grand Final Match Result” และ “E7WC 2026 Champion & Final Standings” การ์ดนี้บันทึกเฉพาะข้อความทางการ และไม่ถอดความจากภาพเหล่านั้น 2 Leif สำหรับผู้ร่วมคอมเมนต์เชียร์ที่มีสิทธิ์ ยังกำหนดส่งเข้ากล่องจดหมายในเกมวันที่ 2026/12/4 (ศ.) เก็บ 7 วัน — ยังไม่ถึงกำหนด นี่ไม่ใช่คำแนะนำให้ไปรับตอนนี้",
+            "การแก้ไข Known Issues ทางการ (STOVE 14640458 ชื่อ “Edited on 11/30 08:09 UTC”): บรรทัดปัญหาของข้อ 1 (2+1 Mana Stone Hot Deal Pack ให้ Lv.85 Mana Stone Selection Chest) และข้อ 2 ([CHT] ตอน 6th World Episode Chapter 4-8 เล่นต่อไม่ได้หลังคัตซีน) ถูกขีดฆ่า ข้อความทางการใต้ข้อเหล่านั้นไม่ได้ถูกขีดฆ่า: ข้อ 1 ยังระบุว่า “will be fixed” และให้ติดต่อฝ่ายบริการเพื่อแลก ข้อ 2 ยังขอให้สลับภาษาชั่วคราวจนกว่าจะแก้ หน้านี้ไม่ถือว่าการขีดฆ่าเพียงอย่างเดียวเป็นการประกาศ “แก้ไขแล้ว” แยกต่างหาก ข้อที่ไม่ได้ขีดฆ่า: (3) [The Call of Chaos] เกมหยุดเมื่อสกิล Fate ของ [Guardian: Kazran] ทำงานขณะที่ Yuna สวมสกิน — ไม่มีวิธีเลี่ยงหรือเวลาแก้ไขทางการ; (4) ปัญหาการลงทะเบียนคูปองบางรายการ — แบนเนอร์ลงทะเบียนคูปองในเกมถูกปิดชั่วคราวระหว่างตรวจสอบ",
+            "ไม่เปลี่ยนแปลงและยังดำเนินอยู่: Cecilia และ Covert Service Covenant Drop Rate Up ถึง 12/17 02:59 UTC (STOVE 14638143); Emergency Mission! Catalyst Search ถึง 12/3 02:59 UTC (STOVE 14638258); Daily Life of a Palace Maid ถึงรีเซ็ตแต่ละเซิร์ฟเวอร์ 17 ธ.ค. และ Party Lost and Found ถึง 17 ธ.ค. 2026, 02:59 UTC (STOVE 14638262); Dirge of the End: Rewind ถึง 17 ธ.ค. 2026, 02:59 UTC (STOVE 14638347); Call of Chaos ซีซัน 2 ถึง 12/10 02:59 UTC ช่วงผ่อนผันถึง 12/17 02:59 UTC หน้าต่างเก็บ 7 วันล่าสุดของจดหมายเติบโต Foundry และวิชลิสต์ Steam ยังจบแล้ว ยังไม่มีประกาศนาฬิกาปิดปรับปรุง 12/10",
+            "เส้นทางปัจจุบัน: [[E7WC Grand Final|/e7wc-2026-grand-final/]], [[แบนเนอร์|/banners/]], [[เส้นทางอีเวนต์|/quests/#event-routes]], [[หน้าต่างรับรางวัล|/quests/#claim-windows]]."
+          ],
+          "STOVE 14657729 · 14640458 · 14571828 · 14650455 · 14638258 · 14638262 · 14638347 · 14638143"
+        ],
         [
           "2026-11-29 — หน้าต่างคอมเมนต์เชียร์ E7WC จบแล้ว",
           [
@@ -11630,13 +11677,14 @@ export const CONTENT = {
           "STOVE ทางการ 2026-11-20"
         ],
         [
-          "2026-11-19 — ปัญหาที่ทราบหลังอัปเดต (แก้ไข 11/23 09:10 UTC)",
+          "2026-11-19 — ปัญหาที่ทราบหลังอัปเดต (แก้ไข 11/30 08:09 UTC)",
           [
-            "ประกาศทางการ: [[STOVE 14640458|https://page.onstove.com/epicseven/global/view/14640458]] — “11/19(Thu) Known Issues Following the Update (Edited on 11/23 09:10 UTC)”",
-            "ณ การแก้ไขทางการ 11/23 09:10 UTC โพสต์ระบุสามรายการ และไม่ได้ทำเครื่องหมายว่าแก้ไขแล้ว: (1) 2+1 Mana Stone Hot Deal Pack ยังมอบ Lv.85 Mana Stone Selection Chest — โพสต์ยังระบุว่า “will be fixed” และให้ติดต่อฝ่ายบริการเพื่อแลก (2) [CHT] ตอน 6th World Episode Chapter 4-8 ภาษาจีนตัวเต็มยังเล่นต่อไม่ได้หลังคัตซีน — ยังขอให้สลับภาษาชั่วคราวจนกว่าจะแก้ (3) [The Call of Chaos] เกมหยุดเมื่อสกิล Fate ของ [Guardian: Kazran] ทำงานขณะที่ Yuna สวมสกิน โพสต์อย่างเป็นทางการไม่ได้เผยแพร่วิธีเลี่ยงหรือเวลาแก้ไขสำหรับข้อ 3",
-            "รายการหน้าจอสรุปผลหลังสละสิทธิ์ Ban Pick ที่ปรากฏในประกาศแพตช์ 11/20 (14641953) ไม่ได้อยู่ในโพสต์ Known Issues นี้อีกหลังการแก้ไข 11/23 09:10 UTC หน้านี้ไม่ถือว่าการหายไปคือการยืนยันว่าแก้แล้ว สถานะปัจจุบันยึดตามโพสต์ Known Issues นี้ (รวมการแก้ไข 11/23 09:10 UTC) และไม่ได้อ้างว่ารายการทั้งหมดได้รับการแก้ไขแล้ว",
+            "ประกาศทางการ: [[STOVE 14640458|https://page.onstove.com/epicseven/global/view/14640458]] — “11/19(Thu) Known Issues Following the Update (Edited on 11/30 08:09 UTC)”",
+            "ณ การแก้ไขทางการ 11/30 08:09 UTC บรรทัดปัญหาของข้อ 1 และข้อ 2 ถูกขีดฆ่า: (1) 2+1 Mana Stone Hot Deal Pack ให้ Lv.85 Mana Stone Selection Chest; (2) [CHT] ตอน 6th World Episode Chapter 4-8 เล่นต่อไม่ได้หลังคัตซีน ข้อความทางการใต้ข้อเหล่านั้นไม่ได้ถูกขีดฆ่า: ข้อ 1 ยังระบุว่า “will be fixed” และให้ติดต่อฝ่ายบริการเพื่อแลก ข้อ 2 ยังขอให้สลับภาษาชั่วคราวจนกว่าจะแก้ หน้านี้ไม่ถือว่าการขีดฆ่าเพียงอย่างเดียวเป็นการประกาศ “แก้ไขแล้ว” แยกต่างหาก",
+            "ข้อที่ไม่ได้ขีดฆ่า: (3) [The Call of Chaos] เกมหยุดเมื่อสกิล Fate ของ [Guardian: Kazran] ทำงานขณะที่ Yuna สวมสกิน — ไม่มีวิธีเลี่ยงหรือเวลาแก้ไขทางการ; (4) ปัญหาการลงทะเบียนคูปองบางรายการ — แบนเนอร์ลงทะเบียนคูปองในเกมถูกปิดชั่วคราวระหว่างตรวจสอบ",
+            "รายการหน้าจอสรุปผลหลังสละสิทธิ์ Ban Pick ที่ปรากฏในประกาศแพตช์ 11/20 (14641953) ยังไม่อยู่ในโพสต์ Known Issues นี้ (ถูกนำออกแล้วในการแก้ไข 11/23 09:10 UTC ก่อนหน้า) หน้านี้ไม่ถือว่าการหายไปคือการยืนยันว่าแก้แล้ว สถานะปัจจุบันยึดตามโพสต์ Known Issues นี้ (รวมการแก้ไข 11/30 08:09 UTC) และไม่ได้อ้างว่ารายการทั้งหมดได้รับการแก้ไขแล้ว",
             "ลิงก์: [[STOVE 14640458|https://page.onstove.com/epicseven/global/view/14640458]] · [[STOVE 14641953|https://page.onstove.com/epicseven/global/view/14641953]]",
-            "ตรวจสอบล่าสุด: 2026-11-24 10:10 Asia/Shanghai"
+            "ตรวจสอบล่าสุด: 2026-12-01 Asia/Shanghai"
           ],
           "STOVE 14640458 · 14641953"
         ],
@@ -11740,7 +11788,7 @@ export const CONTENT = {
           null
         ]
       ],
-      "cont": "บันทึก live — Last verified 2026-11-29, Asia/Shanghai อัปเดตเมื่อโพสต์ STOVE/Steam ทางการเปลี่ยนวันที่หรือสถานะ",
+      "cont": "บันทึก live — Last verified 2026-12-01, Asia/Shanghai อัปเดตเมื่อโพสต์ STOVE/Steam ทางการเปลี่ยนวันที่หรือสถานะ",
       "img_alt": "ภาพหน้าจอร้านค้า Steam ของ Epic Seven — อ้างอิงจาก Steam CDN",
       "answer": "แพตช์ล่าสุด: แพตช์ 11/20 (ศ.) เสร็จสิ้นแล้ว ช่วง 08:30–09:30 UTC (16:30–17:30 Asia/Shanghai) สิ้นสุดแล้ว ล่าสุด: ปิดปรับปรุง 11/19 เสร็จสิ้นแล้ว ประกาศช่วง 03:00–10:00 UTC (11:00–18:00 Asia/Shanghai) และจบก่อนกำหนด 09:30 UTC (17:30 Asia/Shanghai). ค่าชดเชยคือ Leif ×6 เข้ากล่องจดหมายในเกม เก็บ 7 วัน; ช่วงรับสิ้นสุด 11/20 14:59 UTC (22:59 Asia/Shanghai) จึงเป็นอดีต ไม่ใช่คำแนะนำให้รับตอนนี้. Version 8.7 ครั้งที่ 2: รับ 2 Leif จากอีเมลอัปเดตสิ้นสุด 11/21 10:30 UTC; Bunny Girl Maid Cecilia & Covert Service เพิ่มอัตรา 11/26 03:00 – 12/17 02:59 UTC (เปิดแล้ว); Call of Chaos ซีซัน 2 หลังปิดปรับปรุง – 12/10 02:59 UTC; ปรับสมดุล 7 ฮีโร่หลังปิดปรับปรุง. อีเวนต์คอมเมนต์ 3,000 วันสิ้นสุด 11/18 14:59 UTC (2 Leif กำหนด 11/20 ไม่ระบุเวลา); เก็บแครอทสิ้นสุด 11/26 02:59 UTC. Moro Mystic และ Lucky Board สิ้นสุด 11/19 02:59 UTC; ไซด์สตอรี่/Case Files ถึง 12/10 02:59 UTC. Last verified 2026-11-26, Asia/Shanghai."
     },
@@ -12353,13 +12401,14 @@ export const CONTENT = {
           ]
         ],
         [
-          "2026-11-19 — Known Issues following the update (edited 11/23 09:10 UTC)",
+          "2026-11-19 — Known Issues following the update (edited 11/30 08:09 UTC)",
           [
-            "Official notice: [[STOVE 14640458|https://page.onstove.com/epicseven/global/view/14640458]] — “11/19(Thu) Known Issues Following the Update (Edited on 11/23 09:10 UTC)”.",
-            "As of the official 11/23 09:10 UTC edit, the post lists three items and does not mark them resolved: (1) the 2+1 Mana Stone Hot Deal Pack still grants a Lv.85 Mana Stone Selection Chest — the post still says this “will be fixed”, and affected Heirs can contact Customer Service for an exchange; (2) [CHT] Traditional Chinese 6th World Episode Chapter 4-8 still cannot continue after the cutscene — the post still asks players to switch language temporarily until it is resolved; (3) [The Call of Chaos] the game stops when a [Guardian: Kazran] Fate skill activates while Yuna has a skin equipped. The official post does not publish a workaround or a fix time for item 3.",
-            "The Ban Pick forfeit settlement-screen item named in the 11/20 patch notice (14641953) is no longer listed in this Known Issues post after the 11/23 09:10 UTC edit. This page does not treat that absence as a confirmed fix. Current status is governed by this Known Issues post (including the 11/23 09:10 UTC edit). This page does not claim that every listed item is resolved.",
+            "Official notice: [[STOVE 14640458|https://page.onstove.com/epicseven/global/view/14640458]] — “11/19(Thu) Known Issues Following the Update (Edited on 11/30 08:09 UTC)”.",
+            "As of the official 11/30 08:09 UTC edit, the issue lines for items 1 and 2 are struck through: (1) the 2+1 Mana Stone Hot Deal Pack granting a Lv.85 Mana Stone Selection Chest; (2) [CHT] Traditional Chinese 6th World Episode Chapter 4-8 cannot continue after the cutscene. The official sentences under those items are not struck through: item 1 still says this “will be fixed” and that affected Heirs can contact Customer Service for an exchange; item 2 still asks players to switch language temporarily until it is resolved. This page does not treat strikethrough alone as a separate official “fixed” announcement.",
+            "Not struck through: (3) [The Call of Chaos] the game stops when a [Guardian: Kazran] Fate skill activates while Yuna has a skin equipped — the official post does not publish a workaround or a fix time; (4) an issue affecting the registration of some coupons — the in-game coupon registration banner has been temporarily disabled while they investigate.",
+            "The Ban Pick forfeit settlement-screen item named in the 11/20 patch notice (14641953) remains absent from this Known Issues post (it was already removed in the earlier 11/23 09:10 UTC edit). This page does not treat that absence as a confirmed fix. Current status is governed by this Known Issues post, including the 11/30 08:09 UTC edit. This page does not claim that every listed item is resolved.",
             "Links: [[STOVE 14640458|https://page.onstove.com/epicseven/global/view/14640458]] · [[STOVE 14641953|https://page.onstove.com/epicseven/global/view/14641953]].",
-            "Last verified: 2026-11-24 10:10 Asia/Shanghai."
+            "Last verified: 2026-12-01 Asia/Shanghai."
           ]
         ],
         [
@@ -12460,13 +12509,14 @@ export const CONTENT = {
           ]
         ],
         [
-          "2026-11-19 — 업데이트 후 알려진 문제(11/23 09:10 UTC 편집)",
+          "2026-11-19 — 업데이트 후 알려진 문제(11/30 08:09 UTC 편집)",
           [
-            "공식 공지: [[STOVE 14640458|https://page.onstove.com/epicseven/global/view/14640458]] — “11/19(Thu) Known Issues Following the Update (Edited on 11/23 09:10 UTC)”.",
-            "공식 11/23 09:10 UTC 편집(한국어 공지 14640457은 11/23 18:03 수정) 기준으로, 글은 세 항목을 적고 해결되었다고 하지 않습니다. (1) 2+1 마석 핫딜 패키지 구매 시 여전히 Lv.85 마석 선택 상자가 지급되며, 공지는 수정 예정이고 교환은 고객센터를 통해 문의하라고 합니다. (2) [번체] 6시대 에피소드 4-8은 컷신 후 진행이 불가할 수 있으며, 수정 전까지 다른 언어로 잠시 바꾸라고 안내합니다. (3) [혼돈의 부름] 유나가 스킨을 착용한 상태로 [신수: 카즈란] 숙명의 스킬 발동 시 게임이 중단되는 현상. 이 3번에 대한 우회 방법이나 수정 시각은 공지에 없습니다.",
-            "11/20 패치 공지(14641953)에 있던 Ban Pick 포기 후 결산 화면 항목은 11/23 09:10 UTC 편집 이후 이 Known Issues 글에 더 이상 없습니다. 목록에서 빠졌다는 것만으로 수정 완료라고 보지 않습니다. 현재 상태는 이 Known Issues 글(11/23 09:10 UTC 편집 포함)을 기준으로 하며, 모든 항목이 해결되었다고 주장하지 않습니다.",
+            "공식 공지: [[STOVE 14640458|https://page.onstove.com/epicseven/global/view/14640458]] — “11/19(Thu) Known Issues Following the Update (Edited on 11/30 08:09 UTC)”.",
+            "공식 11/30 08:09 UTC 편집 기준으로, 항목 1·2의 문제 문장은 취소선 처리되어 있습니다. (1) 2+1 마석 핫딜 패키지 구매 시 Lv.85 마석 선택 상자 지급; (2) [번체] 6시대 에피소드 4-8 컷신 후 진행 불가. 그 아래 공식 문장은 취소선이 없습니다. 1번은 여전히 “will be fixed”이며 교환은 고객센터에 문의하라고 하고, 2번은 수정될 때까지 잠시 다른 언어로 바꾸라고 합니다. 이 페이지는 취소선만으로 별도의 공식 ‘수정 완료’ 발표로 보지 않습니다.",
+            "취소선이 없는 항목: (3) [혼돈의 부름] 유나가 스킨을 착용한 상태로 [신수: 카즈란] 숙명의 스킬 발동 시 게임이 중단됨 — 우회 방법이나 수정 시각 없음; (4) 일부 쿠폰 등록 문제 — 조사 동안 게임 내 쿠폰 등록 배너가 일시적으로 비활성화됨.",
+            "11/20 패치 공지(14641953)에 있던 Ban Pick 포기 후 결산 화면 항목은 이 Known Issues 글에 여전히 없습니다(이미 11/23 09:10 UTC 편집에서 빠짐). 목록에서 빠졌다는 것만으로 수정 완료라고 보지 않습니다. 현재 상태는 이 Known Issues 글(11/30 08:09 UTC 편집 포함)을 기준으로 하며, 모든 항목이 해결되었다고 주장하지 않습니다.",
             "링크: [[STOVE 14640458|https://page.onstove.com/epicseven/global/view/14640458]] · [[STOVE 14641953|https://page.onstove.com/epicseven/global/view/14641953]].",
-            "Last verified: 2026-11-24 10:10 Asia/Shanghai."
+            "Last verified: 2026-12-01 Asia/Shanghai."
           ]
         ],
         [
@@ -12667,13 +12717,14 @@ export const CONTENT = {
           ]
         ],
         [
-          "2026-11-19 — 更新後已知問題（11/23 09:10 UTC 編輯）",
+          "2026-11-19 — 更新後已知問題（11/30 08:09 UTC 編輯）",
           [
-            "官方公告：[[STOVE 14640458|https://page.onstove.com/epicseven/global/view/14640458]] —「11/19(Thu) Known Issues Following the Update (Edited on 11/23 09:10 UTC)」。",
-            "依官方 11/23 09:10 UTC 編輯（繁中公告 14640455 標題為 11/23 17:05 修正），文中列出三項，並未寫成已修復。（1）購買「2+1魔石優惠禮包」時仍可能發放「Lv.85魔石選擇箱」，公告寫預計修正，若要更換請洽客服中心。（2）[繁體中文] 第6時代故事 4-8 影片結束後可能無法繼續，修正前請暫時切換其他語言進行該關。（3）【混沌的呼喚】尤娜穿戴造型時，發動宿命「神獸：卡茲瀾」的技能會導致遊戲中斷。第 3 項公告未提供迴避方法或修復時刻。",
-            "11/20 補丁公告（14641953）曾列出的 Ban Pick 放棄後結算畫面項目，在 11/23 09:10 UTC 編輯後的此 Known Issues 公告中已不再列出。本頁不把「未再列出」當成已修復。當前狀態以此 Known Issues 公告（含 11/23 09:10 UTC 編輯）為準，不主張所有列出項目均已解決。",
+            "官方公告：[[STOVE 14640458|https://page.onstove.com/epicseven/global/view/14640458]] —「11/19(Thu) Known Issues Following the Update (Edited on 11/30 08:09 UTC)」。",
+            "依官方 11/30 08:09 UTC 修訂，第 1、2 項的問題句已加刪除線。（1）購買「2+1魔石優惠禮包」時發放「Lv.85魔石選擇箱」；（2）[繁體中文] 第6時代故事 4-8 影片結束後無法繼續。其下方官方說明未加刪除線：第 1 項仍寫「will be fixed」，並請向客服申請更換；第 2 項仍請在修復前暫時切換其他語言。本頁不把刪除線單獨當成另一次官方「已修復」宣布。",
+            "未加刪除線：（3）【混沌的呼喚】尤娜穿戴造型時，發動宿命「神獸：卡茲瀾」的技能會導致遊戲中斷——公告未提供迴避方法或修復時刻；（4）部分兌換碼／優惠券登記異常——調查期間遊戲內兌換碼登記橫幅已暫時關閉。",
+            "11/20 補丁公告（14641953）曾列出的 Ban Pick 放棄後結算畫面項目，仍未出現在此 Known Issues 公告中（先前已在 11/23 09:10 UTC 編輯中移除）。本頁不把「未再列出」當成已修復。當前狀態以此 Known Issues 公告（含 11/30 08:09 UTC 編輯）為準，不主張所有列出項目均已解決。",
             "連結：[[STOVE 14640458|https://page.onstove.com/epicseven/global/view/14640458]] · [[STOVE 14641953|https://page.onstove.com/epicseven/global/view/14641953]]。",
-            "Last verified: 2026-11-24 10:10 Asia/Shanghai。"
+            "Last verified: 2026-12-01 Asia/Shanghai。"
           ]
         ],
         [
@@ -12773,13 +12824,14 @@ export const CONTENT = {
           ]
         ],
         [
-          "2026-11-19 — ปัญหาที่ทราบหลังอัปเดต (แก้ไข 11/23 09:10 UTC)",
+          "2026-11-19 — ปัญหาที่ทราบหลังอัปเดต (แก้ไข 11/30 08:09 UTC)",
           [
-            "ประกาศทางการ: [[STOVE 14640458|https://page.onstove.com/epicseven/global/view/14640458]] — “11/19(Thu) Known Issues Following the Update (Edited on 11/23 09:10 UTC)”",
-            "ณ การแก้ไขทางการ 11/23 09:10 UTC โพสต์ระบุสามรายการ และไม่ได้ทำเครื่องหมายว่าแก้ไขแล้ว: (1) 2+1 Mana Stone Hot Deal Pack ยังมอบ Lv.85 Mana Stone Selection Chest — โพสต์ยังระบุว่า “will be fixed” และให้ติดต่อฝ่ายบริการเพื่อแลก (2) [CHT] ตอน 6th World Episode Chapter 4-8 ภาษาจีนตัวเต็มยังเล่นต่อไม่ได้หลังคัตซีน — ยังขอให้สลับภาษาชั่วคราวจนกว่าจะแก้ (3) [The Call of Chaos] เกมหยุดเมื่อสกิล Fate ของ [Guardian: Kazran] ทำงานขณะที่ Yuna สวมสกิน โพสต์อย่างเป็นทางการไม่ได้เผยแพร่วิธีเลี่ยงหรือเวลาแก้ไขสำหรับข้อ 3",
-            "รายการหน้าจอสรุปผลหลังสละสิทธิ์ Ban Pick ที่ปรากฏในประกาศแพตช์ 11/20 (14641953) ไม่ได้อยู่ในโพสต์ Known Issues นี้อีกหลังการแก้ไข 11/23 09:10 UTC หน้านี้ไม่ถือว่าการหายไปคือการยืนยันว่าแก้แล้ว สถานะปัจจุบันยึดตามโพสต์ Known Issues นี้ (รวมการแก้ไข 11/23 09:10 UTC) และไม่ได้อ้างว่ารายการทั้งหมดได้รับการแก้ไขแล้ว",
+            "ประกาศทางการ: [[STOVE 14640458|https://page.onstove.com/epicseven/global/view/14640458]] — “11/19(Thu) Known Issues Following the Update (Edited on 11/30 08:09 UTC)”",
+            "ณ การแก้ไขทางการ 11/30 08:09 UTC บรรทัดปัญหาของข้อ 1 และข้อ 2 ถูกขีดฆ่า: (1) 2+1 Mana Stone Hot Deal Pack ให้ Lv.85 Mana Stone Selection Chest; (2) [CHT] ตอน 6th World Episode Chapter 4-8 เล่นต่อไม่ได้หลังคัตซีน ข้อความทางการใต้ข้อเหล่านั้นไม่ได้ถูกขีดฆ่า: ข้อ 1 ยังระบุว่า “will be fixed” และให้ติดต่อฝ่ายบริการเพื่อแลก ข้อ 2 ยังขอให้สลับภาษาชั่วคราวจนกว่าจะแก้ หน้านี้ไม่ถือว่าการขีดฆ่าเพียงอย่างเดียวเป็นการประกาศ “แก้ไขแล้ว” แยกต่างหาก",
+            "ข้อที่ไม่ได้ขีดฆ่า: (3) [The Call of Chaos] เกมหยุดเมื่อสกิล Fate ของ [Guardian: Kazran] ทำงานขณะที่ Yuna สวมสกิน — ไม่มีวิธีเลี่ยงหรือเวลาแก้ไขทางการ; (4) ปัญหาการลงทะเบียนคูปองบางรายการ — แบนเนอร์ลงทะเบียนคูปองในเกมถูกปิดชั่วคราวระหว่างตรวจสอบ",
+            "รายการหน้าจอสรุปผลหลังสละสิทธิ์ Ban Pick ที่ปรากฏในประกาศแพตช์ 11/20 (14641953) ยังไม่อยู่ในโพสต์ Known Issues นี้ (ถูกนำออกแล้วในการแก้ไข 11/23 09:10 UTC ก่อนหน้า) หน้านี้ไม่ถือว่าการหายไปคือการยืนยันว่าแก้แล้ว สถานะปัจจุบันยึดตามโพสต์ Known Issues นี้ (รวมการแก้ไข 11/30 08:09 UTC) และไม่ได้อ้างว่ารายการทั้งหมดได้รับการแก้ไขแล้ว",
             "ลิงก์: [[STOVE 14640458|https://page.onstove.com/epicseven/global/view/14640458]] · [[STOVE 14641953|https://page.onstove.com/epicseven/global/view/14641953]]",
-            "ตรวจสอบล่าสุด: 2026-11-24 10:10 Asia/Shanghai"
+            "ตรวจสอบล่าสุด: 2026-12-01 Asia/Shanghai"
           ]
         ],
         [
