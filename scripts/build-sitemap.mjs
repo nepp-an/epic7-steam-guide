@@ -64,6 +64,19 @@ function urlFor(locale, path) {
   return `${ORIGIN}/${locale}${path}`;
 }
 
+/** Honest lastmod only for URLs actually changed (or the forgotten 12-01 E7WC results ship). */
+const TODAY = '2026-12-02';
+const E7WC_RESULTS_SHIP = '2026-12-01';
+const LASTMOD_OVERRIDES = {
+  'https://epicsevensteam.com/updates/': TODAY,
+  'https://epicsevensteam.com/e7wc-2026-grand-final/': E7WC_RESULTS_SHIP,
+};
+for (const loc of ['ko', 'ja', 'zh-tw', 'th', 'es', 'pt', 'de', 'fr', 'pl']) {
+  LASTMOD_OVERRIDES[`${ORIGIN}/${loc}/secret-rabbit-hole/`] = TODAY;
+  LASTMOD_OVERRIDES[`${ORIGIN}/${loc}/updates/`] = TODAY;
+  LASTMOD_OVERRIDES[`${ORIGIN}/${loc}/banners/`] = TODAY;
+}
+
 /** English Steam page ↔ the nine old locale Steam guides (not the resource page). */
 function steamTierUrl(locale) {
   return locale === 'en' ? '/steam-tier-list/' : `/${locale}/tier-list/`;
@@ -95,10 +108,13 @@ for (const path of PATHS) {
       urlFor(altLocale, path),
     ]);
     alternates.push(['x-default', urlFor('en', path)]);
-    const lastmod = GROWTH_LOCALES.has(locale) && GROWTH_PATHS.has(path)
+    const locUrl = urlFor(locale, path);
+    const lastmod = LASTMOD_OVERRIDES[locUrl]
+      ? LASTMOD_OVERRIDES[locUrl]
+      : GROWTH_LOCALES.has(locale) && GROWTH_PATHS.has(path)
       ? GROWTH_CHANGED
       : LIVING_PATHS.has(path) ? LIVING_CHANGED : LAST_MOD;
-    pushUrl(urlFor(locale, path), lastmod, alternates, path === '/' ? '1.0' : '0.8');
+    pushUrl(locUrl, lastmod, alternates, path === '/' ? '1.0' : '0.8');
   }
 }
 for (const [locale] of CASE_FILES_LOCALES) {
@@ -181,9 +197,10 @@ pushUrl(`${ORIGIN}/team-builder/`, TEAM_BUILDER_CHANGED, [
  */
 const NEW_EN_PAGES_CHANGED = '2026-11-26';
 for (const path of ['/steam-beginner/', '/steam-vs-mobile/', '/summon-calculator/', '/already-registered/', '/wrong-bind/', '/transfer-vs-foundry/', '/epic-road/', '/e7wc-2026-grand-final/', '/call-of-chaos/']) {
-  pushUrl(`${ORIGIN}${path}`, NEW_EN_PAGES_CHANGED, [
-    ['en', `${ORIGIN}${path}`],
-    ['x-default', `${ORIGIN}${path}`],
+  const locUrl = `${ORIGIN}${path}`;
+  pushUrl(locUrl, LASTMOD_OVERRIDES[locUrl] || NEW_EN_PAGES_CHANGED, [
+    ['en', locUrl],
+    ['x-default', locUrl],
   ], '0.8');
 }
 

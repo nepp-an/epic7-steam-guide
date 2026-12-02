@@ -10170,37 +10170,37 @@ export const CONTENT = {
     },
     "ko": {
       "title": "Secret Rabbit♥Hole 사이드·이벤트",
-      "meta": "6주 사이드, 알렌시아 사건파일, 럭키보드, 로비팩. STOVE 인용 비공식 요약.",
+      "meta": "Secret Rabbit Hole 사이드와 알렌시아 사건파일은 2026년 12월 10일까지 진행됩니다. 럭키보드와 Moro Mystic 배너는 11월 19일에 종료되었습니다. STOVE를 인용한 비공식 요약입니다.",
       "h1": "Secret Rabbit♥Hole",
-      "lead": "Steam/파운드리 런칭과 함께하는 특별 사이드. 로비 아이콘으로 진입. STOVE 요약 — 인게임 일정이 바뀔 수 있음.",
-      "deadline_h2": "럭키보드 / Moro 종료 — 2026-11-19 02:59 UTC",
-      "deadline_text": "일일 조사/럭키보드와 병행 중이던 Bunny Girl Great Detective Moro Mystic 배너는 모두 2026-11-19 02:59 UTC에 종료되었습니다. 위시리스트 메일은 약 11/19 03:00 UTC입니다. Secret Rabbit♥Hole 사이드와 Case Files는 2026-12-10 02:59 UTC까지 계속되며 종료일은 그대로입니다. 이제 보드 티켓과 Leif 마일스톤을 새로 얻을 수 없고, 놓친 날은 복구되지 않습니다. 실제 일정은 게임 내와 STOVE에서 확인하고, 케이스 파일 정답은 여기서 공개하지 않습니다.",
+      "lead": "로비의 Secret Rabbit Hole 아이콘으로 들어가는 사이드 허브입니다. 사건파일과 사이드 스토리는 2026년 12월 10일까지 진행됩니다. 럭키보드는 11월 19일에 종료되었습니다. 내용은 STOVE를 인용하며, 인게임 타이머가 바뀔 수 있습니다.",
+      "deadline_h2": "럭키보드와 Moro — 2026년 11월 19일 종료",
+      "deadline_text": "럭키보드(일일 조사)와 병행 Moro Mystic 배너는 2026년 11월 19일에 종료되었습니다. 이 트랙의 티켓과 리프는 더 이상 받을 수 없으며, 놓친 날은 복구할 수 없습니다. Secret Rabbit♥Hole 사이드와 사건파일은 2026년 12월 10일까지 계속됩니다. 자세한 내용은 게임 안과 STOVE에서 확인하세요. 사건파일 정답은 여기에 공개하지 않습니다. 장비 참고: STOVE 10/29 Known Issues 공지(11/9 06:08 UTC 추가)는 이 사이드에서 보상된 장비의 능력치 상승이 이전보다 낮았다고 적습니다. 수정 전에 받은 후계자는 보정된 장비를 추가 보상으로 받습니다. 아이템 이름과 지급 시점은 공개되지 않았습니다. [[점검|/maintenance/]]과 [[공식 공지|https://page.onstove.com/epicSeven/global/view/14608118]]를 보세요.",
       "glance_h2": "한눈에",
       "th": [
-        "구성",
-        "기간(공지)",
+        "이벤트",
+        "상태",
         "메모"
       ],
       "rows": [
         [
-          "사이드 Secret Rabbit♥Hole",
-          "2026-10-29 → 2026-12-10 02:59 UTC",
-          "로비 아이콘→허브"
+          "사이드 스토리",
+          "2026년 12월 10일까지 진행.",
+          "로비의 Secret Rabbit Hole 아이콘으로 입장합니다."
         ],
         [
-          "든든한 조수 알렌시아 사건파일",
-          "사이드와 동일 → 2026-12-10 02:59 UTC",
-          "사건 3개 순차 해금"
+          "알렌시아 사건파일",
+          "사이드 스토리와 같은 기간, 2026년 12월 10일까지.",
+          "사건 3개가 순서대로 해금됩니다. 공략은 [[사건파일 가이드|/case-files/]]에 있습니다."
         ],
         [
-          "명탐정 일일수사 & 럭키보드",
-          "10/29 점검 후→11/19 02:59 UTC",
-          "일일 포인트→티켓/리프"
+          "럭키보드와 일일수사",
+          "2026년 11월 19일에 종료.",
+          "이 트랙의 일일 포인트, 티켓, 리프는 더 이상 받을 수 없습니다."
         ],
         [
           "바니걸 파티홀 로비팩",
-          "10/29 점검 후→12/10 02:59 UTC",
-          "스카이스톤 선택 구매"
+          "선택 구매 패키지, 공지 기간은 2026년 12월 10일까지.",
+          "스카이스톤 구매이며, 무료 이벤트 트랙이 아닙니다."
         ]
       ],
       "case_h2": "사건파일 — 진행 방식",
@@ -10212,42 +10212,42 @@ export const CONTENT = {
       ],
       "case_note": "STOVE 알렌시아 사건파일 요약. 범인 스포일러 가이드 아님.",
       "daily_h2": "일일수사 & 럭키보드",
-      "daily": "이벤트 기간(11/19 02:59 UTC 종료) 동안 모험/전투/아레나로 일일 포인트(공지상 하루 720 상한)를 모았고, 마일스톤에 럭키보드 티켓·리프가 있었습니다. 경로: 로비→이벤트→스페셜→Secret Rabbit♥Hole. 사이드와 Case Files는 12/10 02:59 UTC까지 계속됩니다.",
+      "daily": "이벤트 기간(2026년 11월 19일 종료)에는 모험, 전투, 아레나에서 일일 포인트(STOVE 기준 하루 720 상한)를 모았고, 마일스톤에 럭키보드 티켓과 리프가 있었습니다. 로비 이벤트 허브에서 입장합니다. 사이드와 사건파일은 2026년 12월 10일까지 계속됩니다.",
       "related_h2": "관련"
     },
     "ja": {
       "title": "Secret Rabbit♥Hole サイド＆イベント",
-      "meta": "6週サイド、アレンシア事件簿、ラッキーボード、ロビーパック。STOVE引用の非公式概要。",
+      "meta": "Secret Rabbit Hole のサイドとアレンシア事件簿は 2026年12月10日まで開催中です。ラッキーボードと Moro Mystic ガチャは 11月19日に終了しました。STOVE 引用の非公式概要です。",
       "h1": "Secret Rabbit♥Hole",
-      "lead": "Steam/ファウンドリ発売窓の特別サイド。ロビーアイコンから。STOVE要約 — ゲーム内日程は変動し得ます。",
-      "deadline_h2": "ラッキーボード / Moro 終了 — 2026-11-19 02:59 UTC",
-      "deadline_text": "毎日捜査／ラッキーボードと並行のBunny Girl Great Detective Moro Mysticガチャは、いずれも2026-11-19 02:59 UTCに終了しました。ウィッシュリストメールは約11/19 03:00 UTC。Secret Rabbit♥HoleサイドとCase Filesは2026-12-10 02:59 UTCまで続き、終了日は変わりません。ボードのチケットとLeifマイルストーンはもう獲得できず、抜けた日は取り戻せません。実際のタイマーはゲーム内とSTOVEで確認し、事件簿の答えは当頁では公開しません。",
+      "lead": "ロビーの Secret Rabbit Hole アイコンから入るサイドストーリーの拠点です。事件簿とサイドは 2026年12月10日まで開催。ラッキーボードは 11月19日に終了しました。要約は STOVE を参照しており、ゲーム内タイマーは変わることがあります。",
+      "deadline_h2": "ラッキーボードと Moro — 2026年11月19日終了",
+      "deadline_text": "ラッキーボード（毎日捜査）と並行の Moro Mystic ガチャは、2026年11月19日に終了しました。このトラックのチケットとリーフはもう入手できず、逃した日は回復できません。Secret Rabbit♥Hole サイドと事件簿は 2026年12月10日まで続きます。詳細はゲーム内と STOVE で確認してください。事件簿の答えはここには掲載しません。装備メモ: STOVE の 10/29 Known Issues 告知（11/9 06:08 UTC 追記）は、このサイドの報酬装備のステータス上昇が以前より低かったと記しています。修正前に入手した継承者には、補正された装備が追加報酬として届きます。アイテム名と配布時期は公開されていません。[[メンテナンス|/maintenance/]]と[[公式告知|https://page.onstove.com/epicSeven/global/view/14608118]]を参照してください。",
       "glance_h2": "一覧",
       "th": [
-        "内容",
-        "期間（告知）",
+        "イベント",
+        "状態",
         "メモ"
       ],
       "rows": [
         [
-          "サイド Secret Rabbit♥Hole",
-          "2026-10-29 → 2026-12-10 02:59 UTC",
-          "ロビー→ハブ"
+          "サイドストーリー",
+          "2026年12月10日まで開催。",
+          "ロビーの Secret Rabbit Hole アイコンから入ります。"
         ],
         [
-          "頼れる相棒アレンシア事件簿",
-          "サイドと同じ → 2026-12-10 02:59 UTC",
-          "事件3件を順解放"
+          "アレンシア事件簿",
+          "サイドと同じ期間、2026年12月10日まで。",
+          "事件は3件、順に解放されます。手順は英語の [[Case Files ガイド|https://epicsevensteam.com/case-files/]] を参照してください。"
         ],
         [
-          "名探偵の毎日捜査＆ラッキーボード",
-          "10/29メンテ後→11/19 02:59 UTC",
-          "毎日pt→チケット/リーフ"
+          "ラッキーボードと毎日捜査",
+          "2026年11月19日に終了。",
+          "このトラックの毎日ポイント、チケット、リーフはもう入手できません。"
         ],
         [
           "バニーパーティーホール・ロビーパック",
-          "10/29メンテ後→12/10 02:59 UTC",
-          "スカイストーン任意購入"
+          "任意のショップパック。告知期間は 2026年12月10日まで。",
+          "スカイストーン購入であり、無料イベントではありません。"
         ]
       ],
       "case_h2": "事件簿の進め方",
@@ -10259,42 +10259,42 @@ export const CONTENT = {
       ],
       "case_note": "STOVE事件簿告知の要約。犯人ネタバレガイドではありません。",
       "daily_h2": "毎日捜査＆ラッキーボード",
-      "daily": "冒険/戦闘/アリーナで毎日pt（告知上1日720上限）。マイルストーンに抽選券・リーフ。経路：ロビー→イベント→スペシャル→Secret Rabbit♥Hole。",
+      "daily": "イベント期間（2026年11月19日終了）は、冒険・戦闘・アリーナで毎日ポイント（STOVE 上の上限は 1日 720）を集め、マイルストーンにラッキーボードのチケットとリーフがありました。ロビーのイベントハブから入ります。サイドと事件簿は 2026年12月10日まで続きます。",
       "related_h2": "関連"
     },
     "zh-tw": {
       "title": "Secret Rabbit♥Hole 支線與活動",
-      "meta": "六週支線、Alencia 案件檔、幸運盤、大廳包。引述 STOVE 之非官方摘要。",
+      "meta": "Secret Rabbit Hole 支線與 Alencia 案件檔進行至 2026 年 12 月 10 日。幸運盤與 Moro Mystic 卡池已於 11 月 19 日結束。引述 STOVE 的非官方摘要。",
       "h1": "Secret Rabbit♥Hole",
-      "lead": "搭配 Steam／Foundry 上架窗口的特別支線。大廳圖示進入。摘要自 STOVE——遊戲內日程可能變動。",
-      "deadline_h2": "幸運盤／Moro 已結束——2026-11-19 02:59 UTC",
-      "deadline_text": "每日調查／幸運盤與並行的 Bunny Girl Great Detective Moro Mystic 卡池已於 2026-11-19 02:59 UTC 結束；願望清單信件約 11/19 03:00 UTC。Secret Rabbit♥Hole 支線與 Case Files 仍至 2026-12-10 02:59 UTC，結束日不變。現在已無法再取得棋盤抽獎券與 Leif 里程碑，漏掉的天數無法補回。實際資訊以遊戲內與 STOVE 為準；本頁不公布案件檔答案。",
+      "lead": "這是從大廳 Secret Rabbit Hole 圖示進入的支線活動樞紐。案件檔與支線進行至 2026 年 12 月 10 日。幸運盤已於 11 月 19 日結束。摘要引述 STOVE，遊戲內計時可能變動。",
+      "deadline_h2": "幸運盤與 Moro——已於 2026 年 11 月 19 日結束",
+      "deadline_text": "幸運盤（每日調查）與並行的 Moro Mystic 卡池已於 2026 年 11 月 19 日結束。此路線的抽獎券與 Leif 已無法再取得，錯過的日子也無法補回。Secret Rabbit♥Hole 支線與案件檔仍進行至 2026 年 12 月 10 日。請以遊戲內與 STOVE 為準；案件檔答案不在此公開。裝備說明：STOVE 10/29 Known Issues 公告（11/9 06:08 UTC 增補）指出，此支線獎勵裝備的能力值提升低於以往；在修正前已取得的繼承者將另行收到補正後的裝備。未公布道具名稱與發放時間。見[[維護|/maintenance/]]與[[官方公告|https://page.onstove.com/epicSeven/global/view/14608118]]。",
       "glance_h2": "一覽",
       "th": [
-        "項目",
-        "期間（公告）",
+        "活動",
+        "狀態",
         "備註"
       ],
       "rows": [
         [
-          "支線 Secret Rabbit♥Hole",
-          "2026-10-29 → 2026-12-10 02:59 UTC",
-          "大廳圖示→活動樞紐"
+          "支線",
+          "進行至 2026 年 12 月 10 日。",
+          "從大廳的 Secret Rabbit Hole 圖示進入。"
         ],
         [
-          "可靠搭檔 Alencia 案件檔",
-          "與支線相同 → 2026-12-10 02:59 UTC",
-          "三案依序解鎖"
+          "Alencia 案件檔",
+          "與支線同一期間，至 2026 年 12 月 10 日。",
+          "三個案件依序解鎖。流程見[[案件檔指南|/case-files/]]。"
         ],
         [
-          "名偵探每日調查與幸運盤",
-          "10/29 維護後→11/19 02:59 UTC",
-          "每日點數→抽獎券／Leif"
+          "幸運盤與每日調查",
+          "已於 2026 年 11 月 19 日結束。",
+          "此路線的每日點數、抽獎券與 Leif 已無法再取得。"
         ],
         [
           "兔女郎派對廳大廳包",
-          "10/29 維護後→12/10 02:59 UTC",
-          "可選天空石購買"
+          "可選商店組合，公告期間至 2026 年 12 月 10 日。",
+          "這是天空石購買，不是免費活動路線。"
         ]
       ],
       "case_h2": "案件檔怎麼玩",
@@ -10306,42 +10306,42 @@ export const CONTENT = {
       ],
       "case_note": "摘要自 STOVE Alencia 案件檔。非犯人劇透攻略。",
       "daily_h2": "每日調查與幸運盤",
-      "daily": "活動期間（已於 11/19 02:59 UTC 結束）冒險／戰鬥／競技場可賺每日點（公告上限 720／日），里程碑含幸運盤券與 Leif。路徑：大廳→活動→特別→Secret Rabbit♥Hole。支線與 Case Files 仍至 12/10 02:59 UTC。",
+      "daily": "活動期間（已於 2026 年 11 月 19 日結束）可從冒險、戰鬥與競技場獲得每日點數（STOVE 公告上限為每天 720），里程碑包含幸運盤券與 Leif。從大廳活動樞紐進入。支線與案件檔仍進行至 2026 年 12 月 10 日。",
       "related_h2": "相關"
     },
     "th": {
       "title": "Secret Rabbit♥Hole — เรื่องข้างเคียงและอีเวนต์",
-      "meta": "เรื่องข้างเคียง 6 สัปดาห์, Alencia Case Files, Lucky Board, แพ็กสำหรับล็อบบี้ ภาพรวมอิสระที่อ้างอิง STOVE",
+      "meta": "เรื่องข้างเคียง Secret Rabbit Hole และ Alencia Case Files เปิดถึง 10 ธันวาคม 2026 Lucky Board และแบนเนอร์ Moro Mystic สิ้นสุดแล้วเมื่อ 19 พฤศจิกายน สรุปอิสระที่อ้างอิง STOVE",
       "h1": "Secret Rabbit♥Hole",
-      "lead": "เรื่องข้างเคียงพิเศษในช่วงเปิดตัว Steam / Foundry เข้าผ่านไอคอน Secret Rabbit♥Hole ในล็อบบี้ สรุปอ้างอิง STOVE — กำหนดการในเกมอาจเปลี่ยนแปลงได้",
-      "deadline_h2": "Lucky Board / Moro — สิ้นสุดแล้ว 2026-11-19 02:59 UTC",
-      "deadline_text": "Daily Investigation / Lucky Board และแบนเนอร์ Bunny Girl Great Detective Moro Mystic ที่ขนานกันได้สิ้นสุดเมื่อ 2026-11-19 02:59 UTC; เมล wishlist ประมาณ 11/19 03:00 UTC. เรื่องข้างเคียง Secret Rabbit♥Hole และ Case Files ยังถึง 2026-12-10 02:59 UTC โดยไม่เปลี่ยนวันสิ้นสุด. ตอนนี้ไม่สามารถรับตั๋วบอร์ดและไมล์สโตน Leif เพิ่มได้แล้ว และวันที่พลาดกู้คืนไม่ได้. ตรวจสอบข้อมูลในเกมและบน STOVE; เฉลย Case Files ไม่ได้เผยแพร่ที่นี่",
+      "lead": "นี่คือศูนย์เรื่องข้างเคียง เข้าผ่านไอคอน Secret Rabbit Hole ในล็อบบี้ Case Files และเรื่องข้างเคียงเปิดถึง 10 ธันวาคม 2026 Lucky Board สิ้นสุดแล้วเมื่อ 19 พฤศจิกายน สรุปอ้างอิง STOVE และตัวจับเวลาในเกมอาจเปลี่ยนได้",
+      "deadline_h2": "Lucky Board และ Moro — สิ้นสุดแล้ว 19 พฤศจิกายน 2026",
+      "deadline_text": "Lucky Board (Daily Investigation) และแบนเนอร์ Moro Mystic ที่ขนานกันได้สิ้นสุดเมื่อ 19 พฤศจิกายน 2026 ตั๋วและ Leif จากเส้นนี้รับเพิ่มไม่ได้อีก และวันที่พลาดไปกู้คืนไม่ได้ เรื่องข้างเคียง Secret Rabbit♥Hole และ Case Files ยังเปิดถึง 10 ธันวาคม 2026 ยืนยันรายละเอียดในเกมและบน STOVE คำตอบ Case Files ไม่ได้เผยแพร่ที่นี่ หมายเหตุอุปกรณ์: ประกาศ Known Issues ของ STOVE วันที่ 10/29 (เพิ่ม 11/9 06:08 UTC) ระบุว่าค่าสถานะของอุปกรณ์รางวัลจากเรื่องข้างเคียงนี้ต่ำกว่าเดิม ทายาทที่ได้รับก่อนการแก้ไขจะได้รับอุปกรณ์ที่แก้ไขแล้วเป็นรางวัลเพิ่ม ไม่มีชื่อไอเท็มหรือเวลาจัดส่งในประกาศ ดู[[หน้าปิดปรับปรุง|/maintenance/]] และ[[ประกาศทางการ|https://page.onstove.com/epicSeven/global/view/14608118]]",
       "glance_h2": "ภาพรวม",
       "th": [
-        "รายการ",
-        "ช่วงเวลา (ตามที่ประกาศ)",
+        "อีเวนต์",
+        "สถานะ",
         "หมายเหตุ"
       ],
       "rows": [
         [
-          "เรื่องข้างเคียง Secret Rabbit♥Hole",
-          "2026-10-29 → 2026-12-10 02:59 UTC",
-          "ไอคอนล็อบบี้ → ศูนย์อีเวนต์"
+          "เรื่องข้างเคียง",
+          "เปิดถึง 10 ธันวาคม 2026",
+          "เข้าจากไอคอน Secret Rabbit Hole ในล็อบบี้"
         ],
         [
-          "Trusty Sidekick Alencia's Case Files",
-          "เหมือนเรื่องข้างเคียง → 2026-12-10 02:59 UTC",
-          "ปลดล็อก 3 คดีตามลำดับ"
+          "Alencia Case Files",
+          "ช่วงเดียวกับเรื่องข้างเคียง ถึง 10 ธันวาคม 2026",
+          "ปลดล็อก 3 คดีตามลำดับ วิธีเล่นอยู่ที่ [[คู่มือ Case Files|/case-files/]]"
         ],
         [
-          "Great Detective Daily Investigation & Lucky Board",
-          "10/29 หลังปิดปรับปรุง → 11/19 02:59 UTC",
-          "คะแนนรายวัน → ตั๋ว / Leif"
+          "Lucky Board และการสืบสวนรายวัน",
+          "สิ้นสุดแล้ว 19 พฤศจิกายน 2026",
+          "คะแนนรายวัน ตั๋ว และ Leif จากเส้นนี้รับเพิ่มไม่ได้อีก"
         ],
         [
           "Bunny Girl Party Hall Lobby Pack",
-          "10/29 หลังปิดปรับปรุง → 12/10 02:59 UTC",
-          "แพ็ก Skystone เสริม (ร้านค้า)"
+          "แพ็กเสริมในร้านค้า ช่วงที่ประกาศถึง 10 ธันวาคม 2026",
+          "เป็นการซื้อด้วย Skystone ไม่ใช่เส้นอีเวนต์ฟรี"
         ]
       ],
       "case_h2": "Case Files — วิธีเล่น",
@@ -10353,42 +10353,42 @@ export const CONTENT = {
       ],
       "case_note": "สรุปจาก STOVE — Alencia Case Files ไม่ใช่คู่มือสปอยล์เฉลยคนร้าย",
       "daily_h2": "Daily Investigation & Lucky Board",
-      "daily": "ในช่วงอีเวนต์ (สิ้นสุด 11/19 02:59 UTC) การเล่น adventure / battle / Arena ให้คะแนนรายวัน (เพดาน 720/วัน ตาม STOVE) และไมล์สโตนมีตั๋ว Lucky Board กับ Leif เส้นทาง: Lobby → Event → Special Event → Secret Rabbit♥Hole เรื่องข้างเคียงและ Case Files ยังถึง 12/10 02:59 UTC",
+      "daily": "ในช่วงอีเวนต์ (สิ้นสุดแล้ว 19 พฤศจิกายน 2026) การเล่นผจญภัย ต่อสู้ และ Arena ให้คะแนนรายวัน (เพดาน 720/วัน ตาม STOVE) และไมล์สโตนมีตั๋ว Lucky Board กับ Leif เข้าจากศูนย์อีเวนต์ในล็อบบี้ เรื่องข้างเคียงและ Case Files ยังเปิดถึง 10 ธันวาคม 2026",
       "related_h2": "ที่เกี่ยวข้อง"
     },
     "es": {
       "title": "Historia secundaria y eventos de Secret Rabbit♥Hole",
-      "meta": "Historia secundaria de seis semanas, Alencia Case Files, Lucky Board y pack de lobby. Resumen independiente que cita STOVE.",
+      "meta": "La historia secundaria Secret Rabbit Hole y Alencia Case Files siguen hasta el 10 de diciembre de 2026. El Lucky Board y el banner Moro Mystic terminaron el 19 de noviembre. Resumen independiente que cita STOVE.",
       "h1": "Secret Rabbit♥Hole",
-      "lead": "Historia secundaria especial con la ventana de lanzamiento de Steam y Foundry. Entra desde el icono de Secret Rabbit♥Hole en el lobby. Los resúmenes citan STOVE; los horarios pueden cambiar en el juego.",
-      "deadline_h2": "Lucky Board / Moro — finalizado el 2026-11-19 02:59 UTC",
-      "deadline_text": "La Daily Investigation / Lucky Board y el banner Mystic paralelo de Bunny Girl Great Detective Moro terminaron el 2026-11-19 02:59 UTC; el correo de wishlist llegó hacia el 11/19 03:00 UTC. La historia secundaria Secret Rabbit♥Hole y Case Files siguen hasta el 2026-12-10 02:59 UTC: esa fecha no cambia. Ya no se pueden ganar entradas ni hitos de Leif del tablero, y los días perdidos no se recuperan. Confirma el temporizador en el juego y en STOVE; aquí no se publican las respuestas de Case Files.",
+      "lead": "Este es el centro de la historia secundaria. Entra por el icono de Secret Rabbit Hole del lobby. Case Files y la historia secundaria siguen hasta el 10 de diciembre de 2026. El Lucky Board terminó el 19 de noviembre. Los resúmenes citan STOVE; el temporizador del juego puede cambiar.",
+      "deadline_h2": "Lucky Board y Moro — terminados el 19 de noviembre de 2026",
+      "deadline_text": "El Lucky Board (investigación diaria) y el banner Mystic paralelo de Moro terminaron el 19 de noviembre de 2026. Ya no se pueden conseguir las entradas ni los Leif de esta vía, y los días perdidos no se recuperan. La historia secundaria Secret Rabbit♥Hole y Case Files siguen hasta el 10 de diciembre de 2026. Confirma los detalles en el juego y en STOVE; las respuestas de Case Files no se publican aquí. Nota de equipo: el aviso de Known Issues de STOVE del 10/29 (añadido el 11/9 06:08 UTC) indica que las subidas de estadísticas del equipo recompensado en esta historia secundaria eran más bajas que antes; los herederos que lo obtuvieron antes de la corrección recibirán el equipo corregido como recompensa adicional. No se publicó el nombre del objeto ni el momento de la entrega. Véase [[mantenimiento|/maintenance/]] y el [[aviso oficial|https://page.onstove.com/epicSeven/global/view/14608118]].",
       "glance_h2": "De un vistazo",
       "th": [
-        "Elemento",
-        "Ventana (según lo publicado)",
+        "Evento",
+        "Estado",
         "Notas"
       ],
       "rows": [
         [
-          "Historia secundaria Secret Rabbit♥Hole",
-          "2026-10-29 → 2026-12-10 02:59 UTC",
-          "Icono del lobby → centro de eventos"
+          "Historia secundaria",
+          "Abierta hasta el 10 de diciembre de 2026.",
+          "Entra por el icono Secret Rabbit Hole del lobby."
         ],
         [
-          "Trusty Sidekick Alencia's Case Files",
-          "Igual que la historia secundaria → 2026-12-10 02:59 UTC",
-          "3 casos se desbloquean en secuencia"
+          "Alencia Case Files",
+          "La misma ventana que la historia secundaria, hasta el 10 de diciembre de 2026.",
+          "Se desbloquean tres casos en secuencia. La guía está en la página en inglés de [[Case Files|https://epicsevensteam.com/case-files/]]."
         ],
         [
-          "Great Detective Daily Investigation & Lucky Board",
-          "10/29 tras el mantenimiento → 11/19 02:59 UTC",
-          "Puntos diarios → entradas / Leif"
+          "Lucky Board e investigación diaria",
+          "Terminó el 19 de noviembre de 2026.",
+          "Ya no se pueden conseguir los puntos diarios, las entradas ni los Leif de esta vía."
         ],
         [
           "Bunny Girl Party Hall Lobby Pack",
-          "10/29 tras el mantenimiento → 12/10 02:59 UTC",
-          "Pack opcional de Skystone (tienda)"
+          "Pack opcional de la tienda, anunciado hasta el 10 de diciembre de 2026.",
+          "Es una compra con Skystone, no una vía de evento gratuita."
         ]
       ],
       "case_h2": "Case Files: cómo se juega",
@@ -10400,42 +10400,42 @@ export const CONTENT = {
       ],
       "case_note": "Parafraseado de STOVE: Alencia Case Files. No es una guía con spoilers de las respuestas sobre el culpable.",
       "daily_h2": "Daily Investigation & Lucky Board",
-      "daily": "Juega aventura, batalla o Arena para conseguir puntos diarios (límite de 720 al día según STOVE). Los hitos incluyen entradas de Lucky Board y Leif. Ruta: Lobby → Evento → Evento especial → Secret Rabbit♥Hole.",
+      "daily": "Durante el evento (terminó el 19 de noviembre de 2026), la aventura, la batalla y la Arena daban puntos diarios (tope de 720 al día según STOVE), y los hitos incluían entradas del Lucky Board y Leif. Entra desde el centro de eventos del lobby. La historia secundaria y Case Files siguen hasta el 10 de diciembre de 2026.",
       "related_h2": "Relacionado"
     },
     "pt": {
       "title": "História secundária e eventos de Secret Rabbit♥Hole",
-      "meta": "História secundária de seis semanas, Alencia Case Files, Lucky Board, pacote de lobby. Visão independente citando o STOVE.",
+      "meta": "A história secundária Secret Rabbit Hole e Alencia Case Files seguem até 10 de dezembro de 2026. O Lucky Board e o banner Moro Mystic terminaram em 19 de novembro. Visão independente que cita o STOVE.",
       "h1": "Secret Rabbit♥Hole",
-      "lead": "História secundária especial na janela de lançamento do Steam / Foundry. Entre pelo ícone Secret Rabbit♥Hole no lobby. Os resumos citam o STOVE — os calendários podem mudar no jogo.",
-      "deadline_h2": "Lucky Board / Moro — encerrado em 2026-11-19 02:59 UTC",
-      "deadline_text": "O Daily Investigation / Lucky Board e o banner Mystic paralelo da Bunny Girl Great Detective Moro terminaram em 2026-11-19 02:59 UTC; o e-mail de wishlist chegou perto de 11/19 03:00 UTC. A história secundária Secret Rabbit♥Hole e o Case Files continuam até 2026-12-10 02:59 UTC — essa data não muda. Não é mais possível ganhar tickets nem marcos de Leif do tabuleiro, e os dias perdidos não são recuperados. Confirme o timer no jogo e no STOVE; as respostas do Case Files não são publicadas aqui.",
+      "lead": "Este é o hub da história secundária. Entre pelo ícone Secret Rabbit Hole no lobby. Case Files e a história secundária seguem até 10 de dezembro de 2026. O Lucky Board terminou em 19 de novembro. Os resumos citam o STOVE; o timer no jogo pode mudar.",
+      "deadline_h2": "Lucky Board e Moro — encerrados em 19 de novembro de 2026",
+      "deadline_text": "O Lucky Board (investigação diária) e o banner Mystic paralelo de Moro terminaram em 19 de novembro de 2026. Tickets e Leif desta trilha não podem mais ser obtidos, e dias perdidos não são recuperados. A história secundária Secret Rabbit♥Hole e Case Files seguem até 10 de dezembro de 2026. Confirme os detalhes no jogo e no STOVE; as respostas de Case Files não são publicadas aqui. Nota de equipamento: o aviso de Known Issues da STOVE de 10/29 (acrescentado em 11/9 06:08 UTC) diz que os aumentos de atributo do equipamento recompensado nesta história secundária eram menores do que antes; herdeiros que o obtiveram antes da correção receberão o equipamento corrigido como recompensa adicional. Nome do item e horário de entrega não foram publicados. Veja [[manutenção|/maintenance/]] e o [[aviso oficial|https://page.onstove.com/epicSeven/global/view/14608118]].",
       "glance_h2": "Visão geral",
       "th": [
-        "Item",
-        "Janela (conforme divulgado)",
+        "Evento",
+        "Estado",
         "Notas"
       ],
       "rows": [
         [
-          "História secundária Secret Rabbit♥Hole",
-          "2026-10-29 → 2026-12-10 02:59 UTC",
-          "Ícone no lobby → hub do evento"
+          "História secundária",
+          "Aberta até 10 de dezembro de 2026.",
+          "Entre pelo ícone Secret Rabbit Hole no lobby."
         ],
         [
-          "Trusty Sidekick Alencia's Case Files",
-          "Igual à história secundária → 2026-12-10 02:59 UTC",
-          "3 casos liberados em sequência"
+          "Alencia Case Files",
+          "A mesma janela da história secundária, até 10 de dezembro de 2026.",
+          "Três casos são liberados em sequência. O passo a passo está na guia em inglês de [[Case Files|https://epicsevensteam.com/case-files/]]."
         ],
         [
-          "Great Detective Daily Investigation & Lucky Board",
-          "10/29 após a manutenção → 11/19 02:59 UTC",
-          "Pontos diários → tickets / Leif"
+          "Lucky Board e investigação diária",
+          "Encerrou em 19 de novembro de 2026.",
+          "Pontos diários, tickets e Leif desta trilha não podem mais ser obtidos."
         ],
         [
           "Bunny Girl Party Hall Lobby Pack",
-          "10/29 após a manutenção → 12/10 02:59 UTC",
-          "Pacote opcional de Skystone (loja)"
+          "Pacote opcional da loja, anunciado até 10 de dezembro de 2026.",
+          "É uma compra com Skystone, não uma trilha gratuita do evento."
         ]
       ],
       "case_h2": "Case Files — como funciona",
@@ -10447,42 +10447,42 @@ export const CONTENT = {
       ],
       "case_note": "Parafraseado do STOVE — Alencia Case Files. Não é um guia com spoilers das respostas do culpado.",
       "daily_h2": "Daily Investigation e Lucky Board",
-      "daily": "Jogue aventura / batalha / Arena para ganhar pontos diários (limite de 720/dia conforme o STOVE). Os marcos incluem tickets do Lucky Board e Leif. Caminho: Lobby → Evento → Evento Especial → Secret Rabbit♥Hole.",
+      "daily": "Durante o evento (encerrado em 19 de novembro de 2026), aventura, batalha e Arena davam pontos diários (limite de 720/dia conforme o STOVE), e os marcos incluíam tickets do Lucky Board e Leif. Entre pelo hub de eventos no lobby. A história secundária e Case Files seguem até 10 de dezembro de 2026.",
       "related_h2": "Relacionado"
     },
     "de": {
       "title": "Secret Rabbit♥Hole-Nebenstory & Events",
-      "meta": "Sechswöchige Nebenstory, Alencia Case Files, Lucky Board, Lobby-Paket. Unabhängige Übersicht mit STOVE-Quellen.",
+      "meta": "Die Secret-Rabbit-Hole-Nebenstory und Alencia Case Files laufen bis zum 10. Dezember 2026. Das Lucky Board und der Moro-Mystic-Banner endeten am 19. November. Unabhängige Übersicht mit STOVE-Quellen.",
       "h1": "Secret Rabbit♥Hole",
-      "lead": "Besondere Nebenstory zum Steam-/Foundry-Launch-Fenster. Einstieg über das Secret Rabbit♥Hole-Symbol in der Lobby. Zusammenfassungen zitieren STOVE — Zeitpläne können sich im Spiel ändern.",
-      "deadline_h2": "Lucky-Board / Moro — beendet am 2026-11-19 02:59 UTC",
-      "deadline_text": "Daily Investigation / Lucky Board und der parallele Bunny Girl Great Detective Moro Mystic-Banner endeten am 2026-11-19 02:59 UTC; die Wishlist-Mail kam etwa am 11/19 03:00 UTC. Die Secret Rabbit♥Hole-Nebenstory und Case Files laufen weiter bis 2026-12-10 02:59 UTC — dieses Enddatum bleibt. Board-Tickets und Leif-Meilensteine lassen sich nicht mehr verdienen, verpasste Tage nicht aufholen. Prüfe den Live-Timer im Spiel und auf STOVE; Antworten zu den Case Files werden hier nicht veröffentlicht.",
+      "lead": "Das ist der Hub der Nebenstory. Einstieg über das Secret-Rabbit-Hole-Symbol in der Lobby. Case Files und die Nebenstory laufen bis zum 10. Dezember 2026. Das Lucky Board endete am 19. November. Die Zusammenfassung zitiert STOVE; der Timer im Spiel kann sich ändern.",
+      "deadline_h2": "Lucky Board und Moro — beendet am 19. November 2026",
+      "deadline_text": "Das Lucky Board (tägliche Ermittlung) und der parallele Moro-Mystic-Banner endeten am 19. November 2026. Tickets und Leif aus dieser Spur sind nicht mehr erhältlich; verpasste Tage lassen sich nicht nachholen. Die Secret-Rabbit♥Hole-Nebenstory und Case Files laufen bis zum 10. Dezember 2026. Details bitte im Spiel und auf STOVE prüfen; Case-Files-Antworten werden hier nicht veröffentlicht. Ausrüstungshinweis: Der STOVE-Known-Issues-Hinweis vom 10/29 (ergänzt am 11/9 06:08 UTC) besagt, dass die Wertesteigerungen der in dieser Nebenstory belohnten Ausrüstung niedriger waren als zuvor; Erben, die sie vor der Korrektur erhalten haben, bekommen die korrigierte Ausrüstung als zusätzliche Belohnung. Gegenstandsname und Lieferzeit wurden nicht veröffentlicht. Siehe [[Wartung|/maintenance/]] und den [[offiziellen Hinweis|https://page.onstove.com/epicSeven/global/view/14608118]].",
       "glance_h2": "Auf einen Blick",
       "th": [
-        "Bereich",
-        "Zeitfenster (laut Ankündigung)",
+        "Event",
+        "Status",
         "Hinweise"
       ],
       "rows": [
         [
-          "Nebenstory Secret Rabbit♥Hole",
-          "2026-10-29 → 2026-12-10 02:59 UTC",
-          "Lobby-Symbol → Event-Hub"
+          "Nebenstory",
+          "Offen bis 10. Dezember 2026.",
+          "Einstieg über das Secret-Rabbit-Hole-Symbol in der Lobby."
         ],
         [
-          "Trusty Sidekick Alencia's Case Files",
-          "Wie die Nebenstory → 2026-12-10 02:59 UTC",
-          "3 Fälle werden nacheinander freigeschaltet"
+          "Alencia Case Files",
+          "Dasselbe Zeitfenster wie die Nebenstory, bis 10. Dezember 2026.",
+          "Drei Fälle werden nacheinander freigeschaltet. Die Anleitung steht im englischen [[Case-Files-Guide|https://epicsevensteam.com/case-files/]]."
         ],
         [
-          "Great Detective Daily Investigation & Lucky Board",
-          "10/29 nach Wartung → 11/19 02:59 UTC",
-          "Tägliche Punkte → Tickets / Leif"
+          "Lucky Board und tägliche Ermittlung",
+          "Beendet am 19. November 2026.",
+          "Tagespunkte, Tickets und Leif aus dieser Spur sind nicht mehr erhältlich."
         ],
         [
           "Bunny Girl Party Hall Lobby Pack",
-          "10/29 nach Wartung → 12/10 02:59 UTC",
-          "Optionales Skystone-Paket (Shop)"
+          "Optionales Shop-Paket, laut Ankündigung bis 10. Dezember 2026.",
+          "Ein Skystone-Kauf, keine kostenlose Event-Spur."
         ]
       ],
       "case_h2": "Case Files — so funktioniert es",
@@ -10494,42 +10494,42 @@ export const CONTENT = {
       ],
       "case_note": "Nach STOVE paraphrasiert — Alencia Case Files. Kein Spoiler-Guide für Täterantworten.",
       "daily_h2": "Daily Investigation & Lucky Board",
-      "daily": "Spiele Abenteuer / Kampf / Arena für tägliche Punkte (Limit 720/Tag laut STOVE). Zu den Meilensteinen gehören Lucky-Board-Tickets und Leif. Pfad: Lobby → Event → Special Event → Secret Rabbit♥Hole.",
+      "daily": "Während des Events (beendet am 19. November 2026) brachten Abenteuer, Kampf und Arena tägliche Punkte (Limit 720/Tag laut STOVE); zu den Meilensteinen gehörten Lucky-Board-Tickets und Leif. Einstieg über den Event-Hub in der Lobby. Nebenstory und Case Files laufen bis zum 10. Dezember 2026.",
       "related_h2": "Verwandte Themen"
     },
     "fr": {
       "title": "Secret Rabbit♥Hole — histoire annexe et événements",
-      "meta": "Histoire annexe de six semaines, Alencia Case Files, Lucky Board, pack de lobby. Aperçu indépendant citant STOVE.",
+      "meta": "L’histoire annexe Secret Rabbit Hole et Alencia Case Files courent jusqu’au 10 décembre 2026. Le Lucky Board et la bannière Moro Mystic se sont terminés le 19 novembre. Aperçu indépendant citant STOVE.",
       "h1": "Secret Rabbit♥Hole",
-      "lead": "Histoire annexe spéciale liée à la fenêtre de lancement Steam / Foundry. Entrez via l'icône Secret Rabbit♥Hole du lobby. Les résumés citent STOVE — les horaires peuvent changer en jeu.",
-      "deadline_h2": "Lucky Board / Moro — terminé le 2026-11-19 02:59 UTC",
-      "deadline_text": "La Daily Investigation / le Lucky Board et la bannière Mystic parallèle Bunny Girl Great Detective Moro ont pris fin le 2026-11-19 02:59 UTC ; le mail wishlist est arrivé vers le 11/19 03:00 UTC. L’histoire annexe Secret Rabbit♥Hole et Case Files continuent jusqu’au 2026-12-10 02:59 UTC — cette date ne change pas. Les tickets et jalons Leif du plateau ne peuvent plus être gagnés, et les jours manqués ne sont pas récupérables. Confirmez le minuteur en jeu et sur STOVE ; les réponses des Case Files ne sont pas publiées ici.",
+      "lead": "C’est le hub de l’histoire annexe. Entrez par l’icône Secret Rabbit Hole du lobby. Les Case Files et l’histoire annexe courent jusqu’au 10 décembre 2026. Le Lucky Board s’est terminé le 19 novembre. Les résumés citent STOVE ; le minuteur en jeu peut changer.",
+      "deadline_h2": "Lucky Board et Moro — terminés le 19 novembre 2026",
+      "deadline_text": "Le Lucky Board (enquête quotidienne) et la bannière Mystic parallèle de Moro se sont terminés le 19 novembre 2026. Les tickets et Leif de cette voie ne sont plus obtenables, et les jours manqués ne se rattrapent pas. L’histoire annexe Secret Rabbit♥Hole et les Case Files courent jusqu’au 10 décembre 2026. Confirmez les détails en jeu et sur STOVE ; les réponses des Case Files ne sont pas publiées ici. Note d’équipement : l’avis Known Issues STOVE du 10/29 (ajouté le 11/9 06:08 UTC) indique que les hausses de stats de l’équipement récompensé dans cette histoire annexe étaient plus basses qu’auparavant ; les héritiers qui l’ont obtenu avant la correction recevront l’équipement corrigé en récompense supplémentaire. Le nom de l’objet et le moment de la livraison n’ont pas été publiés. Voir [[maintenance|/maintenance/]] et l’[[avis officiel|https://page.onstove.com/epicSeven/global/view/14608118]].",
       "glance_h2": "En un coup d'œil",
       "th": [
-        "Élément",
-        "Fenêtre (telle qu'annoncée)",
+        "Événement",
+        "Statut",
         "Notes"
       ],
       "rows": [
         [
-          "Histoire annexe Secret Rabbit♥Hole",
-          "2026-10-29 → 2026-12-10 02:59 UTC",
-          "Icône du lobby → hub de l'événement"
+          "Histoire annexe",
+          "Ouverte jusqu’au 10 décembre 2026.",
+          "Entrez par l’icône Secret Rabbit Hole du lobby."
         ],
         [
-          "Trusty Sidekick Alencia's Case Files",
-          "Comme l'histoire annexe → 2026-12-10 02:59 UTC",
-          "3 affaires se débloquent en séquence"
+          "Alencia Case Files",
+          "La même fenêtre que l’histoire annexe, jusqu’au 10 décembre 2026.",
+          "Trois affaires se débloquent dans l’ordre. Le guide est sur la page anglaise des [[Case Files|https://epicsevensteam.com/case-files/]]."
         ],
         [
-          "Great Detective Daily Investigation & Lucky Board",
-          "10/29 après maintenance → 11/19 02:59 UTC",
-          "Points quotidiens → tickets / Leif"
+          "Lucky Board et enquête quotidienne",
+          "Terminés le 19 novembre 2026.",
+          "Les points quotidiens, tickets et Leif de cette voie ne sont plus obtenables."
         ],
         [
           "Bunny Girl Party Hall Lobby Pack",
-          "10/29 après maintenance → 12/10 02:59 UTC",
-          "Pack Skystone facultatif (boutique)"
+          "Pack facultatif de la boutique, annoncé jusqu’au 10 décembre 2026.",
+          "Achat en Skystone, pas une voie d’événement gratuite."
         ]
       ],
       "case_h2": "Case Files — comment ça se joue",
@@ -10541,42 +10541,42 @@ export const CONTENT = {
       ],
       "case_note": "Paraphrase de STOVE — Alencia Case Files. Ce n'est pas un guide avec spoilers sur les réponses du coupable.",
       "daily_h2": "Daily Investigation et Lucky Board",
-      "daily": "Jouez à l'aventure / aux combats / à l'Arena pour gagner des points quotidiens (plafond de 720/jour selon STOVE). Les jalons incluent des tickets Lucky Board et des Leif. Chemin : Lobby → Event → Special Event → Secret Rabbit♥Hole.",
+      "daily": "Pendant l’événement (terminé le 19 novembre 2026), l’aventure, les combats et l’Arena donnaient des points quotidiens (plafond de 720/jour selon STOVE), et les jalons incluaient des tickets Lucky Board et des Leif. Entrez par le hub d’événements du lobby. L’histoire annexe et les Case Files courent jusqu’au 10 décembre 2026.",
       "related_h2": "En lien"
     },
     "pl": {
       "title": "Historia poboczna Secret Rabbit♥Hole i wydarzenia",
-      "meta": "Sześciotygodniowa historia poboczna, Alencia Case Files, Lucky Board, pakiet lobby. Niezależne omówienie ze źródłem STOVE.",
+      "meta": "Historia poboczna Secret Rabbit Hole i Alencia Case Files trwają do 10 grudnia 2026. Lucky Board i banner Moro Mystic zakończyły się 19 listopada. Niezależne omówienie ze źródłem STOVE.",
       "h1": "Secret Rabbit♥Hole",
-      "lead": "Specjalna historia poboczna w oknie premiery Steam / Foundry. Wejdź przez ikonę Secret Rabbit♥Hole w lobby. Podsumowania cytują STOVE — harmonogramy mogą się zmienić w grze.",
-      "deadline_h2": "Lucky Board / Moro — zakończone 2026-11-19 02:59 UTC",
-      "deadline_text": "Daily Investigation / Lucky Board i równoległy banner Mystic Bunny Girl Great Detective Moro zakończyły się 2026-11-19 02:59 UTC; mail wishlist przyszedł około 11/19 03:00 UTC. Historia poboczna Secret Rabbit♥Hole i Case Files trwają nadal do 2026-12-10 02:59 UTC — ta data się nie zmienia. Biletów i kamieni milowych Leif z planszy nie da się już zdobyć, a pominiętych dni nie można nadrobić. Potwierdź licznik w grze i na STOVE; odpowiedzi Case Files nie są tu publikowane.",
+      "lead": "To centrum historii pobocznej. Wejdź przez ikonę Secret Rabbit Hole w lobby. Case Files i historia poboczna trwają do 10 grudnia 2026. Lucky Board zakończył się 19 listopada. Podsumowanie cytuje STOVE; timer w grze może się zmienić.",
+      "deadline_h2": "Lucky Board i Moro — zakończone 19 listopada 2026",
+      "deadline_text": "Lucky Board (codzienne śledztwo) i równoległy banner Mystic Moro zakończyły się 19 listopada 2026. Biletów i Leif z tej ścieżki nie da się już zdobyć, a pominiętych dni nie można odzyskać. Historia poboczna Secret Rabbit♥Hole i Case Files trwają do 10 grudnia 2026. Szczegóły potwierdź w grze i na STOVE; odpowiedzi Case Files nie są tu publikowane. Uwaga o ekwipunku: komunikat Known Issues STOVE z 10/29 (uzupełniony 11/9 06:08 UTC) podaje, że wzrosty statystyk ekwipunku z nagrody tej historii pobocznej były niższe niż wcześniej; spadkobiercy, którzy zdobyli go przed poprawką, otrzymają skorygowany ekwipunek jako dodatkową nagrodę. Nazwa przedmiotu i czas dostawy nie zostały podane. Zobacz [[konserwację|/maintenance/]] i [[oficjalny komunikat|https://page.onstove.com/epicSeven/global/view/14608118]].",
       "glance_h2": "W skrócie",
       "th": [
-        "Element",
-        "Okno (wg ogłoszenia)",
+        "Wydarzenie",
+        "Status",
         "Uwagi"
       ],
       "rows": [
         [
-          "Historia poboczna Secret Rabbit♥Hole",
-          "2026-10-29 → 2026-12-10 02:59 UTC",
-          "Ikona w lobby → centrum wydarzenia"
+          "Historia poboczna",
+          "Otwarta do 10 grudnia 2026.",
+          "Wejście przez ikonę Secret Rabbit Hole w lobby."
         ],
         [
-          "Trusty Sidekick Alencia's Case Files",
-          "Jak historia poboczna → 2026-12-10 02:59 UTC",
-          "3 sprawy odblokowują się po kolei"
+          "Alencia Case Files",
+          "To samo okno co historia poboczna, do 10 grudnia 2026.",
+          "Trzy sprawy odblokowują się po kolei. Opis kroków jest w angielskim [[przewodniku Case Files|https://epicsevensteam.com/case-files/]]."
         ],
         [
-          "Great Detective Daily Investigation i Lucky Board",
-          "10/29 po konserwacji → 11/19 02:59 UTC",
-          "Punkty dzienne → bilety / Leif"
+          "Lucky Board i codzienne śledztwo",
+          "Zakończone 19 listopada 2026.",
+          "Codziennych punktów, biletów i Leif z tej ścieżki nie da się już zdobyć."
         ],
         [
           "Bunny Girl Party Hall Lobby Pack",
-          "10/29 po konserwacji → 12/10 02:59 UTC",
-          "Opcjonalny pakiet Skystone (sklep)"
+          "Opcjonalny pakiet ze sklepu, według ogłoszenia do 10 grudnia 2026.",
+          "To zakup za Skystone, nie darmowa ścieżka wydarzenia."
         ]
       ],
       "case_h2": "Case Files — jak się gra",
@@ -10588,7 +10588,7 @@ export const CONTENT = {
       ],
       "case_note": "Sparafrazowane z STOVE — Alencia Case Files. To nie poradnik ze spoilerami odpowiedzi.",
       "daily_h2": "Daily Investigation i Lucky Board",
-      "daily": "Graj w przygodę / walkę / Arenę, aby zdobywać punkty dzienne (limit 720/dzień według STOVE). Kamienie milowe obejmują bilety Lucky Board i Leif. Ścieżka: Lobby → Wydarzenie → Wydarzenie specjalne → Secret Rabbit♥Hole.",
+      "daily": "W trakcie wydarzenia (zakończonego 19 listopada 2026) przygoda, walka i Arena dawały punkty dzienne (limit 720/dzień według STOVE), a kamienie milowe obejmowały bilety Lucky Board i Leif. Wejście przez centrum wydarzeń w lobby. Historia poboczna i Case Files trwają do 10 grudnia 2026.",
       "related_h2": "Powiązane"
     }
   },
@@ -10639,12 +10639,12 @@ export const CONTENT = {
       "pickup_kicker": "종료된 픽업 · 2026년 11월 26일 02:59 UTC 마감",
       "pickup_h2": "버니 걸 마피아 유핀",
       "pickup_artifact": "5★ 아티팩트 A Boss's Dignity",
-      "pickup_window": "2026-11-05 03:00 → 2026-11-26 02:59 UTC",
+      "pickup_window": "2026년 11월 26일에 종료 (기간 11월 5–26일).",
       "pickup_body": "이 한정 픽업 창은 종료되었습니다. 유핀의 소환 비용·확률·천장·대상 캐릭터는 게임 내 배너가 기준이었으며, 이 페이지는 공개 일정만 정리합니다. 다음 카드의 세실리아 규칙은 해당 배너에만 적용됩니다. 재화를 쓰기 전에 [[파운드리 캘린더|/foundry/]], [[파운드리 길드전|/foundry/#guild-war]], [[영웅|/heroes/]]을 확인하세요.",
       "pickup_note": "창은 2026년 11월 26일 02:59 UTC에 종료되었습니다. 공식 공지 14606225. 다음 카드의 세실리아 규칙은 그 배너에만 적용됩니다. 루나는 이번 픽업이 아닙니다.",
       "next_kicker": "현재 픽업 · 지금 진행 중",
       "next_h2": "버니 걸 메이드 세실리아 & Covert Service",
-      "next_window": "2026-11-26 03:00 → 2026-12-17 02:59 UTC",
+      "next_window": "2026년 12월 17일까지 진행.",
       "next_body": "Covenant 픽업. 공식 11/19 공지가 이 배너의 규칙을 제시합니다: 소환할 때마다 카운터가 1 감소(최대 120회); 120회 소환 후에도 픽업 영웅을 얻지 못하면 다음 소환은 해당 영웅 100% 확정; 픽업 영웅을 획득하면 카운터가 초기화됩니다. 이 배너에서 픽업 5★ 버니 걸 메이드 세실리아의 확률은 1%이며 다른 5★ 영웅은 소환되지 않습니다. 이 규칙은 이 세실리아 배너에만 적용되며 유핀 또는 다른 배너에 적용하지 마세요. 개인 카운터와 계정 상태는 여전히 클라이언트에서만 확인할 수 있습니다.",
       "next_note": "2026년 11월 26일 03:00 UTC부터 열려 있습니다. 뽑기 전에 STOVE 공지와 게임 내 배너를 다시 확인하세요.",
       "next_source": "STOVE 14638143",
@@ -10676,7 +10676,7 @@ export const CONTENT = {
       "pickup_kicker": "終了したピックアップ · 11/26 02:59 UTC に終了",
       "pickup_h2": "バニーガール・マフィア・ユフィン",
       "pickup_artifact": "5★アーティファクト A Boss's Dignity",
-      "pickup_window": "2026-11-05 03:00 → 2026-11-26 02:59 UTC",
+      "pickup_window": "2026年11月26日に終了（開催は 11月5–26日）。",
       "pickup_body": "この限定ピックアップ枠は終了しました。召喚コスト・天井・対象キャラはゲーム内バナーが基準で、当頁は公開日程のみを整理します。消費前に[[ファウンドリ日程|/foundry/]]、[[ファウンドリのギルド戦|/foundry/#guild-war]]、[[英雄|/heroes/]]を確認してください。",
       "pickup_note": "この枠は 11/26 02:59 UTCに終了しました。天井・確率はクライアント内のみで、ルナはこのピックアップではありません。",
       "pickup_source": "STOVE告知",
@@ -10707,12 +10707,12 @@ export const CONTENT = {
       "pickup_kicker": "已結束的 Pickup · 2026年11月26日 02:59 UTC 關閉",
       "pickup_h2": "兔女郎黑手黨 優芬妮",
       "pickup_artifact": "5★ 神器 A Boss's Dignity",
-      "pickup_window": "2026-11-05 03:00 → 2026-11-26 02:59 UTC",
+      "pickup_window": "已於 2026 年 11 月 26 日結束（期間為 11 月 5–26 日）。",
       "pickup_body": "此限定 Pickup 窗口已結束。優芬妮的召喚成本、機率、保底與適用角色以遊戲內卡池為準；本頁只整理公開時程。下一張卡的賽西莉亞規則只適用於該卡池。投入資源前請看[[Foundry 日程|/foundry/]]、[[Foundry 公會戰|/foundry/#guild-war]]與[[英雄|/heroes/]]。",
       "pickup_note": "窗口已於2026年11月26日 02:59 UTC結束，官方公告 14606225。下一張卡的賽西莉亞規則只適用於該卡池。Luna 不是本期 Pickup。",
       "next_kicker": "目前 Pickup · 現已開放",
       "next_h2": "兔女郎女僕 賽西莉亞 & Covert Service",
-      "next_window": "2026-11-26 03:00 → 2026-12-17 02:59 UTC",
+      "next_window": "進行至 2026 年 12 月 17 日。",
       "next_body": "Covenant Pickup。官方 11/19 公告公布本卡池規則：每次召喚使計數減 1（最多 120 次）；120 次後仍未取得 pickup 英雄，下一次召喚 100% 為該英雄；取得 pickup 英雄後計數重置。本卡池 pickup 5★ 兔女郎女僕 賽西莉亞機率為 1%，且不會出現其他 5★ 英雄。這些規則只適用於本賽西莉亞卡池，請勿套用到優芬妮或其他卡池。個人剩餘計數與帳號狀態仍只能在客戶端查看。",
       "next_note": "已於2026年11月26日 03:00 UTC開放。抽之前請再核 STOVE 公告與遊戲內卡池。",
       "next_source": "STOVE 14638143",
@@ -10744,12 +10744,12 @@ export const CONTENT = {
       "pickup_kicker": "pickup ที่จบแล้ว · ปิด 26 พ.ย. 2026 02:59 UTC",
       "pickup_h2": "Bunny Girl Mafia Yufine",
       "pickup_artifact": "อาร์ติแฟกต์ 5★ A Boss's Dignity",
-      "pickup_window": "2026-11-05 03:00 → 2026-11-26 02:59 UTC",
+      "pickup_window": "สิ้นสุดแล้ว 26 พฤศจิกายน 2026 (เปิด 5–26 พฤศจิกายน)",
       "pickup_body": "ช่วง pickup จำกัดนี้จบแล้ว สำหรับ Yufine แบนเนอร์ในไคลเอนต์เป็นหลักสำหรับค่าใช้จ่าย อัตรา pity และตัวละครที่เข้าร่วม; หน้านี้ติดตามเฉพาะกำหนดการสาธารณะ กฎ Cecilia ในบัตรถัดไปใช้เฉพาะตู้นั้น ตรวจ [[ปฏิทิน Foundry|/foundry/]], [[Guild War บน Foundry|/foundry/#guild-war]] และ [[ฮีโร่|/heroes/]] ก่อนใช้จ่าย",
       "pickup_note": "ช่วงนี้จบแล้วเมื่อ 26 พ.ย. 2026 02:59 UTC ประกาศทางการ 14606225 กฎ Cecilia ในบัตรถัดไปใช้เฉพาะตู้นั้น Luna ไม่ใช่ pickup นี้",
       "next_kicker": "pickup ปัจจุบัน · เปิดอยู่ตอนนี้",
       "next_h2": "Bunny Girl Maid Cecilia & Covert Service",
-      "next_window": "2026-11-26 03:00 → 2026-12-17 02:59 UTC",
+      "next_window": "เปิดถึง 17 ธันวาคม 2026",
       "next_body": "Covenant rate-up ประกาศทางการ 11/19 กำหนดกฎของตู้นี้: การอัญเชิญแต่ละครั้งลดตัวนับลง 1 (สูงสุด 120 ครั้ง); หากยังไม่ได้รับฮีโร่ featured หลัง 120 ครั้ง การอัญเชิญครั้งถัดไปรับประกัน 100% ว่าเป็นฮีโร่ตัวนั้น; เมื่อได้รับฮีโร่ featured ตัวนับจะรีเซ็ต ในตู้นี้ฮีโร่ featured 5★ Bunny Girl Maid Cecilia มีอัตรา 1% และจะไม่มีฮีโร่ 5★ ตัวอื่นออกมา กฎเหล่านี้ใช้เฉพาะตู้ Cecilia นี้เท่านั้น อย่านำไปใช้กับ Yufine หรือตู้อื่น จำนวนครั้งคงเหลือและสถานะบัญชีส่วนตัวยังดูได้เฉพาะในไคลเอนต์",
       "next_note": "เปิดแล้วตั้งแต่ 26 พ.ย. 2026 03:00 UTC ตรวจประกาศ STOVE และแบนเนอร์ในไคลเอนต์อีกครั้งก่อนสุ่ม",
       "next_source": "STOVE 14638143",
@@ -10781,7 +10781,7 @@ export const CONTENT = {
       "pickup_kicker": "Pickup finalizado · cerrado el 26 nov 2026, 02:59 UTC",
       "pickup_h2": "Bunny Girl Mafia Yufine",
       "pickup_artifact": "Artefacto 5★ A Boss's Dignity",
-      "pickup_window": "2026-11-05 03:00 → 2026-11-26 02:59 UTC",
+      "pickup_window": "Terminó el 26 de noviembre de 2026 (del 5 al 26 de noviembre).",
       "pickup_body": "Esta ventana de pickup limitado ha terminado. El banner del cliente es la referencia para el coste, la garantía y los personajes elegibles; esta página solo sigue el calendario público. Consulta el [[calendario de Foundry|/foundry/]], [[Guild War en Foundry|/foundry/#guild-war]] y los [[héroes|/heroes/]] antes de gastar.",
       "pickup_note": "Esta ventana terminó el 26 nov 2026, 02:59 UTC. La garantía y los porcentajes solo están en el cliente; Luna no es este pickup.",
       "pickup_source": "Anuncios de STOVE",
@@ -10812,7 +10812,7 @@ export const CONTENT = {
       "pickup_kicker": "Pickup encerrado · fechado em 26 nov 2026, 02:59 UTC",
       "pickup_h2": "Bunny Girl Mafia Yufine",
       "pickup_artifact": "Artefato 5★ A Boss's Dignity",
-      "pickup_window": "2026-11-05 03:00 → 2026-11-26 02:59 UTC",
+      "pickup_window": "Encerrou em 26 de novembro de 2026 (durou de 5 a 26 de novembro).",
       "pickup_body": "Esta janela de pickup limitado encerrou. O banner no cliente é a autoridade para custo, pity e personagens elegíveis; esta página só acompanha o calendário público. Confira o [[calendário do Foundry|/foundry/]], a [[Guild War no Foundry|/foundry/#guild-war]] e os [[heróis|/heroes/]] antes de gastar.",
       "pickup_note": "Esta janela encerrou em 26 nov 2026, 02:59 UTC. Pity e taxas são só no cliente; Luna não é este pickup.",
       "pickup_source": "Anúncios do STOVE",
@@ -10843,7 +10843,7 @@ export const CONTENT = {
       "pickup_kicker": "Beendetes Pickup · geschlossen am 26. Nov. 2026, 02:59 UTC",
       "pickup_h2": "Bunny Girl Mafia Yufine",
       "pickup_artifact": "5★-Artefakt A Boss's Dignity",
-      "pickup_window": "2026-11-05 03:00 → 2026-11-26 02:59 UTC",
+      "pickup_window": "Beendet am 26. November 2026 (lief vom 5. bis 26. November).",
       "pickup_body": "Dieses limitierte Pickup-Fenster ist beendet. Das Banner im Client ist maßgeblich für Kosten, Pity und berechtigte Charaktere; diese Seite verfolgt nur den öffentlichen Zeitplan. Prüfe den [[Foundry-Kalender|/foundry/]], [[Guild War auf Foundry|/foundry/#guild-war]] und die [[Helden|/heroes/]], bevor du ziehst.",
       "pickup_note": "Dieses Fenster endete am 26. Nov. 2026, 02:59 UTC. Pity und Raten gibt es nur im Client; Luna ist nicht dieses Pickup.",
       "pickup_source": "STOVE-Ankündigungen",
@@ -10874,7 +10874,7 @@ export const CONTENT = {
       "pickup_kicker": "Sélection terminée · close le 26 nov. 2026, 02:59 UTC",
       "pickup_h2": "Bunny Girl Mafia Yufine",
       "pickup_artifact": "Artefact 5★ A Boss's Dignity",
-      "pickup_window": "2026-11-05 03:00 → 2026-11-26 02:59 UTC",
+      "pickup_window": "Terminée le 26 novembre 2026 (du 5 au 26 novembre).",
       "pickup_body": "Cette fenêtre de sélection limitée est terminée. La bannière en jeu fait autorité pour le coût, la pitié et les personnages éligibles ; cette page ne suit que le calendrier public. Consultez le [[calendrier Foundry|/foundry/]], [[Guild War sur Foundry|/foundry/#guild-war]] et les [[héros|/heroes/]] avant de dépenser.",
       "pickup_note": "Cette fenêtre s'est close le 26 nov. 2026, 02:59 UTC. La pitié et les taux sont uniquement dans le client ; Luna n'est pas cette sélection.",
       "pickup_source": "Annonces STOVE",
@@ -10905,7 +10905,7 @@ export const CONTENT = {
       "pickup_kicker": "Zakończony pickup · zamknięty 26 lis 2026, 02:59 UTC",
       "pickup_h2": "Bunny Girl Mafia Yufine",
       "pickup_artifact": "5★ artefakt A Boss's Dignity",
-      "pickup_window": "2026-11-05 03:00 → 2026-11-26 02:59 UTC",
+      "pickup_window": "Zakończone 26 listopada 2026 (trwało 5–26 listopada).",
       "pickup_body": "To limitowane okno pickupu się zakończyło. Baner w kliencie jest wyrocznią co do kosztu, pity i kwalifikujących się postaci; ta strona śledzi tylko publiczny harmonogram. Przed wydaniem sprawdź [[kalendarz Foundry|/foundry/]], [[Guild War na Foundry|/foundry/#guild-war]] i [[bohaterów|/heroes/]].",
       "pickup_note": "To okno zakończyło się 26 lis 2026, 02:59 UTC. Pity i szanse są tylko w kliencie; Luna nie jest tym pickupem.",
       "pickup_source": "Ogłoszenia STOVE",
@@ -10936,6 +10936,14 @@ export const CONTENT = {
       "h1": "Epic Seven Patch Notes — Version 8.7 and Known Issues",
       "lead": "These Epic Seven patch notes are listed newest first. Official notices use UTC (Asia/Shanghai is UTC+8). Maintenance windows, known issues, and patch history also live on [[the maintenance log|/maintenance/]]. We summarize public STOVE / Steam posts — this is not a full official patch mirror.",
       "cards": [
+        [
+          "2026-12-02 — Official preview scheduled: Psyche, on the official Epic Seven YouTube channel",
+          [
+            "Checked 2 December 2026, Asia/Shanghai, against official STOVE notice 14658745, titled “Upcoming Preview: Psyche”, published 1 Dec 2026, 10:00 UTC (18:00 Asia/Shanghai) by GM Dominiel on Merurin's Mailbox. Official plaintext: “The preview will be unveiled on the official Epic Seven YouTube channel on December 2 (Wed)!” The same post links https://youtube.com/@EpicSeven. This page does not invent a clock time, a kit, or a claim that the video is already published.",
+            "Official links: [[STOVE 14658745|https://page.onstove.com/epicseven/global/view/14658745]] · [[official Epic Seven YouTube|https://youtube.com/@EpicSeven]]."
+          ],
+          "STOVE 14658745"
+        ],
         [
           "2026-12-01 — Official E7WC 2026 Grand Final results posted; Known Issues edited 11/30 08:09 UTC",
           [
@@ -11112,7 +11120,7 @@ export const CONTENT = {
           null
         ]
       ],
-      "cont": "Living log — last verified 2026-12-01, Asia/Shanghai. Updated when an official STOVE/Steam post changes a date or status.",
+      "cont": "Living log — last verified 2026-12-02, Asia/Shanghai. Updated when an official STOVE/Steam post changes a date or status.",
       "img_alt": "Steam store screenshot for Epic Seven — Steam CDN citation",
       "answer": "The latest official Epic Seven patches have already gone live: Version 8.7’s 19 November update and the completed 20 November patch. Cecilia’s rate-up is open through 17 December 2026, and Call of Chaos Season 2 runs through 10 December. Past compensation mails are closed. Known issues and the full official notes are summarized below — confirm any newer post on STOVE."
     },
@@ -11122,6 +11130,14 @@ export const CONTENT = {
       "h1": "업데이트 — 영웅·이벤트",
       "lead": "공식 공지는 UTC를 사용합니다. Asia/Shanghai는 UTC+8입니다. 최신 우선. 공개 STOVE/Steam 요약 — 전체 패치 미러 아님.",
       "cards": [
+        [
+          "2026-12-02 — 공식 프리뷰 예정: Psyche, 공식 Epic Seven YouTube 채널",
+          [
+            "2026년 12월 2일 Asia/Shanghai, 공식 STOVE 공지 14658745를 다시 열었습니다. 제목은 “Upcoming Preview: Psyche”이며, GM Dominiel이 Merurin's Mailbox에 2026년 12월 1일 10:00 UTC(Asia/Shanghai 18:00)에 게시했습니다. 공식 본문: “The preview will be unveiled on the official Epic Seven YouTube channel on December 2 (Wed)!” 같은 글은 https://youtube.com/@EpicSeven 를 링크합니다. 이 페이지는 시각, 키트, 또는 영상이 이미 올라왔다는 주장을 만들어 내지 않습니다.",
+            "공식 링크: [[STOVE 14658745|https://page.onstove.com/epicseven/global/view/14658745]] · [[공식 Epic Seven YouTube|https://youtube.com/@EpicSeven]]."
+          ],
+          "STOVE 14658745"
+        ],
         [
           "2026-12-01 — 공식 E7WC 2026 결승 결과 게시, Known Issues는 11/30 08:09 UTC 편집",
           [
@@ -11298,9 +11314,9 @@ export const CONTENT = {
           null
         ]
       ],
-      "cont": "활페이지 — Last verified 2026-12-01, Asia/Shanghai. 공식 STOVE/Steam 글이 날짜나 상태를 바꿀 때 갱신합니다.",
+      "cont": "활페이지 — Last verified 2026-12-02, Asia/Shanghai. 공식 STOVE/Steam 글이 날짜나 상태를 바꿀 때 갱신합니다.",
       "img_alt": "Epic Seven Steam 스크린샷 — Steam CDN",
-      "answer": "최신 패치: 11/20 (금) 패치가 완료되었습니다. 08:30–09:30 UTC(16:30–17:30 Asia/Shanghai) 창은 종료되었습니다. 최신: 11/19 점검은 완료되었습니다. 공지된 창은 03:00–10:00 UTC(11:00–18:00 Asia/Shanghai)였고 09:30 UTC(17:30 Asia/Shanghai)에 조기 종료되었습니다. 보상은 게임 내 우편함으로 Leif ×6, 보관 7일이었으며 수령 기간은 11/20 14:59 UTC(22:59 Asia/Shanghai)에 끝났습니다. 지금 받는 안내가 아니라 지난 기록입니다. Version 8.7 2nd 업데이트: 2 Leif 업데이트 메일 수령은 11/21 10:30 UTC에 종료; Bunny Girl Maid Cecilia & Covert Service 계약 드롭률 업은 11/26 03:00 – 12/17 02:59 UTC(지금 열림); Call of Chaos 시즌 2는 점검 후 – 12/10 02:59 UTC; 영웅 7명 밸런스는 점검 후 적용. 3,000일 댓글 이벤트는 11/18 14:59 UTC 종료(2 Leif는 11/20 지급 예정, 시각 미공지); 당근 이벤트는 11/26 02:59 UTC에 종료. Moro Mystic과 Lucky Board는 11/19 02:59 UTC 종료, 사이드/Case Files는 12/10 02:59 UTC까지. Last verified 2026-11-26, Asia/Shanghai."
+      "answer": "최신 패치: 11/20 (금) 패치가 완료되었습니다. 08:30–09:30 UTC(16:30–17:30 Asia/Shanghai) 창은 종료되었습니다. 최신: 11/19 점검은 완료되었습니다. 공지된 창은 03:00–10:00 UTC(11:00–18:00 Asia/Shanghai)였고 09:30 UTC(17:30 Asia/Shanghai)에 조기 종료되었습니다. 보상은 게임 내 우편함으로 Leif ×6, 보관 7일이었으며 수령 기간은 11/20 14:59 UTC(22:59 Asia/Shanghai)에 끝났습니다. 지금 받는 안내가 아니라 지난 기록입니다. Version 8.7 2nd 업데이트: 2 Leif 업데이트 메일 수령은 11/21 10:30 UTC에 종료; Bunny Girl Maid Cecilia & Covert Service 계약 드롭률 업은 11/26 03:00 – 12/17 02:59 UTC(지금 열림); Call of Chaos 시즌 2는 점검 후 – 12/10 02:59 UTC; 영웅 7명 밸런스는 점검 후 적용. 3,000일 댓글 이벤트는 11/18 14:59 UTC 종료(2 Leif는 11/20 지급 예정, 시각 미공지); 당근 이벤트는 11/26 02:59 UTC에 종료. Moro Mystic과 Lucky Board는 11/19 02:59 UTC 종료, 사이드/Case Files는 12/10 02:59 UTC까지. Last verified 2026-12-02, Asia/Shanghai."
     },
     "ja": {
       "title": "更新 — 英雄＆イベント",
@@ -11308,6 +11324,14 @@ export const CONTENT = {
       "h1": "更新 — 英雄＆イベント",
       "lead": "公式告知の時刻はUTCです。Asia/ShanghaiはUTC+8です。新しい順。公開STOVE/Steamの要約 — 完全パッチミラーではありません。",
       "cards": [
+        [
+          "2026-12-02 — 公式プレビュー予定: Psyche（公式 Epic Seven YouTube チャンネル）",
+          [
+            "2026年12月2日 Asia/Shanghai、公式 STOVE 告知 14658745 を確認しました。タイトルは “Upcoming Preview: Psyche”。GM Dominiel が Merurin's Mailbox に 2026年12月1日 10:00 UTC（Asia/Shanghai 18:00）に投稿しています。公式本文: “The preview will be unveiled on the official Epic Seven YouTube channel on December 2 (Wed)!” 同じ投稿は https://youtube.com/@EpicSeven をリンクしています。このページは公開時刻、キット、または動画がすでに公開済みであるという主張を作りません。",
+            "公式リンク: [[STOVE 14658745|https://page.onstove.com/epicseven/global/view/14658745]] · [[公式 Epic Seven YouTube|https://youtube.com/@EpicSeven]]."
+          ],
+          "STOVE 14658745"
+        ],
         [
           "2026-11-20 — パッチ完了：08:30–09:30 UTC の枠は終了",
           [
@@ -11416,9 +11440,9 @@ export const CONTENT = {
           null
         ]
       ],
-      "cont": "Living log — Last verified 2026-11-26, Asia/Shanghai。公式STOVE/Steamの告知で日付や状態が変わったときに更新します。",
+      "cont": "Living log — Last verified 2026-12-02, Asia/Shanghai。公式STOVE/Steamの告知で日付や状態が変わったときに更新します。",
       "img_alt": "Epic Seven Steamスクリーンショット — Steam CDN",
-      "answer": "最新パッチ：11/20（金）パッチは完了し、08:30–09:30 UTC（16:30–17:30 Asia/Shanghai）の枠は終了しました。最新：11/19メンテは完了しました。告知枠は03:00–10:00 UTC（11:00–18:00 Asia/Shanghai）で、09:30 UTC（17:30 Asia/Shanghai）に30分早く終了。補償はゲーム内メールのLeif ×6、保管7日で、受取期間は11/20 14:59 UTC（22:59 Asia/Shanghai）に終了済みです。現在の受取案内ではありません。Version 8.7第2弾：2 Leifアップデートメールの受取は11/21 10:30 UTCに終了。Bunny Girl Maid Cecilia＆Covert ServiceのCovenant率アップは11/26 03:00–12/17 02:59 UTC（現在開催中）。Call of Chaosシーズン2はメンテ後–12/10 02:59 UTC。7名のバランスはメンテ後に適用済み。3,000日コメントは11/18 14:59 UTC終了（2 Leifは11/20予定、時刻未公表）、Carrotsは11/26 02:59 UTCに終了。MoroとLucky Boardは11/19 02:59 UTC終了、サイドとCase Filesは12/10 02:59 UTCまで。Last verified 2026-11-26, Asia/Shanghai。"
+      "answer": "最新パッチ：11/20（金）パッチは完了し、08:30–09:30 UTC（16:30–17:30 Asia/Shanghai）の枠は終了しました。最新：11/19メンテは完了しました。告知枠は03:00–10:00 UTC（11:00–18:00 Asia/Shanghai）で、09:30 UTC（17:30 Asia/Shanghai）に30分早く終了。補償はゲーム内メールのLeif ×6、保管7日で、受取期間は11/20 14:59 UTC（22:59 Asia/Shanghai）に終了済みです。現在の受取案内ではありません。Version 8.7第2弾：2 Leifアップデートメールの受取は11/21 10:30 UTCに終了。Bunny Girl Maid Cecilia＆Covert ServiceのCovenant率アップは11/26 03:00–12/17 02:59 UTC（現在開催中）。Call of Chaosシーズン2はメンテ後–12/10 02:59 UTC。7名のバランスはメンテ後に適用済み。3,000日コメントは11/18 14:59 UTC終了（2 Leifは11/20予定、時刻未公表）、Carrotsは11/26 02:59 UTCに終了。MoroとLucky Boardは11/19 02:59 UTC終了、サイドとCase Filesは12/10 02:59 UTCまで。Last verified 2026-12-02, Asia/Shanghai。"
     },
     "zh-tw": {
       "title": "更新 — 英雄與活動",
@@ -11426,6 +11450,14 @@ export const CONTENT = {
       "h1": "更新 — 英雄與活動",
       "lead": "官方公告使用 UTC；Asia/Shanghai 為 UTC+8。最新在上。摘要公開 STOVE／Steam——非完整補丁鏡像。",
       "cards": [
+        [
+          "2026-12-02 — 官方預告已排程：Psyche，將於官方 Epic Seven YouTube 頻道公開",
+          [
+            "2026 年 12 月 2 日 Asia/Shanghai，核對官方 STOVE 公告 14658745，標題為 “Upcoming Preview: Psyche”，由 GM Dominiel 於 Merurin's Mailbox 在 2026 年 12 月 1 日 10:00 UTC（Asia/Shanghai 18:00）發布。官方正文：“The preview will be unveiled on the official Epic Seven YouTube channel on December 2 (Wed)!” 同一公告附上 https://youtube.com/@EpicSeven。本頁不編造公開時刻、技能組，也不宣稱影片已經上架。",
+            "官方連結：[[STOVE 14658745|https://page.onstove.com/epicseven/global/view/14658745]] · [[官方 Epic Seven YouTube|https://youtube.com/@EpicSeven]]。"
+          ],
+          "STOVE 14658745"
+        ],
         [
           "2026-12-01 — 官方已發布 E7WC 2026 決賽結果；Known Issues 已於 11/30 08:09 UTC 修訂",
           [
@@ -11602,9 +11634,9 @@ export const CONTENT = {
           null
         ]
       ],
-      "cont": "活頁日誌 — Last verified 2026-12-01, Asia/Shanghai。官方 STOVE／Steam 貼文改變日期或狀態時更新。",
+      "cont": "活頁日誌 — Last verified 2026-12-02, Asia/Shanghai。官方 STOVE／Steam 貼文改變日期或狀態時更新。",
       "img_alt": "Epic Seven Steam 截圖 — Steam CDN",
-      "answer": "最新補丁：11/20（週五）補丁已完成，08:30–09:30 UTC（16:30–17:30 Asia/Shanghai）窗口已結束。最新：11/19 維護已完成。公告窗口為 03:00–10:00 UTC（11:00–18:00 Asia/Shanghai），實際於 09:30 UTC（17:30 Asia/Shanghai）提前結束。補償為遊戲內信箱 Leif ×6、保存 7 天；領取期已於 11/20 14:59 UTC（22:59 Asia/Shanghai）結束，是過去的紀錄，不是現在可領。Version 8.7 第 2 彈：2 Leif 更新郵件領取已於 11/21 10:30 UTC 結束；Bunny Girl Maid Cecilia & Covert Service 契約提高掉率 11/26 03:00 – 12/17 02:59 UTC（現已開放）；Call of Chaos 第 2 賽季維護後 – 12/10 02:59 UTC；7 名英雄平衡於維護後套用。3,000 天留言活動已於 11/18 14:59 UTC 結束（2 Leif 預定 11/20 發放，未公布時刻）；收胡蘿蔔已於 11/26 02:59 UTC 結束。Moro Mystic 與 Lucky Board 已於 11/19 02:59 UTC 結束，支線／Case Files 仍至 12/10 02:59 UTC。Last verified 2026-11-26, Asia/Shanghai。"
+      "answer": "最新補丁：11/20（週五）補丁已完成，08:30–09:30 UTC（16:30–17:30 Asia/Shanghai）窗口已結束。最新：11/19 維護已完成。公告窗口為 03:00–10:00 UTC（11:00–18:00 Asia/Shanghai），實際於 09:30 UTC（17:30 Asia/Shanghai）提前結束。補償為遊戲內信箱 Leif ×6、保存 7 天；領取期已於 11/20 14:59 UTC（22:59 Asia/Shanghai）結束，是過去的紀錄，不是現在可領。Version 8.7 第 2 彈：2 Leif 更新郵件領取已於 11/21 10:30 UTC 結束；Bunny Girl Maid Cecilia & Covert Service 契約提高掉率 11/26 03:00 – 12/17 02:59 UTC（現已開放）；Call of Chaos 第 2 賽季維護後 – 12/10 02:59 UTC；7 名英雄平衡於維護後套用。3,000 天留言活動已於 11/18 14:59 UTC 結束（2 Leif 預定 11/20 發放，未公布時刻）；收胡蘿蔔已於 11/26 02:59 UTC 結束。Moro Mystic 與 Lucky Board 已於 11/19 02:59 UTC 結束，支線／Case Files 仍至 12/10 02:59 UTC。Last verified 2026-12-02, Asia/Shanghai。"
     },
     "th": {
       "title": "อัปเดต Epic Seven — ฮีโร่และอีเวนต์",
@@ -11612,6 +11644,14 @@ export const CONTENT = {
       "h1": "อัปเดต — ฮีโร่และอีเวนต์",
       "lead": "ประกาศทางการใช้เวลา UTC (Asia/Shanghai คือ UTC+8) ใหม่สุดขึ้นก่อน เราสรุปโพสต์สาธารณะของ STOVE / Steam — ไม่ใช่การมิเรอร์แพตช์ทั้งหมด",
       "cards": [
+        [
+          "2026-12-02 — กำหนดพรีวิวทางการ: Psyche บนช่อง YouTube อย่างเป็นทางการของ Epic Seven",
+          [
+            "ตรวจเมื่อ 2 ธันวาคม 2026, Asia/Shanghai จากประกาศ STOVE ทางการ 14658745 ชื่อ “Upcoming Preview: Psyche” เผยแพร่ 1 ธ.ค. 2026 10:00 UTC (18:00 Asia/Shanghai) โดย GM Dominiel ที่ Merurin's Mailbox ข้อความทางการ: “The preview will be unveiled on the official Epic Seven YouTube channel on December 2 (Wed)!” โพสต์เดียวกันลิงก์ https://youtube.com/@EpicSeven หน้านี้ไม่สมมติเวลา ชุดสกิล หรือการอ้างว่าวิดีโอเผยแพร่แล้ว",
+            "ลิงก์ทางการ: [[STOVE 14658745|https://page.onstove.com/epicseven/global/view/14658745]] · [[YouTube อย่างเป็นทางการของ Epic Seven|https://youtube.com/@EpicSeven]]"
+          ],
+          "STOVE 14658745"
+        ],
         [
           "2026-12-01 — ประกาศผล E7WC 2026 Grand Final ทางการแล้ว; Known Issues แก้ไข 11/30 08:09 UTC",
           [
@@ -11788,9 +11828,9 @@ export const CONTENT = {
           null
         ]
       ],
-      "cont": "บันทึก live — Last verified 2026-12-01, Asia/Shanghai อัปเดตเมื่อโพสต์ STOVE/Steam ทางการเปลี่ยนวันที่หรือสถานะ",
+      "cont": "บันทึก live — Last verified 2026-12-02, Asia/Shanghai อัปเดตเมื่อโพสต์ STOVE/Steam ทางการเปลี่ยนวันที่หรือสถานะ",
       "img_alt": "ภาพหน้าจอร้านค้า Steam ของ Epic Seven — อ้างอิงจาก Steam CDN",
-      "answer": "แพตช์ล่าสุด: แพตช์ 11/20 (ศ.) เสร็จสิ้นแล้ว ช่วง 08:30–09:30 UTC (16:30–17:30 Asia/Shanghai) สิ้นสุดแล้ว ล่าสุด: ปิดปรับปรุง 11/19 เสร็จสิ้นแล้ว ประกาศช่วง 03:00–10:00 UTC (11:00–18:00 Asia/Shanghai) และจบก่อนกำหนด 09:30 UTC (17:30 Asia/Shanghai). ค่าชดเชยคือ Leif ×6 เข้ากล่องจดหมายในเกม เก็บ 7 วัน; ช่วงรับสิ้นสุด 11/20 14:59 UTC (22:59 Asia/Shanghai) จึงเป็นอดีต ไม่ใช่คำแนะนำให้รับตอนนี้. Version 8.7 ครั้งที่ 2: รับ 2 Leif จากอีเมลอัปเดตสิ้นสุด 11/21 10:30 UTC; Bunny Girl Maid Cecilia & Covert Service เพิ่มอัตรา 11/26 03:00 – 12/17 02:59 UTC (เปิดแล้ว); Call of Chaos ซีซัน 2 หลังปิดปรับปรุง – 12/10 02:59 UTC; ปรับสมดุล 7 ฮีโร่หลังปิดปรับปรุง. อีเวนต์คอมเมนต์ 3,000 วันสิ้นสุด 11/18 14:59 UTC (2 Leif กำหนด 11/20 ไม่ระบุเวลา); เก็บแครอทสิ้นสุด 11/26 02:59 UTC. Moro Mystic และ Lucky Board สิ้นสุด 11/19 02:59 UTC; ไซด์สตอรี่/Case Files ถึง 12/10 02:59 UTC. Last verified 2026-11-26, Asia/Shanghai."
+      "answer": "แพตช์ล่าสุด: แพตช์ 11/20 (ศ.) เสร็จสิ้นแล้ว ช่วง 08:30–09:30 UTC (16:30–17:30 Asia/Shanghai) สิ้นสุดแล้ว ล่าสุด: ปิดปรับปรุง 11/19 เสร็จสิ้นแล้ว ประกาศช่วง 03:00–10:00 UTC (11:00–18:00 Asia/Shanghai) และจบก่อนกำหนด 09:30 UTC (17:30 Asia/Shanghai). ค่าชดเชยคือ Leif ×6 เข้ากล่องจดหมายในเกม เก็บ 7 วัน; ช่วงรับสิ้นสุด 11/20 14:59 UTC (22:59 Asia/Shanghai) จึงเป็นอดีต ไม่ใช่คำแนะนำให้รับตอนนี้. Version 8.7 ครั้งที่ 2: รับ 2 Leif จากอีเมลอัปเดตสิ้นสุด 11/21 10:30 UTC; Bunny Girl Maid Cecilia & Covert Service เพิ่มอัตรา 11/26 03:00 – 12/17 02:59 UTC (เปิดแล้ว); Call of Chaos ซีซัน 2 หลังปิดปรับปรุง – 12/10 02:59 UTC; ปรับสมดุล 7 ฮีโร่หลังปิดปรับปรุง. อีเวนต์คอมเมนต์ 3,000 วันสิ้นสุด 11/18 14:59 UTC (2 Leif กำหนด 11/20 ไม่ระบุเวลา); เก็บแครอทสิ้นสุด 11/26 02:59 UTC. Moro Mystic และ Lucky Board สิ้นสุด 11/19 02:59 UTC; ไซด์สตอรี่/Case Files ถึง 12/10 02:59 UTC. Last verified 2026-12-02, Asia/Shanghai."
     },
     "es": {
       "title": "Actualizaciones de Epic Seven — héroes y eventos",
@@ -11798,6 +11838,14 @@ export const CONTENT = {
       "h1": "Actualizaciones — héroes y eventos",
       "lead": "Los avisos oficiales usan UTC; Asia/Shanghai es UTC+8. Lo más reciente primero. Resumimos publicaciones públicas de STOVE y Steam; no somos un espejo completo de los parches.",
       "cards": [
+        [
+          "2026-12-02 — Vista previa oficial programada: Psyche, en el canal de YouTube oficial de Epic Seven",
+          [
+            "Comprobado el 2 de diciembre de 2026, Asia/Shanghai, con el aviso oficial de STOVE 14658745, titulado “Upcoming Preview: Psyche”, publicado el 1 dic 2026, 10:00 UTC (18:00 Asia/Shanghai) por GM Dominiel en Merurin's Mailbox. Texto oficial: “The preview will be unveiled on the official Epic Seven YouTube channel on December 2 (Wed)!” El mismo aviso enlaza https://youtube.com/@EpicSeven. Esta página no inventa una hora, un kit, ni afirma que el vídeo ya esté publicado.",
+            "Enlaces oficiales: [[STOVE 14658745|https://page.onstove.com/epicseven/global/view/14658745]] · [[YouTube oficial de Epic Seven|https://youtube.com/@EpicSeven]]."
+          ],
+          "STOVE 14658745"
+        ],
         [
           "2026-11-20 — Parche completado: la ventana 08:30–09:30 UTC terminó",
           [
@@ -11906,9 +11954,9 @@ export const CONTENT = {
           null
         ]
       ],
-      "cont": "Registro vivo — Last verified 2026-11-26, Asia/Shanghai. Se actualiza cuando una publicación oficial de STOVE/Steam cambia una fecha o un estado.",
+      "cont": "Registro vivo — Last verified 2026-12-02, Asia/Shanghai. Se actualiza cuando una publicación oficial de STOVE/Steam cambia una fecha o un estado.",
       "img_alt": "Captura de la tienda de Steam de Epic Seven — cita del CDN de Steam",
-      "answer": "Parche más reciente: el parche del 11/20 (vie) está completado; su ventana 08:30–09:30 UTC (16:30–17:30 Asia/Shanghai) ha terminado. Último: el mantenimiento del 11/19 está completado. La ventana publicada era 03:00–10:00 UTC (11:00–18:00 Asia/Shanghai) y terminó antes, a las 09:30 UTC (17:30 Asia/Shanghai). La compensación fue Leif ×6 al buzón, almacenamiento 7 días; el periodo de reclamo terminó el 11/20 14:59 UTC (22:59 Asia/Shanghai), así que es pasado y no una instrucción para reclamar. Version 8.7 2.ª parte: la recogida de 2 Leif por correo terminó el 11/21 10:30 UTC; el rate-up de Bunny Girl Maid Cecilia & Covert Service va del 11/26 03:00 al 12/17 02:59 UTC (ahora abierto); Call of Chaos S2 va tras el mantenimiento – 12/10 02:59 UTC; siete héroes se ajustaron tras el mantenimiento. El evento de comentarios de 3.000 días terminó el 11/18 14:59 UTC (2 Leif previstos el 11/20, sin hora); las zanahorias terminaron el 11/26 02:59 UTC. Moro y Lucky Board terminaron el 11/19 02:59 UTC; la historia secundaria y Case Files siguen hasta el 12/10 02:59 UTC. Last verified 2026-11-26, Asia/Shanghai."
+      "answer": "Parche más reciente: el parche del 11/20 (vie) está completado; su ventana 08:30–09:30 UTC (16:30–17:30 Asia/Shanghai) ha terminado. Último: el mantenimiento del 11/19 está completado. La ventana publicada era 03:00–10:00 UTC (11:00–18:00 Asia/Shanghai) y terminó antes, a las 09:30 UTC (17:30 Asia/Shanghai). La compensación fue Leif ×6 al buzón, almacenamiento 7 días; el periodo de reclamo terminó el 11/20 14:59 UTC (22:59 Asia/Shanghai), así que es pasado y no una instrucción para reclamar. Version 8.7 2.ª parte: la recogida de 2 Leif por correo terminó el 11/21 10:30 UTC; el rate-up de Bunny Girl Maid Cecilia & Covert Service va del 11/26 03:00 al 12/17 02:59 UTC (ahora abierto); Call of Chaos S2 va tras el mantenimiento – 12/10 02:59 UTC; siete héroes se ajustaron tras el mantenimiento. El evento de comentarios de 3.000 días terminó el 11/18 14:59 UTC (2 Leif previstos el 11/20, sin hora); las zanahorias terminaron el 11/26 02:59 UTC. Moro y Lucky Board terminaron el 11/19 02:59 UTC; la historia secundaria y Case Files siguen hasta el 12/10 02:59 UTC. Last verified 2026-12-02, Asia/Shanghai."
     },
     "pt": {
       "title": "Atualizações de Epic Seven — heróis e eventos",
@@ -11916,6 +11964,14 @@ export const CONTENT = {
       "h1": "Atualizações — heróis e eventos",
       "lead": "Os avisos oficiais usam UTC; Asia/Shanghai é UTC+8. Mais recente primeiro. Resumimos posts públicos do STOVE e da Steam; não somos um espelho completo dos patches.",
       "cards": [
+        [
+          "2026-12-02 — Prévia oficial agendada: Psyche, no canal oficial do Epic Seven no YouTube",
+          [
+            "Conferido em 2 de dezembro de 2026, Asia/Shanghai, no aviso oficial da STOVE 14658745, intitulado “Upcoming Preview: Psyche”, publicado em 1 dez 2026, 10:00 UTC (18:00 Asia/Shanghai) por GM Dominiel em Merurin's Mailbox. Texto oficial: “The preview will be unveiled on the official Epic Seven YouTube channel on December 2 (Wed)!” O mesmo post aponta para https://youtube.com/@EpicSeven. Esta página não inventa horário, kit, nem afirma que o vídeo já foi publicado.",
+            "Links oficiais: [[STOVE 14658745|https://page.onstove.com/epicseven/global/view/14658745]] · [[YouTube oficial do Epic Seven|https://youtube.com/@EpicSeven]]."
+          ],
+          "STOVE 14658745"
+        ],
         [
           "2026-11-20 — Patch concluído: a janela 08:30–09:30 UTC terminou",
           [
@@ -12024,9 +12080,9 @@ export const CONTENT = {
           null
         ]
       ],
-      "cont": "Registro vivo — Last verified 2026-11-26, Asia/Shanghai. Atualizado quando um post oficial do STOVE/Steam muda uma data ou status.",
+      "cont": "Registro vivo — Last verified 2026-12-02, Asia/Shanghai. Atualizado quando um post oficial do STOVE/Steam muda uma data ou status.",
       "img_alt": "Captura da loja do Steam de Epic Seven — citação do CDN do Steam",
-      "answer": "Patch mais recente: o patch de 11/20 (sex) está concluído; a janela 08:30–09:30 UTC (16:30–17:30 Asia/Shanghai) terminou. Mais recente: a manutenção de 11/19 está concluída. A janela publicada era 03:00–10:00 UTC (11:00–18:00 Asia/Shanghai) e terminou antes, às 09:30 UTC (17:30 Asia/Shanghai). A compensação foi Leif ×6 no correio, armazenamento 7 dias; o período de resgate terminou em 11/20 14:59 UTC (22:59 Asia/Shanghai), então é passado e não uma instrução para resgatar. Version 8.7 2.ª parte: a coleta de 2 Leif por e-mail terminou em 11/21 10:30 UTC; o rate-up de Bunny Girl Maid Cecilia & Covert Service vai de 11/26 03:00 a 12/17 02:59 UTC (agora aberto); Call of Chaos S2 vai após a manutenção – 12/10 02:59 UTC; sete heróis foram ajustados após a manutenção. O evento de comentários de 3.000 dias terminou em 11/18 14:59 UTC (2 Leif previstos para 11/20, sem hora); as cenouras terminaram em 11/26 02:59 UTC. Moro e Lucky Board terminaram em 11/19 02:59 UTC; a história secundária e o Case Files seguem até 12/10 02:59 UTC. Last verified 2026-11-26, Asia/Shanghai."
+      "answer": "Patch mais recente: o patch de 11/20 (sex) está concluído; a janela 08:30–09:30 UTC (16:30–17:30 Asia/Shanghai) terminou. Mais recente: a manutenção de 11/19 está concluída. A janela publicada era 03:00–10:00 UTC (11:00–18:00 Asia/Shanghai) e terminou antes, às 09:30 UTC (17:30 Asia/Shanghai). A compensação foi Leif ×6 no correio, armazenamento 7 dias; o período de resgate terminou em 11/20 14:59 UTC (22:59 Asia/Shanghai), então é passado e não uma instrução para resgatar. Version 8.7 2.ª parte: a coleta de 2 Leif por e-mail terminou em 11/21 10:30 UTC; o rate-up de Bunny Girl Maid Cecilia & Covert Service vai de 11/26 03:00 a 12/17 02:59 UTC (agora aberto); Call of Chaos S2 vai após a manutenção – 12/10 02:59 UTC; sete heróis foram ajustados após a manutenção. O evento de comentários de 3.000 dias terminou em 11/18 14:59 UTC (2 Leif previstos para 11/20, sem hora); as cenouras terminaram em 11/26 02:59 UTC. Moro e Lucky Board terminaram em 11/19 02:59 UTC; a história secundária e o Case Files seguem até 12/10 02:59 UTC. Last verified 2026-12-02, Asia/Shanghai."
     },
     "de": {
       "title": "Epic Seven Updates — Helden & Events",
@@ -12034,6 +12090,14 @@ export const CONTENT = {
       "h1": "Updates — Helden & Events",
       "lead": "Offizielle Hinweise verwenden UTC; Asia/Shanghai ist UTC+8. Neueste zuerst. Wir fassen öffentliche STOVE-/Steam-Beiträge zusammen — kein vollständiger Patch-Spiegel.",
       "cards": [
+        [
+          "2026-12-02 — Offizielle Vorschau geplant: Psyche, auf dem offiziellen Epic-Seven-YouTube-Kanal",
+          [
+            "Geprüft am 2. Dezember 2026, Asia/Shanghai, anhand der offiziellen STOVE-Mitteilung 14658745 mit dem Titel “Upcoming Preview: Psyche”, veröffentlicht am 1. Dez. 2026, 10:00 UTC (18:00 Asia/Shanghai) von GM Dominiel in Merurin's Mailbox. Offizieller Wortlaut: “The preview will be unveiled on the official Epic Seven YouTube channel on December 2 (Wed)!” Derselbe Beitrag verlinkt https://youtube.com/@EpicSeven. Diese Seite erfindet keine Uhrzeit, kein Kit und behauptet nicht, dass das Video bereits veröffentlicht ist.",
+            "Offizielle Links: [[STOVE 14658745|https://page.onstove.com/epicseven/global/view/14658745]] · [[offizieller Epic-Seven-YouTube-Kanal|https://youtube.com/@EpicSeven]]."
+          ],
+          "STOVE 14658745"
+        ],
         [
           "2026-11-20 — Patch abgeschlossen: Fenster 08:30–09:30 UTC beendet",
           [
@@ -12142,9 +12206,9 @@ export const CONTENT = {
           null
         ]
       ],
-      "cont": "Laufendes Protokoll — Last verified 2026-11-26, Asia/Shanghai. Wird aktualisiert, wenn ein offizieller STOVE-/Steam-Beitrag ein Datum oder einen Status ändert.",
+      "cont": "Laufendes Protokoll — Last verified 2026-12-02, Asia/Shanghai. Wird aktualisiert, wenn ein offizieller STOVE-/Steam-Beitrag ein Datum oder einen Status ändert.",
       "img_alt": "Steam-Store-Screenshot zu Epic Seven — Steam-CDN-Quelle",
-      "answer": "Jüngster Patch: Der Patch vom 11/20 (Fr) ist abgeschlossen; sein Fenster 08:30–09:30 UTC (16:30–17:30 Asia/Shanghai) ist beendet. Neuestes: Die Wartung am 11/19 ist abgeschlossen. Angekündigt war 03:00–10:00 UTC (11:00–18:00 Asia/Shanghai); sie endete vorzeitig um 09:30 UTC (17:30 Asia/Shanghai). Die Entschädigung war Leif ×6 ins Postfach, 7 Tage; der Abholzeitraum endete am 11/20 14:59 UTC (22:59 Asia/Shanghai), ist also Vergangenheit und keine Aufforderung, jetzt abzuholen. Version 8.7 2. Teil: Die 2-Leif-Mail endete am 11/21 10:30 UTC; der Rate-up von Bunny Girl Maid Cecilia & Covert Service läuft 11/26 03:00 – 12/17 02:59 UTC (jetzt geöffnet); Call of Chaos S2 läuft nach der Wartung – 12/10 02:59 UTC; sieben Helden wurden nach der Wartung angepasst. Das 3.000-Tage-Kommentar-Event endete am 11/18 14:59 UTC (2 Leif am 11/20 geplant, ohne Uhrzeit); Carrots endeten am 11/26 02:59 UTC. Moro und Lucky Board endeten am 11/19 02:59 UTC; Nebenstory und Case Files laufen bis 12/10 02:59 UTC. Last verified 2026-11-26, Asia/Shanghai."
+      "answer": "Jüngster Patch: Der Patch vom 11/20 (Fr) ist abgeschlossen; sein Fenster 08:30–09:30 UTC (16:30–17:30 Asia/Shanghai) ist beendet. Neuestes: Die Wartung am 11/19 ist abgeschlossen. Angekündigt war 03:00–10:00 UTC (11:00–18:00 Asia/Shanghai); sie endete vorzeitig um 09:30 UTC (17:30 Asia/Shanghai). Die Entschädigung war Leif ×6 ins Postfach, 7 Tage; der Abholzeitraum endete am 11/20 14:59 UTC (22:59 Asia/Shanghai), ist also Vergangenheit und keine Aufforderung, jetzt abzuholen. Version 8.7 2. Teil: Die 2-Leif-Mail endete am 11/21 10:30 UTC; der Rate-up von Bunny Girl Maid Cecilia & Covert Service läuft 11/26 03:00 – 12/17 02:59 UTC (jetzt geöffnet); Call of Chaos S2 läuft nach der Wartung – 12/10 02:59 UTC; sieben Helden wurden nach der Wartung angepasst. Das 3.000-Tage-Kommentar-Event endete am 11/18 14:59 UTC (2 Leif am 11/20 geplant, ohne Uhrzeit); Carrots endeten am 11/26 02:59 UTC. Moro und Lucky Board endeten am 11/19 02:59 UTC; Nebenstory und Case Files laufen bis 12/10 02:59 UTC. Last verified 2026-12-02, Asia/Shanghai."
     },
     "fr": {
       "title": "Mises à jour Epic Seven — héros et événements",
@@ -12152,6 +12216,14 @@ export const CONTENT = {
       "h1": "Mises à jour — héros et événements",
       "lead": "Les annonces officielles utilisent l’UTC ; Asia/Shanghai correspond à UTC+8. Les plus récentes d’abord. Nous résumons les publications publiques STOVE / Steam — pas un miroir complet des patches.",
       "cards": [
+        [
+          "2026-12-02 — Aperçu officiel programmé : Psyche, sur la chaîne YouTube officielle d’Epic Seven",
+          [
+            "Vérifié le 2 décembre 2026, Asia/Shanghai, d’après l’avis officiel STOVE 14658745, intitulé “Upcoming Preview: Psyche”, publié le 1er déc. 2026 à 10:00 UTC (18:00 Asia/Shanghai) par GM Dominiel sur Merurin's Mailbox. Texte officiel : “The preview will be unveiled on the official Epic Seven YouTube channel on December 2 (Wed) !” Le même message pointe vers https://youtube.com/@EpicSeven. Cette page n’invente ni horaire, ni kit, et n’affirme pas que la vidéo est déjà en ligne.",
+            "Liens officiels : [[STOVE 14658745|https://page.onstove.com/epicseven/global/view/14658745]] · [[YouTube officiel d’Epic Seven|https://youtube.com/@EpicSeven]]."
+          ],
+          "STOVE 14658745"
+        ],
         [
           "2026-11-20 — Correctif terminé : la fenêtre 08:30–09:30 UTC est close",
           [
@@ -12260,9 +12332,9 @@ export const CONTENT = {
           null
         ]
       ],
-      "cont": "Journal vivant — Last verified 2026-11-26, Asia/Shanghai. Mis à jour lorsqu’une publication officielle STOVE/Steam change une date ou un statut.",
+      "cont": "Journal vivant — Last verified 2026-12-02, Asia/Shanghai. Mis à jour lorsqu’une publication officielle STOVE/Steam change une date ou un statut.",
       "img_alt": "Capture d'écran de la boutique Steam pour Epic Seven — citation du CDN Steam",
-      "answer": "Correctif le plus récent : le correctif du 11/20 (ven) est terminé ; sa fenêtre 08:30–09:30 UTC (16:30–17:30 Asia/Shanghai) est close. Dernier point : la maintenance du 11/19 est terminée. Elle était annoncée pour 03:00–10:00 UTC (11:00–18:00 Asia/Shanghai) et s’est achevée en avance à 09:30 UTC (17:30 Asia/Shanghai). La compensation était Leif ×6 en boîte aux lettres, conservation 7 jours ; la période de récupération a pris fin le 11/20 14:59 UTC (22:59 Asia/Shanghai), c’est donc du passé et non une consigne de récupérer maintenant. Version 8.7 2e partie : la collecte des 2 Leif par mail a pris fin le 11/21 10:30 UTC ; le rate-up de Bunny Girl Maid Cecilia & Covert Service court du 11/26 03:00 au 12/17 02:59 UTC (désormais ouvert) ; Call of Chaos S2 court après la maintenance – 12/10 02:59 UTC ; sept héros ont été ajustés après la maintenance. L’événement commentaire des 3 000 jours a pris fin le 11/18 14:59 UTC (2 Leif prévus le 11/20, sans heure) ; les carottes ont pris fin le 11/26 02:59 UTC. Moro et Lucky Board ont pris fin le 11/19 02:59 UTC ; l’histoire annexe et Case Files vont jusqu’au 12/10 02:59 UTC. Last verified 2026-11-26, Asia/Shanghai."
+      "answer": "Correctif le plus récent : le correctif du 11/20 (ven) est terminé ; sa fenêtre 08:30–09:30 UTC (16:30–17:30 Asia/Shanghai) est close. Dernier point : la maintenance du 11/19 est terminée. Elle était annoncée pour 03:00–10:00 UTC (11:00–18:00 Asia/Shanghai) et s’est achevée en avance à 09:30 UTC (17:30 Asia/Shanghai). La compensation était Leif ×6 en boîte aux lettres, conservation 7 jours ; la période de récupération a pris fin le 11/20 14:59 UTC (22:59 Asia/Shanghai), c’est donc du passé et non une consigne de récupérer maintenant. Version 8.7 2e partie : la collecte des 2 Leif par mail a pris fin le 11/21 10:30 UTC ; le rate-up de Bunny Girl Maid Cecilia & Covert Service court du 11/26 03:00 au 12/17 02:59 UTC (désormais ouvert) ; Call of Chaos S2 court après la maintenance – 12/10 02:59 UTC ; sept héros ont été ajustés après la maintenance. L’événement commentaire des 3 000 jours a pris fin le 11/18 14:59 UTC (2 Leif prévus le 11/20, sans heure) ; les carottes ont pris fin le 11/26 02:59 UTC. Moro et Lucky Board ont pris fin le 11/19 02:59 UTC ; l’histoire annexe et Case Files vont jusqu’au 12/10 02:59 UTC. Last verified 2026-12-02, Asia/Shanghai."
     },
     "pl": {
       "title": "Aktualizacje Epic Seven — bohaterowie i wydarzenia",
@@ -12270,6 +12342,14 @@ export const CONTENT = {
       "h1": "Aktualizacje — bohaterowie i wydarzenia",
       "lead": "Oficjalne ogłoszenia podają czas UTC; Asia/Shanghai to UTC+8. Najnowsze najpierw. Streszczamy publiczne wpisy STOVE / Steam — to nie jest pełne lustro patchy.",
       "cards": [
+        [
+          "2026-12-02 — Zaplanowany oficjalny podgląd: Psyche, na oficjalnym kanale YouTube Epic Seven",
+          [
+            "Sprawdzono 2 grudnia 2026, Asia/Shanghai, na podstawie oficjalnego komunikatu STOVE 14658745, zatytułowanego “Upcoming Preview: Psyche”, opublikowanego 1 grudnia 2026 o 10:00 UTC (18:00 Asia/Shanghai) przez GM Dominiel w Merurin's Mailbox. Oficjalny tekst: “The preview will be unveiled on the official Epic Seven YouTube channel on December 2 (Wed)!” Ten sam wpis prowadzi do https://youtube.com/@EpicSeven. Ta strona nie wymyśla godziny, zestawu umiejętności ani nie twierdzi, że film jest już opublikowany.",
+            "Oficjalne linki: [[STOVE 14658745|https://page.onstove.com/epicseven/global/view/14658745]] · [[oficjalny YouTube Epic Seven|https://youtube.com/@EpicSeven]]."
+          ],
+          "STOVE 14658745"
+        ],
         [
           "2026-11-20 — Patch zakończony: okno 08:30–09:30 UTC dobiegło końca",
           [
@@ -12378,9 +12458,9 @@ export const CONTENT = {
           null
         ]
       ],
-      "cont": "Dziennik na żywo — Last verified 2026-11-26, Asia/Shanghai. Aktualizowany, gdy oficjalny wpis STOVE/Steam zmieni datę lub status.",
+      "cont": "Dziennik na żywo — Last verified 2026-12-02, Asia/Shanghai. Aktualizowany, gdy oficjalny wpis STOVE/Steam zmieni datę lub status.",
       "img_alt": "Zrzut ekranu ze sklepu Steam dla Epic Seven — cytat z CDN Steam",
-      "answer": "Najnowszy patch: patch z 11/20 (pt) jest zakończony; jego okno 08:30–09:30 UTC (16:30–17:30 Asia/Shanghai) dobiegło końca. Najnowsze: konserwacja 11/19 jest zakończona. Ogłoszono ją na 03:00–10:00 UTC (11:00–18:00 Asia/Shanghai), a zakończyła się wcześniej o 09:30 UTC (17:30 Asia/Shanghai). Rekompensata to Leif ×6 do skrzynki, 7 dni; okres odbioru zakończył się 11/20 14:59 UTC (22:59 Asia/Shanghai), więc to przeszłość, a nie polecenie odbioru teraz. Version 8.7 część 2: odbiór 2 Leif z maila zakończył się 11/21 10:30 UTC; rate-up Bunny Girl Maid Cecilia & Covert Service trwa 11/26 03:00 – 12/17 02:59 UTC (teraz otwarty); Call of Chaos S2 trwa po konserwacji – 12/10 02:59 UTC; siedmiu bohaterów zmieniono po konserwacji. Wydarzenie komentarzy 3000 dni zakończyło się 11/18 14:59 UTC (2 Leif zaplanowane na 11/20, bez godziny); marchewki zakończyły się 11/26 02:59 UTC. Moro i Lucky Board zakończyły się 11/19 02:59 UTC; historia poboczna i Case Files trwają do 12/10 02:59 UTC. Last verified 2026-11-26, Asia/Shanghai."
+      "answer": "Najnowszy patch: patch z 11/20 (pt) jest zakończony; jego okno 08:30–09:30 UTC (16:30–17:30 Asia/Shanghai) dobiegło końca. Najnowsze: konserwacja 11/19 jest zakończona. Ogłoszono ją na 03:00–10:00 UTC (11:00–18:00 Asia/Shanghai), a zakończyła się wcześniej o 09:30 UTC (17:30 Asia/Shanghai). Rekompensata to Leif ×6 do skrzynki, 7 dni; okres odbioru zakończył się 11/20 14:59 UTC (22:59 Asia/Shanghai), więc to przeszłość, a nie polecenie odbioru teraz. Version 8.7 część 2: odbiór 2 Leif z maila zakończył się 11/21 10:30 UTC; rate-up Bunny Girl Maid Cecilia & Covert Service trwa 11/26 03:00 – 12/17 02:59 UTC (teraz otwarty); Call of Chaos S2 trwa po konserwacji – 12/10 02:59 UTC; siedmiu bohaterów zmieniono po konserwacji. Wydarzenie komentarzy 3000 dni zakończyło się 11/18 14:59 UTC (2 Leif zaplanowane na 11/20, bez godziny); marchewki zakończyły się 11/26 02:59 UTC. Moro i Lucky Board zakończyły się 11/19 02:59 UTC; historia poboczna i Case Files trwają do 12/10 02:59 UTC. Last verified 2026-12-02, Asia/Shanghai."
     }
   },
   "/maintenance/": {
