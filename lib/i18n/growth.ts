@@ -24,7 +24,7 @@ export const GROWTH_COPY = {
     "routeTitle": "Foundry — your next action",
     "routeAnswer": "New Foundry character: claim daily summons, check time-limited mail, then work toward Rank 70. Existing roster: use the transfer guide instead; changing login does not change servers.",
     "today": "Today: claims and clues",
-    "week": "This week: Catalyst Search ends today (10:59 Asia/Shanghai)",
+    "week": "This week: Catalyst Search ended (10:59 Asia/Shanghai)",
     "next": "Next milestone: Rank 70",
     "schedule": "Official timetable checked 23 Nov 2026: Foundry Guild War matchmaking reached its scheduled start on 23 Nov, 03:00 UTC. The separate GW login-gift window ended then; it is no longer a login-to-claim event. This confirms the published timetable, not an actual match or attack result. Check the client for your guild’s availability.",
     "mode": "Draft Arena is temporarily replaced by The Call of Chaos during Season 2 and its grace period, ending 17 Dec, 02:59 UTC. World Arena is scheduled after the 10 Dec maintenance.",
@@ -72,11 +72,11 @@ export const GROWTH_COPY = {
       [
         "catalyst",
         "week",
-        "Finish Catalyst Search before it ends today",
+        "Catalyst Search has ended",
         "Battle → Event → Emergency Mission; clear 6th World Episode 1-6.",
         "Ruins Exploration Coins for the official catalyst exchange; 5 daily entries, optional Skystone recharges.",
-        "Ends today, 3 Dec 2026, 02:59 UTC (10:59 Asia/Shanghai). Exchange closes too; leftover coins are removed.",
-        "Chosen entries finished and coins exchanged before closing. The previous charm week / Ruins Reclamation already ended 26 Nov 2026, 02:59 UTC."
+        "Ended 3 Dec 2026, 02:59 UTC (10:59 Asia/Shanghai). The exchange closed too; leftover coins were removed.",
+        "The official window and exchange have closed. Leftover coins were removed. The previous charm week / Ruins Reclamation already ended 26 Nov 2026, 02:59 UTC."
       ],
       [
         "luna",
@@ -112,7 +112,7 @@ export const GROWTH_COPY = {
     "routeTitle": "Foundry — 下一步做什麼",
     "routeAnswer": "Foundry新角色：領每日召喚、檢查限時郵件，再推進Rank70。要保留原服角色請走轉移指南；變更登入不會換伺服器。",
     "today": "今天：領獎與蒐集線索",
-    "week": "本週：Catalyst Search 今日 10:59 結束",
+    "week": "本週：Catalyst Search 已結束（10:59 Asia/Shanghai）",
     "next": "下一里程碑：Rank70",
     "schedule": "2026年11月23日重核官方日程：Foundry公會戰配對已到11月23日 03:00 UTC的排程開始點；獨立的團戰登入禮同時截止，現在不是登入即可領取的活動。這只確認公告時程，不代表已實測配對或戰果；請在遊戲查看自己公會的可用狀態。",
     "mode": "競技場選秀於混沌的呼喚第2季及寬限期暫停，至12月17日 02:59 UTC；世界競技場預定12月10日維護後開放。",
@@ -160,11 +160,11 @@ export const GROWTH_COPY = {
       [
         "catalyst",
         "week",
-        "在今日結束前完成 Catalyst Search",
+        "Catalyst Search 已結束",
         "戰鬥 → 活動 → 緊急任務；先通過第6世界Episode1-6。",
         "Ruins Exploration Coin用於官方催化劑兌換；每日5次，額外次數可用天空石。",
-        "今日結束：2026年12月3日 02:59 UTC（10:59 Asia/Shanghai）；兌換同步關閉，剩餘代幣刪除。",
-        "完成預定場次，關閉前換完代幣。上一檔魅力週／Ruins Reclamation已於2026年11月26日 02:59 UTC結束。"
+        "已結束：2026年12月3日 02:59 UTC（10:59 Asia/Shanghai）；兌換已同步關閉，剩餘代幣已刪除。",
+        "官方窗口與兌換所已關閉，剩餘代幣已刪除。上一檔魅力週／Ruins Reclamation已於2026年11月26日 02:59 UTC結束。"
       ],
       [
         "luna",
@@ -200,7 +200,7 @@ export const GROWTH_COPY = {
     "routeTitle": "파운드리 — 다음 할 일",
     "routeAnswer": "새 파운드리 캐릭터라면 일일 소환과 기간제 우편을 먼저 확인하고 Rank70을 목표로 하세요. 기존 캐릭터를 유지하려면 전환 가이드를 이용하세요. 로그인 전환은 서버 이전이 아닙니다.",
     "today": "오늘: 보상과 단서",
-    "week": "이번 주: Catalyst Search 오늘 10:59 종료",
+    "week": "이번 주: Catalyst Search가 종료됨 (10:59 Asia/Shanghai)",
     "next": "다음 목표: Rank70",
     "schedule": "2026년11월23일 공식 일정 재확인: 파운드리 길드전 매칭은11월23일 03:00 UTC에 예정 시작 시각이 지났습니다. 별도 길드전 접속 선물 기간도 그때 종료되어 지금 로그인해 받는 이벤트가 아닙니다. 실제 매칭·공격 결과를 확인했다는 뜻은 아닙니다. 소속 길드의 상태는 게임에서 확인하세요.",
     "mode": "드래프트 아레나는 혼돈의 부름 시즌2 및 유예 기간 동안 대체되며 유예 종료는12월17일 02:59 UTC입니다. 월드 아레나는12월10일 점검 후 예정입니다.",
@@ -248,11 +248,11 @@ export const GROWTH_COPY = {
       [
         "catalyst",
         "week",
-        "오늘 종료 전에 Catalyst Search 마무리",
+        "Catalyst Search가 종료되었습니다",
         "전투 → 이벤트 → 긴급 임무; 6th World Episode1-6 클리어.",
         "공식 촉매 교환용 Ruins Exploration Coin; 일일 5회, 추가 충전은 선택적 스카이스톤.",
-        "오늘 종료: 2026년 12월 3일 02:59 UTC(10:59 Asia/Shanghai); 교환소도 닫히며 남은 코인 삭제.",
-        "계획한 입장 및 종료 전 코인 교환 완료. 이전 매력 주간/Ruins Reclamation은 2026년 11월 26일 02:59 UTC에 이미 종료됨."
+        "종료됨: 2026년 12월 3일 02:59 UTC(10:59 Asia/Shanghai); 교환소도 닫혔으며 남은 코인이 삭제되었습니다.",
+        "공식 창과 교환소가 닫혔고 남은 코인이 삭제되었습니다. 이전 매력 주간/Ruins Reclamation은 2026년 11월 26일 02:59 UTC에 이미 종료됨."
       ],
       [
         "luna",
@@ -288,7 +288,7 @@ export const GROWTH_COPY = {
     "routeTitle": "Foundry — ทำอะไรต่อ",
     "routeAnswer": "ตัวละคร Foundry ใหม่: รับซัมมอนรายวัน ตรวจจดหมายจำกัดเวลา แล้วเดินหน้าสู่ Rank70 ถ้าต้องการตัวเดิมให้ใช้คู่มือย้ายล็อกอิน การแปลงล็อกอินไม่เปลี่ยนเซิร์ฟเวอร์",
     "today": "วันนี้: รับของและเก็บเบาะแส",
-    "week": "สัปดาห์นี้: Catalyst Search จบวันนี้ 10:59",
+    "week": "สัปดาห์นี้: Catalyst Search จบแล้ว (10:59 Asia/Shanghai)",
     "next": "เป้าหมายถัดไป: Rank70",
     "schedule": "ตรวจประกาศทางการอีกครั้ง23พฤศจิกายน2026: การจับคู่ Guild War ของ Foundry ถึงเวลาเริ่มตามกำหนด23พฤศจิกายน03:00 UTC แล้ว ช่วงของขวัญล็อกอิน Guild War แยกต่างหากสิ้นสุดเวลาเดียวกัน ไม่ใช่กิจกรรมที่ล็อกอินรับได้ตอนนี้ นี่เป็นการยืนยันตารางประกาศ ไม่ใช่ผลการจับคู่หรือการโจมตีจริง โปรดตรวจสถานะกิลด์ในเกม",
     "mode": "Draft Arena ถูกแทนด้วย The Call of Chaos ระหว่างซีซัน2และช่วงผ่อนผัน ถึง17ธ.ค.02:59 UTC ส่วน World Arena กำหนดหลังปิดปรับปรุง10ธ.ค.",
@@ -336,11 +336,11 @@ export const GROWTH_COPY = {
       [
         "catalyst",
         "week",
-        "จบ Catalyst Search ก่อนหมดวันนี้",
+        "Catalyst Search จบแล้ว",
         "Battle → Event → Emergency Mission; ผ่าน6th World Episode1-6",
         "Ruins Exploration Coin สำหรับแลกตัวเร่งตามประกาศทางการ เข้าฟรีวันละ5ครั้ง เติมด้วย Skystone ได้เป็นทางเลือก",
-        "จบวันนี้ 3 ธ.ค. 2026 02:59 UTC (10:59 Asia/Shanghai) ร้านแลกปิดพร้อมกันและลบเหรียญคงเหลือ",
-        "เล่นตามแผนและแลกเหรียญก่อนปิด สัปดาห์ชาร์ม / Ruins Reclamation ก่อนหน้าจบแล้วเมื่อ 26 พ.ย. 2026 02:59 UTC"
+        "จบแล้ว 3 ธ.ค. 2026 02:59 UTC (10:59 Asia/Shanghai) ร้านแลกปิดพร้อมกันและลบเหรียญคงเหลือแล้ว",
+        "หน้าต่างทางการและร้านแลกปิดแล้ว เหรียญคงเหลือถูกลบแล้ว สัปดาห์ชาร์ม / Ruins Reclamation ก่อนหน้าจบแล้วเมื่อ 26 พ.ย. 2026 02:59 UTC"
       ],
       [
         "luna",

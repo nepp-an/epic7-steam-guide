@@ -10965,6 +10965,16 @@ export const CONTENT = {
       "lead": "These Epic Seven patch notes are listed newest first. Official notices use UTC (Asia/Shanghai is UTC+8). Maintenance windows, known issues, and patch history also live on [[the maintenance log|/maintenance/]]. We summarize public STOVE / Steam posts — this is not a full official patch mirror.",
       "cards": [
         [
+          "2026-12-03 — Emergency Mission! Catalyst Search has ended",
+          [
+            "Checked 3 December 2026, Asia/Shanghai, after the official 3 Dec 2026, 02:59 UTC (10:59 Asia/Shanghai) end. Official notice 14638258 (title unchanged: Event Dungeon, “Emergency Mission! Catalyst Search” Open; last edited 24 Nov 2026, 15:00 UTC) still lists the window as 11/26 (Thu) 03:00 – 12/3 (Thu) 02:59 UTC. No official delay or extension was found.",
+            "The window ended on that published close. Official text: leftover Ruins Exploration Coins “will be removed once the Emergency Mission event is closed,” and “The Exchange will close immediately upon the end of the Emergency Mission.” This page does not invent a next Emergency Mission; no official English notice for a following week was found at this check.",
+            "Daily Life of a Palace Maid, Dirge of the End: Rewind, and Bunny Girl Maid Cecilia & Covert Service Covenant Drop Rate Up remain on their published windows; they did not end with Catalyst Search. Official rewards of 2 Leif for the ended E7WC cheer comment event remain scheduled for the in-game mailbox on 2026/12/4 (Fri), storage 7 days; that delivery is still ahead and is not an instruction to claim now. 12/10 maintenance hours are still unpublished.",
+            "Official notice: [[STOVE 14638258|https://page.onstove.com/epicseven/global/view/14638258]]. Current routes: [[event routes|/quests/#event-routes]], [[banners|/banners/]]."
+          ],
+          "STOVE 14638258"
+        ],
+        [
           "2026-12-02 — Official Developer's Express Mail: Psyche preview, coupon E7_12PSYKE10, Mystic starting December 10",
           [
             "Checked 3 December 2026, Asia/Shanghai, against official STOVE posts re-fetched the same morning. A delay notice (STOVE 14660954) said the Developer's Express Mail, originally scheduled for 2 December at 10:00 UTC, was delayed by revisions during the upload process and was then scheduled for 11:00 UTC that day. The published Express Mail (STOVE 14660637) is dated 2 December 2026, 12:00 UTC (20:00 Asia/Shanghai). Official plaintext names the new Hero Psyche, Episode 6 Part 2 “Ashen Apocalypse”, updates on Heroes including Nil, and “Artena's Idle Forge”, where “rewards are ready for you to craft custom equipment tailored just for you.” The post also asks readers to check the video. This page does not invent start clocks, skill numbers, or kit details for those name-drops.",
@@ -11152,7 +11162,7 @@ export const CONTENT = {
       ],
       "cont": "Living log — last verified 2026-12-03, Asia/Shanghai. Updated when an official STOVE/Steam post changes a date or status.",
       "img_alt": "Steam store screenshot for Epic Seven — Steam CDN citation",
-      "answer": "Catalyst Search ends today, 3 December 2026, 02:59 UTC (10:59 Asia/Shanghai). Cecilia’s Covenant pickup remains open through 17 December 2026, 02:59 UTC. Upcoming: official plaintext says players can meet Psyche through the Mystic Summon starting December 10 — that is not the current Cecilia pickup, and Psyche is not summonable yet. Coupon E7_12PSYKE10 is in the 2 December Express Mail card below. Version 8.7’s 19 November update and the 20 November patch are already live. Call of Chaos Season 2 runs through 10 December. Past compensation mails are closed. Confirm any newer post on STOVE."
+      "answer": "Catalyst Search ended 3 December 2026, 02:59 UTC (10:59 Asia/Shanghai). Cecilia’s Covenant pickup remains open through 17 December 2026, 02:59 UTC. Upcoming: official plaintext says players can meet Psyche through the Mystic Summon starting December 10 — that is not the current Cecilia pickup, and Psyche is not summonable yet. Coupon E7_12PSYKE10 is in the 2 December Express Mail card below. Version 8.7’s 19 November update and the 20 November patch are already live. Call of Chaos Season 2 runs through 10 December. Past compensation mails are closed. Confirm any newer post on STOVE."
     },
     "ko": {
       "title": "업데이트 — 영웅·이벤트",
@@ -11160,6 +11170,16 @@ export const CONTENT = {
       "h1": "업데이트 — 영웅·이벤트",
       "lead": "공식 공지는 UTC를 사용합니다. Asia/Shanghai는 UTC+8입니다. 최신 우선. 공개 STOVE/Steam 요약 — 전체 패치 미러 아님.",
       "cards": [
+        [
+          "2026-12-03 — Emergency Mission! Catalyst Search 종료",
+          [
+            "공식 종료 시각 2026년 12월 3일 02:59 UTC(10:59 Asia/Shanghai) 이후, 같은 날 Asia/Shanghai 기준으로 공식 공지 14638258을 재확인했습니다. 제목은 그대로 Event Dungeon, “Emergency Mission! Catalyst Search” Open이며, 마지막 수정은 2026년 11월 24일 15:00 UTC입니다. 창은 여전히 11/26(목) 03:00–12/3(목) 02:59 UTC로 적혀 있으며, 공식 연기·연장은 없었습니다.",
+            "해당 공지 종료 시각에 창이 닫혔습니다. 공식 문구: 남은 Ruins Exploration Coin은 긴급 임무가 종료되면 제거되고, 교환소는 긴급 임무 종료와 동시에 닫힙니다. 이 페이지는 다음 Emergency Mission을 만들어 적지 않습니다. 이 확인에서 후속 주에 대한 공식 영문 공지는 없었습니다.",
+            "Daily Life of a Palace Maid, Dirge of the End: Rewind, Bunny Girl Maid Cecilia & Covert Service 계약 드롭률 업은 기존 공지 기간대로 계속되며 Catalyst Search와 함께 종료되지 않았습니다. 종료된 E7WC 응원 댓글 이벤트의 공식 보상 2 Leif는 2026/12/4(금) 게임 내 우편함 지급 예정이며 보관 7일입니다. 이 지급은 아직 도래하지 않았고, 지금 수령하라는 안내가 아닙니다. 12/10 점검 시간은 아직 공개되지 않았습니다.",
+            "공식 공지: [[STOVE 14638258|https://page.onstove.com/epicseven/global/view/14638258]]. 현재 경로: [[이벤트 경로|/quests/#event-routes]], [[배너|/banners/]]."
+          ],
+          "STOVE 14638258"
+        ],
         [
           "2026-12-02 — 공식 개발자 특급 우편: Psyche 프리뷰, 쿠폰 E7_12PSYKE10, 12월 10일부터 Mystic",
           [
@@ -11348,7 +11368,7 @@ export const CONTENT = {
       ],
       "cont": "활페이지 — Last verified 2026-12-03, Asia/Shanghai. 공식 STOVE/Steam 글이 날짜나 상태를 바꿀 때 갱신합니다.",
       "img_alt": "Epic Seven Steam 스크린샷 — Steam CDN",
-      "answer": "Catalyst Search는 오늘 2026년 12월 3일 02:59 UTC(10:59 Asia/Shanghai)에 종료됩니다. 현재 계약 픽업은 세실리아이며 12/17 02:59 UTC까지입니다. 공식 본문: Psyche는 Mystic Summon으로 12월 10일부터이며 지금은 소환할 수 없습니다. 쿠폰 E7_12PSYKE10은 아래 12월 2일 특급 우편 카드에 있습니다. 최신 패치: 11/20 (금) 패치가 완료되었습니다. 08:30–09:30 UTC(16:30–17:30 Asia/Shanghai) 창은 종료되었습니다. 최신: 11/19 점검은 완료되었습니다. 공지된 창은 03:00–10:00 UTC(11:00–18:00 Asia/Shanghai)였고 09:30 UTC(17:30 Asia/Shanghai)에 조기 종료되었습니다. 보상은 게임 내 우편함으로 Leif ×6, 보관 7일이었으며 수령 기간은 11/20 14:59 UTC(22:59 Asia/Shanghai)에 끝났습니다. 지금 받는 안내가 아니라 지난 기록입니다. Version 8.7 2nd 업데이트: 2 Leif 업데이트 메일 수령은 11/21 10:30 UTC에 종료; Bunny Girl Maid Cecilia & Covert Service 계약 드롭률 업은 11/26 03:00 – 12/17 02:59 UTC(지금 열림); Call of Chaos 시즌 2는 점검 후 – 12/10 02:59 UTC; 영웅 7명 밸런스는 점검 후 적용. 3,000일 댓글 이벤트는 11/18 14:59 UTC 종료(2 Leif는 11/20 지급 예정, 시각 미공지); 당근 이벤트는 11/26 02:59 UTC에 종료. Moro Mystic과 Lucky Board는 11/19 02:59 UTC 종료, 사이드/Case Files는 12/10 02:59 UTC까지. Last verified 2026-12-03, Asia/Shanghai."
+      "answer": "Catalyst Search는 2026년 12월 3일 02:59 UTC(10:59 Asia/Shanghai)에 종료되었습니다. 현재 계약 픽업은 세실리아이며 12/17 02:59 UTC까지입니다. 공식 본문: Psyche는 Mystic Summon으로 12월 10일부터이며 지금은 소환할 수 없습니다. 쿠폰 E7_12PSYKE10은 아래 12월 2일 특급 우편 카드에 있습니다. 최신 패치: 11/20 (금) 패치가 완료되었습니다. 08:30–09:30 UTC(16:30–17:30 Asia/Shanghai) 창은 종료되었습니다. 최신: 11/19 점검은 완료되었습니다. 공지된 창은 03:00–10:00 UTC(11:00–18:00 Asia/Shanghai)였고 09:30 UTC(17:30 Asia/Shanghai)에 조기 종료되었습니다. 보상은 게임 내 우편함으로 Leif ×6, 보관 7일이었으며 수령 기간은 11/20 14:59 UTC(22:59 Asia/Shanghai)에 끝났습니다. 지금 받는 안내가 아니라 지난 기록입니다. Version 8.7 2nd 업데이트: 2 Leif 업데이트 메일 수령은 11/21 10:30 UTC에 종료; Bunny Girl Maid Cecilia & Covert Service 계약 드롭률 업은 11/26 03:00 – 12/17 02:59 UTC(지금 열림); Call of Chaos 시즌 2는 점검 후 – 12/10 02:59 UTC; 영웅 7명 밸런스는 점검 후 적용. 3,000일 댓글 이벤트는 11/18 14:59 UTC 종료(2 Leif는 11/20 지급 예정, 시각 미공지); 당근 이벤트는 11/26 02:59 UTC에 종료. Moro Mystic과 Lucky Board는 11/19 02:59 UTC 종료, 사이드/Case Files는 12/10 02:59 UTC까지. Last verified 2026-12-03, Asia/Shanghai."
     },
     "ja": {
       "title": "更新 — 英雄＆イベント",
@@ -11484,6 +11504,16 @@ export const CONTENT = {
       "h1": "更新 — 英雄與活動",
       "lead": "官方公告使用 UTC；Asia/Shanghai 為 UTC+8。最新在上。摘要公開 STOVE／Steam——非完整補丁鏡像。",
       "cards": [
+        [
+          "2026-12-03 — Emergency Mission! Catalyst Search 已結束",
+          [
+            "於官方結束時刻 2026 年 12 月 3 日 02:59 UTC（10:59 Asia/Shanghai）之後，同日以 Asia/Shanghai 對照官方公告 14638258。標題仍為 Event Dungeon, “Emergency Mission! Catalyst Search” Open，最後修訂為 2026 年 11 月 24 日 15:00 UTC。窗口仍載明 11/26（週四）03:00 至 12/3（週四）02:59 UTC，未見官方延期或延長。",
+            "窗口已按該公布結束時刻關閉。官方原文：剩餘 Ruins Exploration Coin 會在緊急任務結束時被移除，兌換所於緊急任務結束時立即關閉。本頁不編造下一檔 Emergency Mission；此次檢查未見後續週次的官方英文公告。",
+            "宮廷女僕的日常（Daily Life of a Palace Maid）、Dirge of the End: Rewind，以及 Bunny Girl Maid Cecilia & Covert Service 契約提高掉率仍依其已公布窗口進行，並非與 Catalyst Search 一起結束。已結束的 E7WC 應援留言活動，官方獎勵 2 Leif 仍預定於 2026/12/4（週五）發至遊戲內信箱，保管 7 天；該發放尚未到點，不是請你現在領取的說明。12/10 維護時段仍未公布。",
+            "官方公告：[[STOVE 14638258|https://page.onstove.com/epicseven/global/view/14638258]]。當前路線：[[活動路線|/quests/#event-routes]]、[[卡池|/banners/]]。"
+          ],
+          "STOVE 14638258"
+        ],
         [
           "2026-12-02 — 官方開發者特快郵已發布：Psyche 預覽、優惠券 E7_12PSYKE10、12 月 10 日起 Mystic",
           [
@@ -11672,7 +11702,7 @@ export const CONTENT = {
       ],
       "cont": "活頁日誌 — Last verified 2026-12-03, Asia/Shanghai。官方 STOVE／Steam 貼文改變日期或狀態時更新。",
       "img_alt": "Epic Seven Steam 截圖 — Steam CDN",
-      "answer": "Catalyst Search 於今日 2026 年 12 月 3 日 02:59 UTC（10:59 Asia/Shanghai）結束。目前契約提高掉率仍是賽西莉亞，至 12/17 02:59 UTC。官方正文：Psyche 自 12 月 10 日起經由 Mystic Summon 登場，現在不可抽。優惠券 E7_12PSYKE10 見下方 12 月 2 日特快郵卡片。最新補丁：11/20（週五）補丁已完成，08:30–09:30 UTC（16:30–17:30 Asia/Shanghai）窗口已結束。最新：11/19 維護已完成。公告窗口為 03:00–10:00 UTC（11:00–18:00 Asia/Shanghai），實際於 09:30 UTC（17:30 Asia/Shanghai）提前結束。補償為遊戲內信箱 Leif ×6、保存 7 天；領取期已於 11/20 14:59 UTC（22:59 Asia/Shanghai）結束，是過去的紀錄，不是現在可領。Version 8.7 第 2 彈：2 Leif 更新郵件領取已於 11/21 10:30 UTC 結束；Bunny Girl Maid Cecilia & Covert Service 契約提高掉率 11/26 03:00 – 12/17 02:59 UTC（現已開放）；Call of Chaos 第 2 賽季維護後 – 12/10 02:59 UTC；7 名英雄平衡於維護後套用。3,000 天留言活動已於 11/18 14:59 UTC 結束（2 Leif 預定 11/20 發放，未公布時刻）；收胡蘿蔔已於 11/26 02:59 UTC 結束。Moro Mystic 與 Lucky Board 已於 11/19 02:59 UTC 結束，支線／Case Files 仍至 12/10 02:59 UTC。Last verified 2026-12-03, Asia/Shanghai。"
+      "answer": "Catalyst Search 已於 2026 年 12 月 3 日 02:59 UTC（10:59 Asia/Shanghai）結束。目前契約提高掉率仍是賽西莉亞，至 12/17 02:59 UTC。官方正文：Psyche 自 12 月 10 日起經由 Mystic Summon 登場，現在不可抽。優惠券 E7_12PSYKE10 見下方 12 月 2 日特快郵卡片。最新補丁：11/20（週五）補丁已完成，08:30–09:30 UTC（16:30–17:30 Asia/Shanghai）窗口已結束。最新：11/19 維護已完成。公告窗口為 03:00–10:00 UTC（11:00–18:00 Asia/Shanghai），實際於 09:30 UTC（17:30 Asia/Shanghai）提前結束。補償為遊戲內信箱 Leif ×6、保存 7 天；領取期已於 11/20 14:59 UTC（22:59 Asia/Shanghai）結束，是過去的紀錄，不是現在可領。Version 8.7 第 2 彈：2 Leif 更新郵件領取已於 11/21 10:30 UTC 結束；Bunny Girl Maid Cecilia & Covert Service 契約提高掉率 11/26 03:00 – 12/17 02:59 UTC（現已開放）；Call of Chaos 第 2 賽季維護後 – 12/10 02:59 UTC；7 名英雄平衡於維護後套用。3,000 天留言活動已於 11/18 14:59 UTC 結束（2 Leif 預定 11/20 發放，未公布時刻）；收胡蘿蔔已於 11/26 02:59 UTC 結束。Moro Mystic 與 Lucky Board 已於 11/19 02:59 UTC 結束，支線／Case Files 仍至 12/10 02:59 UTC。Last verified 2026-12-03, Asia/Shanghai。"
     },
     "th": {
       "title": "อัปเดต Epic Seven — ฮีโร่และอีเวนต์",
@@ -11680,6 +11710,16 @@ export const CONTENT = {
       "h1": "อัปเดต — ฮีโร่และอีเวนต์",
       "lead": "ประกาศทางการใช้เวลา UTC (Asia/Shanghai คือ UTC+8) ใหม่สุดขึ้นก่อน เราสรุปโพสต์สาธารณะของ STOVE / Steam — ไม่ใช่การมิเรอร์แพตช์ทั้งหมด",
       "cards": [
+        [
+          "2026-12-03 — Emergency Mission! Catalyst Search จบแล้ว",
+          [
+            "ตรวจหลังสิ้นสุดทางการ 3 ธ.ค. 2026 02:59 UTC (10:59 Asia/Shanghai) ในวันเดียวกัน เขตเวลา Asia/Shanghai จากประกาศทางการ 14638258 ชื่อเรื่องยังเป็น Event Dungeon, “Emergency Mission! Catalyst Search” Open แก้ไขล่าสุด 24 พ.ย. 2026 15:00 UTC ช่วงเวลายังเป็น 11/26 (พฤ.) 03:00 – 12/3 (พฤ.) 02:59 UTC ไม่พบการเลื่อนหรือขยายทางการ",
+            "หน้าต่างจบตามเวลาที่ประกาศ ข้อความทางการ: เหรียญ Ruins Exploration Coin ที่เหลือจะถูกลบเมื่อ Emergency Mission ปิด และร้านแลกปิดทันทีเมื่อมิชชันจบ หน้านี้ไม่สมมติ Emergency Mission รอบถัดไป และในการตรวจนี้ไม่พบประกาศภาษาอังกฤษทางการสำหรับสัปดาห์ถัดไป",
+            "Daily Life of a Palace Maid, Dirge of the End: Rewind และ Bunny Girl Maid Cecilia & Covert Service Covenant Drop Rate Up ยังอยู่ในช่วงที่ประกาศไว้ ไม่ได้จบพร้อม Catalyst Search รางวัลทางการ 2 Leif ของอีเวนต์คอมเมนต์เชียร์ E7WC ที่จบแล้ว ยังกำหนดส่งเข้ากล่องจดหมายในเกมวันที่ 2026/12/4 (ศ.) เก็บ 7 วัน การส่งนี้ยังมาไม่ถึง และไม่ใช่คำแนะนำให้กดรับตอนนี้ ชั่วโมงปิดปรับปรุง 12/10 ยังไม่ประกาศ",
+            "ประกาศทางการ: [[STOVE 14638258|https://page.onstove.com/epicseven/global/view/14638258]] เส้นทางปัจจุบัน: [[เส้นทางอีเวนต์|/quests/#event-routes]], [[แบนเนอร์|/banners/]]"
+          ],
+          "STOVE 14638258"
+        ],
         [
           "2026-12-02 — จดหมายด่วนนักพัฒนาทางการ: พรีวิว Psyche, คูปอง E7_12PSYKE10, Mystic เริ่ม 10 ธันวาคม",
           [
@@ -11868,7 +11908,7 @@ export const CONTENT = {
       ],
       "cont": "บันทึก live — Last verified 2026-12-03, Asia/Shanghai อัปเดตเมื่อโพสต์ STOVE/Steam ทางการเปลี่ยนวันที่หรือสถานะ",
       "img_alt": "ภาพหน้าจอร้านค้า Steam ของ Epic Seven — อ้างอิงจาก Steam CDN",
-      "answer": "Catalyst Search จบวันนี้ 3 ธันวาคม 2026 02:59 UTC (10:59 Asia/Shanghai) พิกอัพ Covenant ปัจจุบันยังเป็น Cecilia ถึง 12/17 02:59 UTC ข้อความทางการ: Psyche ผ่าน Mystic Summon เริ่ม 10 ธันวาคม และยังอัญเชิญไม่ได้ตอนนี้ คูปอง E7_12PSYKE10 อยู่ในการ์ดจดหมายด่วน 2 ธันวาคม ด้านล่าง แพตช์ล่าสุด: แพตช์ 11/20 (ศ.) เสร็จสิ้นแล้ว ช่วง 08:30–09:30 UTC (16:30–17:30 Asia/Shanghai) สิ้นสุดแล้ว ล่าสุด: ปิดปรับปรุง 11/19 เสร็จสิ้นแล้ว ประกาศช่วง 03:00–10:00 UTC (11:00–18:00 Asia/Shanghai) และจบก่อนกำหนด 09:30 UTC (17:30 Asia/Shanghai). ค่าชดเชยคือ Leif ×6 เข้ากล่องจดหมายในเกม เก็บ 7 วัน; ช่วงรับสิ้นสุด 11/20 14:59 UTC (22:59 Asia/Shanghai) จึงเป็นอดีต ไม่ใช่คำแนะนำให้รับตอนนี้. Version 8.7 ครั้งที่ 2: รับ 2 Leif จากอีเมลอัปเดตสิ้นสุด 11/21 10:30 UTC; Bunny Girl Maid Cecilia & Covert Service เพิ่มอัตรา 11/26 03:00 – 12/17 02:59 UTC (เปิดแล้ว); Call of Chaos ซีซัน 2 หลังปิดปรับปรุง – 12/10 02:59 UTC; ปรับสมดุล 7 ฮีโร่หลังปิดปรับปรุง. อีเวนต์คอมเมนต์ 3,000 วันสิ้นสุด 11/18 14:59 UTC (2 Leif กำหนด 11/20 ไม่ระบุเวลา); เก็บแครอทสิ้นสุด 11/26 02:59 UTC. Moro Mystic และ Lucky Board สิ้นสุด 11/19 02:59 UTC; ไซด์สตอรี่/Case Files ถึง 12/10 02:59 UTC. Last verified 2026-12-03, Asia/Shanghai."
+      "answer": "Catalyst Search จบแล้ว 3 ธันวาคม 2026 02:59 UTC (10:59 Asia/Shanghai) พิกอัพ Covenant ปัจจุบันยังเป็น Cecilia ถึง 12/17 02:59 UTC ข้อความทางการ: Psyche ผ่าน Mystic Summon เริ่ม 10 ธันวาคม และยังอัญเชิญไม่ได้ตอนนี้ คูปอง E7_12PSYKE10 อยู่ในการ์ดจดหมายด่วน 2 ธันวาคม ด้านล่าง แพตช์ล่าสุด: แพตช์ 11/20 (ศ.) เสร็จสิ้นแล้ว ช่วง 08:30–09:30 UTC (16:30–17:30 Asia/Shanghai) สิ้นสุดแล้ว ล่าสุด: ปิดปรับปรุง 11/19 เสร็จสิ้นแล้ว ประกาศช่วง 03:00–10:00 UTC (11:00–18:00 Asia/Shanghai) และจบก่อนกำหนด 09:30 UTC (17:30 Asia/Shanghai). ค่าชดเชยคือ Leif ×6 เข้ากล่องจดหมายในเกม เก็บ 7 วัน; ช่วงรับสิ้นสุด 11/20 14:59 UTC (22:59 Asia/Shanghai) จึงเป็นอดีต ไม่ใช่คำแนะนำให้รับตอนนี้. Version 8.7 ครั้งที่ 2: รับ 2 Leif จากอีเมลอัปเดตสิ้นสุด 11/21 10:30 UTC; Bunny Girl Maid Cecilia & Covert Service เพิ่มอัตรา 11/26 03:00 – 12/17 02:59 UTC (เปิดแล้ว); Call of Chaos ซีซัน 2 หลังปิดปรับปรุง – 12/10 02:59 UTC; ปรับสมดุล 7 ฮีโร่หลังปิดปรับปรุง. อีเวนต์คอมเมนต์ 3,000 วันสิ้นสุด 11/18 14:59 UTC (2 Leif กำหนด 11/20 ไม่ระบุเวลา); เก็บแครอทสิ้นสุด 11/26 02:59 UTC. Moro Mystic และ Lucky Board สิ้นสุด 11/19 02:59 UTC; ไซด์สตอรี่/Case Files ถึง 12/10 02:59 UTC. Last verified 2026-12-03, Asia/Shanghai."
     },
     "es": {
       "title": "Actualizaciones de Epic Seven — héroes y eventos",
@@ -16539,10 +16579,10 @@ export const CONTENT = {
   "/quests/": {
     "en": {
       "title": "Epic Seven Foundry Quests and Events — Current Deadlines",
-      "meta": "Current Epic Seven Foundry quest and event deadlines — Catalyst Search ends today 3 December 2026, 02:59 UTC, while Dirge Rewind, Palace Maid, and Case Files continue — and how they differ on a transferred legacy account.",
+      "meta": "Current Epic Seven Foundry quest and event deadlines — Catalyst Search ended 3 December 2026, 02:59 UTC, while Dirge Rewind, Palace Maid, and Case Files continue — and how they differ on a transferred legacy account.",
       "h1": "Epic Seven Foundry Quests — Current Events and Deadlines",
       "lead": "Foundry quests follow a Steam-era rhythm: story unlocks, daily and weekly loops, and launch-window event hubs. Use the in-game clock and STOVE notices for timers, not this page. Foundry characters track quests separately from legacy Heirs.",
-      "answer": "Catalyst Search ends today, 3 December 2026, 02:59 UTC (10:59 Asia/Shanghai); leftover Ruins Exploration Coins will be removed when it closes. Case Files continue through 10 December; Dirge of the End: Rewind and Daily Life of a Palace Maid continue through 17 December — they do not end today. Start with expiring claims, then daily summons and case clues.",
+      "answer": "Catalyst Search ended 3 December 2026, 02:59 UTC (10:59 Asia/Shanghai); leftover Ruins Exploration Coins were removed when it closed. Case Files continue through 10 December; Dirge of the End: Rewind and Daily Life of a Palace Maid continue through 17 December — they did not end with Catalyst Search. Start with expiring claims, then daily summons and case clues.",
       "img_alt": "Self-drawn quest rhythm diagram: main, daily, weekly, events",
       "img_ss_alt": "Official Steam screenshot of Epic Seven world presentation — Steam CDN",
       "main_h2": "Main story",
@@ -16572,7 +16612,7 @@ export const CONTENT = {
       ],
       "event_h2": "Launch-window events",
       "event": [
-        "Emergency Mission! Catalyst Search ends today, 12/3 02:59 UTC (10:59 Asia/Shanghai). Leftover Ruins Exploration Coins will be removed when the mission closes, and the exchange closes at the same time. The previous charm week / Ruins Reclamation ended 26 Nov 2026, 02:59 UTC; leftover medals were removed. Palace Maid and Dirge do not end today. Use the checklist above for entry, eligibility and token expiry.",
+        "Emergency Mission! Catalyst Search ended 12/3 02:59 UTC (10:59 Asia/Shanghai). Leftover Ruins Exploration Coins were removed when the mission closed, and the exchange closed at the same time. The previous charm week / Ruins Reclamation ended 26 Nov 2026, 02:59 UTC; leftover medals were removed. Palace Maid and Dirge did not end with it. Use the checklist above for entry, eligibility and token expiry.",
         "Secret Rabbit♥Hole side story + Case Files (still to 12/10 02:59 UTC) + Lucky Board (ended 11/19 02:59 UTC) — lobby icon; details on the Rabbit Hole page.",
         "Mailbox growth / wishlist / welcome skin mails on Foundry are time-gated — open mail early.",
         "Lobby icons for Rabbit♥Hole / boards disappear when the event ends — claim currencies early.",
@@ -16660,7 +16700,7 @@ export const CONTENT = {
       ],
       "event_h2": "런칭 창 이벤트",
       "event": [
-        "Emergency Mission! Catalyst Search는 오늘 2026년 12월 3일 02:59 UTC(10:59 Asia/Shanghai)에 종료됩니다. 남은 Ruins Exploration Coin은 임무 종료 시 제거되고 교환소도 함께 닫힙니다. 이전 매력 주간/Ruins Reclamation은 2026년 11월 26일 02:59 UTC에 종료되었고 남은 메달은 삭제되었습니다. Palace Maid와 Dirge는 오늘 함께 종료되지 않습니다. 입장·조건·토큰 만료는 위 체크리스트를 보세요.",
+        "Emergency Mission! Catalyst Search는 2026년 12월 3일 02:59 UTC(10:59 Asia/Shanghai)에 종료되었습니다. 남은 Ruins Exploration Coin은 임무 종료 시 제거되었고 교환소도 함께 닫혔습니다. 이전 매력 주간/Ruins Reclamation은 2026년 11월 26일 02:59 UTC에 종료되었고 남은 메달은 삭제되었습니다. Palace Maid와 Dirge는 이와 함께 종료되지 않았습니다. 입장·조건·토큰 만료는 위 체크리스트를 보세요.",
         "파운드리 긴급 촉매 주간은 교체 전에 수령하세요.",
         "로비 아이콘은 이벤트 종료 시 사라지니 재화를 일찍 교환하세요.",
         "3,000일 댓글 이벤트: 11/18 (수) 14:59 UTC에 종료되었습니다. 2 Leif는 2026/11/20 지급 예정이며 시각은 공지되지 않았습니다. 형식 “Nickname / Server / Day 3,000 Celebration Message”. 공식 게시글: [[STOVE 14628607|https://page.onstove.com/epicseven/global/view/14628607]]. [[3,000일 축하 댓글 이벤트|/updates/#celebrate-3000-comment]] 절 참고.",
@@ -16834,7 +16874,7 @@ export const CONTENT = {
       ],
       "event_h2": "上架窗口活動",
       "event": [
-        "Emergency Mission! Catalyst Search 於今日 2026 年 12 月 3 日 02:59 UTC（10:59 Asia/Shanghai）結束。剩餘 Ruins Exploration Coin 會在任務關閉時被移除，兌換所同步關閉。上一檔魅力週／Ruins Reclamation已於2026年11月26日 02:59 UTC結束，剩餘勳章已移除。Palace Maid 與 Dirge 並非今天一起結束。入口、條件與代幣期限見上方清單。",
+        "Emergency Mission! Catalyst Search 已於 2026 年 12 月 3 日 02:59 UTC（10:59 Asia/Shanghai）結束。剩餘 Ruins Exploration Coin 已在任務關閉時被移除，兌換所已同步關閉。上一檔魅力週／Ruins Reclamation已於2026年11月26日 02:59 UTC結束，剩餘勳章已移除。Palace Maid 與 Dirge 並非與它一起結束。入口、條件與代幣期限見上方清單。",
         "Foundry 緊急催化劑週輪替——換週前領取。",
         "活動結束大廳圖示會消失，貨幣盡早換。",
         "3,000 天留言活動：已於 11/18（週三）14:59 UTC結束；2 Leif 預定 2026/11/20 發放，未公布時刻。格式「Nickname / Server / Day 3,000 Celebration Message」。官方貼文：[[STOVE 14628607|https://page.onstove.com/epicseven/global/view/14628607]]。參見[[3,000 天慶祝留言活動|/updates/#celebrate-3000-comment]]節。",
@@ -16926,7 +16966,7 @@ export const CONTENT = {
       ],
       "event_h2": "อีเวนต์ช่วงเปิดตัว",
       "event": [
-        "Emergency Mission! Catalyst Search จบวันนี้ 3 ธ.ค. 2026 02:59 UTC (10:59 Asia/Shanghai) เหรียญ Ruins Exploration Coin ที่เหลือจะถูกลบเมื่อภารกิจปิด และร้านแลกปิดพร้อมกัน สัปดาห์ชาร์ม / Ruins Reclamation ก่อนหน้าจบแล้วเมื่อ 26 พ.ย. 2026 02:59 UTC และเหรียญที่เหลือถูกลบ Palace Maid และ Dirge ไม่ได้จบวันนี้ด้วย ดูทางเข้า เงื่อนไข และอายุโทเคนในรายการด้านบน",
+        "Emergency Mission! Catalyst Search จบแล้ว 3 ธ.ค. 2026 02:59 UTC (10:59 Asia/Shanghai) เหรียญ Ruins Exploration Coin ที่เหลือถูกลบเมื่อภารกิจปิด และร้านแลกปิดพร้อมกัน สัปดาห์ชาร์ม / Ruins Reclamation ก่อนหน้าจบแล้วเมื่อ 26 พ.ย. 2026 02:59 UTC และเหรียญที่เหลือถูกลบ Palace Maid และ Dirge ไม่ได้จบพร้อมกัน ดูทางเข้า เงื่อนไข และอายุโทเคนในรายการด้านบน",
         "Side story Secret Rabbit♥Hole + Case Files (ถึง 12/10 02:59 UTC) + Lucky Board (สิ้นสุด 11/19 02:59 UTC) — ไอคอนในล็อบบี้ รายละเอียดอยู่ในหน้า Rabbit Hole",
         "จดหมายกล่องจดหมายการเติบโต / wishlist / สกินต้อนรับบน Foundry มีกำหนดเวลา — เปิดจดหมายตั้งแต่เนิ่น ๆ",
         "ไอคอนล็อบบี้ของ Rabbit♥Hole / บอร์ดจะหายไปเมื่ออีเวนต์จบ — รับสกุลเงินแต่เนิ่น ๆ",
