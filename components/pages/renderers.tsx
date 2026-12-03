@@ -1555,7 +1555,7 @@ export function FoundryView({ locale }: { locale: Locale }) {
         copy={FOUNDRY_VERIFIED[locale]}
         date={
           isCaseFilesLocale(locale)
-            ? '2026-11-27'
+            ? '2026-12-03'
             : FOUNDRY_VERIFIED_DATE
         }
       />
@@ -1916,6 +1916,7 @@ export function RabbitView({ locale }: { locale: Locale }) {
 export function BannersView({ locale }: { locale: Locale }) {
   const c = CONTENT['/banners/'][locale];
   const next = 'next_h2' in c ? c : null;
+  const upcoming = 'upcoming_h2' in c ? c : null;
   const lastVerified =
     locale === 'en' && 'last_verified' in c ? c.last_verified : null;
   return (
@@ -1961,6 +1962,22 @@ export function BannersView({ locale }: { locale: Locale }) {
               .
             </p>
           ) : null}
+        </article>
+      ) : null}
+      {upcoming ? (
+        <article className="card pickup">
+          <p className="as-of">{upcoming.upcoming_kicker}</p>
+          <h2>{upcoming.upcoming_h2}</h2>
+          <p className="pickup-window">{upcoming.upcoming_window}</p>
+          <p>
+            <RichInline locale={locale} marked={upcoming.upcoming_body} />
+          </p>
+          <p className="muted">{upcoming.upcoming_note}</p>
+          <p className="sources">
+            <ExternalLink href={upcoming.upcoming_href}>
+              {upcoming.upcoming_source}
+            </ExternalLink>
+          </p>
         </article>
       ) : null}
       <AdBanner468 />

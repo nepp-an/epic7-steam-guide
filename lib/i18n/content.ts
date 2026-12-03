@@ -10597,7 +10597,7 @@ export const CONTENT = {
       "title": "Epic Seven Banner Schedule — Current Cecilia Pickup",
       "meta": "Epic Seven banner schedule: current pickup is Bunny Girl Maid Cecilia and Covert Service, through 17 December 2026, plus recent windows. Confirm dates on official STOVE.",
       "h1": "Epic Seven banner schedule — current pickup, Bunny Maid Cecilia",
-      "lead": "The current pickup is Bunny Girl Maid Cecilia and Covert Service, through 17 December 2026. The Yufine pickup ended 26 November. Official 11/19 notes publish Cecilia’s guaranteed-summon and 1% featured-rate rules; for ended or other banners, use the in-client banner for cost, rates, and pity. We do not sell bookmarks or gray codes.",
+      "lead": "The current pickup is Bunny Girl Maid Cecilia and Covert Service, through 17 December 2026, 02:59 UTC. Upcoming: Psyche, official wording “through the Mystic Summon starting December 10” — not summonable yet, and not this Covenant pickup. The Yufine pickup ended 26 November. Official 11/19 notes publish Cecilia’s guaranteed-summon and 1% featured-rate rules; for ended or other banners, including the unpublished Psyche window, use the in-client banner for cost, rates, and pity. We do not sell bookmarks or gray codes.",
       "pickup_kicker": "Ended pickup · closed 26 November 2026",
       "pickup_h2": "Bunny Girl Mafia Yufine",
       "pickup_artifact": "5★ artifact A Boss's Dignity",
@@ -10610,6 +10610,13 @@ export const CONTENT = {
       "next_body": "Covenant rate-up. The official 11/19 post gives the rules for this banner: each summon reduces the counter by 1 (maximum 120); if you do not receive the featured Hero after 120 summons, the next summon is 100% guaranteed to be that Hero; summoning the featured Hero resets the counter. On this banner the featured 5★ Bunny Girl Maid Cecilia has a 1% rate, and no other 5★ Hero can be summoned. These rules apply only to this Cecilia banner — do not apply them to Yufine or other banners. Your personal counter and account state are still visible only in the client.",
       "next_note": "Open as of 26 November 2026. Re-check the STOVE notice and the in-client banner before pulling.",
       "next_source": "STOVE 14638143",
+      "upcoming_kicker": "Upcoming · not summonable yet",
+      "upcoming_h2": "Psyche (Mystic Summon)",
+      "upcoming_window": "Starting December 10, through the Mystic Summon. Official notice does not publish a clock time; confirm the moment on STOVE and in the client.",
+      "upcoming_body": "Official plaintext (STOVE 14660493): “Players will be able to meet Psyche through the Mystic Summon starting December 10.” Psyche is not currently summonable and is not this page’s current Covenant pickup. The current pickup remains Bunny Girl Maid Cecilia & Covert Service through 12/17 02:59 UTC. The existing Mystic lineup’s official window runs to 12/10 02:59 UTC; this page does not announce that lineup has already rotated, or that Psyche has already joined it. Published costs, rates, and pity apply only to the current Cecilia banner; none are invented for Psyche.",
+      "upcoming_note": "Re-checked 3 December 2026, Asia/Shanghai, against STOVE 14660493.",
+      "upcoming_source": "STOVE 14660493",
+      "upcoming_href": "https://page.onstove.com/epicseven/global/view/14660493",
       "pickup_source": "STOVE 14606225",
       "launch_h2": "Foundry launch baseline (2026-10-29+)",
       "launch": [
@@ -10628,14 +10635,14 @@ export const CONTENT = {
       ],
       "also": "Also see updates and maintenance.",
       "img_alt": "Steam store screenshot for Epic Seven — Steam CDN citation",
-      "answer": "The current Epic Seven pickup is Bunny Girl Maid Cecilia and Covert Service, open through 17 December 2026. The previous Yufine pickup ended on 26 November. Foundry launch rewards, including Rank 70 Luna and daily free Covenant summons, run through 31 December. Official Cecilia rate and guarantee rules apply only to this banner — confirm them on STOVE before pulling. The parallel Moro Mystic banner ended 19 November; it is not this Covenant pickup.",
-      "last_verified": "2026-11-26"
+      "answer": "The current Epic Seven pickup is Bunny Girl Maid Cecilia and Covert Service, open through 17 December 2026, 02:59 UTC. Upcoming: official plaintext says players can meet Psyche through the Mystic Summon starting December 10; Psyche is not summonable yet and is not this Covenant pickup. The previous Yufine pickup ended on 26 November. Foundry launch rewards, including Rank 70 Luna and daily free Covenant summons, run through 31 December. Official Cecilia rate and guarantee rules apply only to this banner — confirm them on STOVE before pulling. The parallel Moro Mystic banner ended 19 November; it is not this Covenant pickup.",
+      "last_verified": "2026-12-03"
     },
     "ko": {
       "title": "배너·신규 영웅 — Steam 윈도우",
       "meta": "Steam·파운드리용 배너/신규 로그. STOVE 인용 비공식 요약.",
       "h1": "배너·신규 영웅",
-      "lead": "공식 공지는 UTC를 사용합니다. Asia/Shanghai는 UTC+8입니다. 현재: 버니 걸 메이드 세실리아 & Covert Service, 11/26 03:00–12/17 02:59 UTC. 종료: 버니 걸 마피아 유핀, 11/5 03:00–11/26 02:59 UTC. 공식 11/19 공지는 세실리아의 확정 소환과 1% 픽업 확률 규칙을 공개합니다. 종료되었거나 다른 배너의 비용·확률·천장은 게임 내 배너에서 확인하세요. 그다음 파운드리 런칭 기준선입니다. 북마크·그레이 코드 판매 없음.",
+      "lead": "공식 공지는 UTC를 사용합니다. Asia/Shanghai는 UTC+8입니다. 현재: 버니 걸 메이드 세실리아 & Covert Service, 11/26 03:00–12/17 02:59 UTC. 예정: Psyche는 공식 본문대로 Mystic Summon으로 12월 10일부터이며, 지금은 소환할 수 없고 현재 계약 픽업이 아닙니다. 종료: 버니 걸 마피아 유핀, 11/5 03:00–11/26 02:59 UTC. 공식 11/19 공지는 세실리아의 확정 소환과 1% 픽업 확률 규칙을 공개합니다. 종료되었거나 다른 배너(미공개의 Psyche 창 포함)의 비용·확률·천장은 게임 내 배너에서 확인하세요. 그다음 파운드리 런칭 기준선입니다. 북마크·그레이 코드 판매 없음.",
       "pickup_kicker": "종료된 픽업 · 2026년 11월 26일 02:59 UTC 마감",
       "pickup_h2": "버니 걸 마피아 유핀",
       "pickup_artifact": "5★ 아티팩트 A Boss's Dignity",
@@ -10648,6 +10655,13 @@ export const CONTENT = {
       "next_body": "Covenant 픽업. 공식 11/19 공지가 이 배너의 규칙을 제시합니다: 소환할 때마다 카운터가 1 감소(최대 120회); 120회 소환 후에도 픽업 영웅을 얻지 못하면 다음 소환은 해당 영웅 100% 확정; 픽업 영웅을 획득하면 카운터가 초기화됩니다. 이 배너에서 픽업 5★ 버니 걸 메이드 세실리아의 확률은 1%이며 다른 5★ 영웅은 소환되지 않습니다. 이 규칙은 이 세실리아 배너에만 적용되며 유핀 또는 다른 배너에 적용하지 마세요. 개인 카운터와 계정 상태는 여전히 클라이언트에서만 확인할 수 있습니다.",
       "next_note": "2026년 11월 26일 03:00 UTC부터 열려 있습니다. 뽑기 전에 STOVE 공지와 게임 내 배너를 다시 확인하세요.",
       "next_source": "STOVE 14638143",
+      "upcoming_kicker": "예정 · 아직 소환할 수 없음",
+      "upcoming_h2": "Psyche (Mystic Summon)",
+      "upcoming_window": "12월 10일부터 Mystic Summon으로. 공식 공지는 시각을 게시하지 않았습니다. 시점은 STOVE와 클라이언트에서 확인하세요.",
+      "upcoming_body": "공식 본문(STOVE 14660493): “Players will be able to meet Psyche through the Mystic Summon starting December 10.” Psyche는 지금 소환할 수 없으며 현재 계약 픽업이 아닙니다. 현재 픽업은 버니 걸 메이드 세실리아 & Covert Service이며 12/17 02:59 UTC까지입니다. 기존 Mystic 라인업의 공식 창은 12/10 02:59 UTC까지입니다. 이 페이지는 그 라인업이 이미 교체되었거나 Psyche가 이미 합류했다고 발표하지 않습니다. 공개된 비용·확률·천장은 현재 세실리아 배너에만 적용되며, Psyche용으로 만들어 내지 않습니다.",
+      "upcoming_note": "2026년 12월 3일 Asia/Shanghai, STOVE 14660493을 다시 확인했습니다.",
+      "upcoming_source": "STOVE 14660493",
+      "upcoming_href": "https://page.onstove.com/epicseven/global/view/14660493",
       "pickup_source": "STOVE 공지",
       "launch_h2": "파운드리 런칭 기준선(2026-10-29+)",
       "launch": [
@@ -10666,7 +10680,7 @@ export const CONTENT = {
       ],
       "also": "업데이트·점검 페이지도 보세요.",
       "img_alt": "Epic Seven Steam 스크린샷 — Steam CDN",
-      "answer": "현재 픽업은 버니 걸 메이드 세실리아 & Covert Service 계약 드롭률 업, 11/26 03:00 – 12/17 02:59 UTC이며 지금 열려 있습니다. 종료: 버니 걸 마피아 유핀 + 5★ 아티팩트 A Boss's Dignity(2026-11-05 03:00 → 11-26 02:59 UTC, 2026년 11월 26일 02:59 UTC에 종료). 파운드리 런칭 보상인 랭크70 루나와 일일 무료 계약은 ~2026-12-31까지입니다. 공식 세실리아 확정/1% 규칙은 현재 카드에만 적용됩니다. 뽑기 전에 STOVE를 확인하세요. 병행 미스틱: 버니 걸 그레이트 디텍티브 모로는 2026-11-19 02:59 UTC에 종료되었습니다(계약 픽업 아님)."
+      "answer": "현재 픽업은 버니 걸 메이드 세실리아 & Covert Service 계약 드롭률 업, 11/26 03:00 – 12/17 02:59 UTC이며 지금 열려 있습니다. 예정: 공식 본문은 Psyche를 Mystic Summon으로 12월 10일부터라고 적습니다. 지금은 소환할 수 없으며 현재 계약 픽업이 아닙니다. 종료: 버니 걸 마피아 유핀 + 5★ 아티팩트 A Boss's Dignity(2026-11-05 03:00 → 11-26 02:59 UTC, 2026년 11월 26일 02:59 UTC에 종료). 파운드리 런칭 보상인 랭크70 루나와 일일 무료 계약은 ~2026-12-31까지입니다. 공식 세실리아 확정/1% 규칙은 현재 카드에만 적용됩니다. 뽑기 전에 STOVE를 확인하세요. 병행 미스틱: 버니 걸 그레이트 디텍티브 모로는 2026-11-19 02:59 UTC에 종료되었습니다(계약 픽업 아님)."
     },
     "ja": {
       "title": "バナー・新英雄 — Steam窓",
@@ -10703,7 +10717,7 @@ export const CONTENT = {
       "title": "卡池與新英雄 — Steam 窗口",
       "meta": "Steam／Foundry 卡池與新英雄日誌。引述 STOVE 之非官方摘要。",
       "h1": "卡池與新英雄",
-      "lead": "官方公告使用 UTC；Asia/Shanghai 為 UTC+8。目前：兔女郎女僕 賽西莉亞 & Covert Service，11/26 03:00–12/17 02:59 UTC。已結束：兔女郎黑手黨 優芬妮，11/5 03:00–11/26 02:59 UTC。官方 11/19 公告已公布賽西莉亞的保底與 1% pickup 機率規則；已結束或其他卡池的成本、機率、保底請以遊戲內卡池為準。接著是 Foundry 上架基準。不賣書籤或灰產序號。",
+      "lead": "官方公告使用 UTC；Asia/Shanghai 為 UTC+8。目前：兔女郎女僕 賽西莉亞 & Covert Service，11/26 03:00–12/17 02:59 UTC。即將：Psyche，官方寫明自 12 月 10 日起經由 Mystic Summon 登場——現在不可抽，也不是目前的契約提高掉率。已結束：兔女郎黑手黨 優芬妮，11/5 03:00–11/26 02:59 UTC。官方 11/19 公告已公布賽西莉亞的保底與 1% pickup 機率規則；已結束或其他卡池（包括尚未公布規則的 Psyche 窗口）的成本、機率、保底請以遊戲內卡池為準。接著是 Foundry 上架基準。不賣書籤或灰產序號。",
       "pickup_kicker": "已結束的 Pickup · 2026年11月26日 02:59 UTC 關閉",
       "pickup_h2": "兔女郎黑手黨 優芬妮",
       "pickup_artifact": "5★ 神器 A Boss's Dignity",
@@ -10716,6 +10730,13 @@ export const CONTENT = {
       "next_body": "Covenant Pickup。官方 11/19 公告公布本卡池規則：每次召喚使計數減 1（最多 120 次）；120 次後仍未取得 pickup 英雄，下一次召喚 100% 為該英雄；取得 pickup 英雄後計數重置。本卡池 pickup 5★ 兔女郎女僕 賽西莉亞機率為 1%，且不會出現其他 5★ 英雄。這些規則只適用於本賽西莉亞卡池，請勿套用到優芬妮或其他卡池。個人剩餘計數與帳號狀態仍只能在客戶端查看。",
       "next_note": "已於2026年11月26日 03:00 UTC開放。抽之前請再核 STOVE 公告與遊戲內卡池。",
       "next_source": "STOVE 14638143",
+      "upcoming_kicker": "即將登場 · 現在不可抽",
+      "upcoming_h2": "Psyche（Mystic Summon）",
+      "upcoming_window": "自 12 月 10 日起，經由 Mystic Summon。官方未公布時刻；請以 STOVE 與客戶端為準。",
+      "upcoming_body": "官方正文（STOVE 14660493）：“Players will be able to meet Psyche through the Mystic Summon starting December 10.” Psyche 現在不可抽，也不是本頁目前的契約提高掉率。目前 Pickup 仍是兔女郎女僕 賽西莉亞 & Covert Service，至 12/17 02:59 UTC。現網 Mystic 陣容的官方窗口至 12/10 02:59 UTC；本頁不宣布該陣容已輪換，或 Psyche 已加入。已公布的費用、機率、保底只適用於目前賽西莉亞卡池，不為 Psyche 編造。",
+      "upcoming_note": "2026 年 12 月 3 日 Asia/Shanghai，再核 STOVE 14660493。",
+      "upcoming_source": "STOVE 14660493",
+      "upcoming_href": "https://page.onstove.com/epicseven/global/view/14660493",
       "pickup_source": "STOVE 公告",
       "launch_h2": "Foundry 上架基準（2026-10-29+）",
       "launch": [
@@ -10734,13 +10755,13 @@ export const CONTENT = {
       ],
       "also": "另見更新與維護頁。",
       "img_alt": "Epic Seven Steam 截圖 — Steam CDN",
-      "answer": "目前 Pickup 為兔女郎女僕 賽西莉亞 & Covert Service 契約提高掉率，11/26 03:00 – 12/17 02:59 UTC，現已開放。已結束：兔女郎黑手黨 優芬妮 + 5★ 神器 A Boss's Dignity（2026-11-05 03:00 → 11-26 02:59 UTC，已於2026年11月26日 02:59 UTC結束）。Foundry 上架獎勵 Rank 70 Luna 與每日免費契約至約 2026-12-31。官方賽西莉亞保底／1% 規則只適用於該卡池。抽之前請確認 STOVE。 並行 Mystic：兔女郎名偵探 莫羅已於 2026-11-19 02:59 UTC 結束（非 Covenant Pickup）。"
+      "answer": "目前 Pickup 為兔女郎女僕 賽西莉亞 & Covert Service 契約提高掉率，11/26 03:00 – 12/17 02:59 UTC，現已開放。即將：官方正文寫 Psyche 自 12 月 10 日起經由 Mystic Summon 登場；現在不可抽，也不是目前的契約提高掉率。已結束：兔女郎黑手黨 優芬妮 + 5★ 神器 A Boss's Dignity（2026-11-05 03:00 → 11-26 02:59 UTC，已於2026年11月26日 02:59 UTC結束）。Foundry 上架獎勵 Rank 70 Luna 與每日免費契約至約 2026-12-31。官方賽西莉亞保底／1% 規則只適用於該卡池。抽之前請確認 STOVE。 並行 Mystic：兔女郎名偵探 莫羅已於 2026-11-19 02:59 UTC 結束（非 Covenant Pickup）。"
     },
     "th": {
       "title": "แบนเนอร์และฮีโร่ใหม่ Epic Seven (ช่วง Steam) | คู่มือ",
       "meta": "บันทึกแบนเนอร์ / ฮีโร่ใหม่สำหรับ Steam และ Foundry สรุปอิสระพร้อมอ้างอิง STOVE",
       "h1": "แบนเนอร์และฮีโร่ใหม่",
-      "lead": "ประกาศทางการใช้เวลา UTC (Asia/Shanghai คือ UTC+8) ปัจจุบัน: Bunny Girl Maid Cecilia & Covert Service, 11/26 03:00–12/17 02:59 UTC จบแล้ว: Bunny Girl Mafia Yufine, 11/5 03:00–11/26 02:59 UTC ประกาศทางการ 11/19 เผยกฎการรับประกันและอัตรา featured 1% ของ Cecilia; สำหรับตู้ที่จบแล้วหรือตู้อื่น ให้ดูต้นทุน อัตรา และ pity ในไคลเอนต์ จากนั้นเป็นพื้นฐานเปิดตัว Foundry เราไม่ขายบุ๊กมาร์กหรือ gray codes",
+      "lead": "ประกาศทางการใช้เวลา UTC (Asia/Shanghai คือ UTC+8) ปัจจุบัน: Bunny Girl Maid Cecilia & Covert Service, 11/26 03:00–12/17 02:59 UTC กำลังจะมา: Psyche ตามข้อความทางการ “through the Mystic Summon starting December 10” — ยังอัญเชิญไม่ได้ และไม่ใช่พิกอัพ Covenant นี้ จบแล้ว: Bunny Girl Mafia Yufine, 11/5 03:00–11/26 02:59 UTC ประกาศทางการ 11/19 เผยกฎการรับประกันและอัตรา featured 1% ของ Cecilia; สำหรับตู้ที่จบแล้วหรือตู้อื่น (รวมช่วง Psyche ที่ยังไม่เผยกฎ) ให้ดูต้นทุน อัตรา และ pity ในไคลเอนต์ จากนั้นเป็นพื้นฐานเปิดตัว Foundry เราไม่ขายบุ๊กมาร์กหรือ gray codes",
       "pickup_kicker": "pickup ที่จบแล้ว · ปิด 26 พ.ย. 2026 02:59 UTC",
       "pickup_h2": "Bunny Girl Mafia Yufine",
       "pickup_artifact": "อาร์ติแฟกต์ 5★ A Boss's Dignity",
@@ -10753,6 +10774,13 @@ export const CONTENT = {
       "next_body": "Covenant rate-up ประกาศทางการ 11/19 กำหนดกฎของตู้นี้: การอัญเชิญแต่ละครั้งลดตัวนับลง 1 (สูงสุด 120 ครั้ง); หากยังไม่ได้รับฮีโร่ featured หลัง 120 ครั้ง การอัญเชิญครั้งถัดไปรับประกัน 100% ว่าเป็นฮีโร่ตัวนั้น; เมื่อได้รับฮีโร่ featured ตัวนับจะรีเซ็ต ในตู้นี้ฮีโร่ featured 5★ Bunny Girl Maid Cecilia มีอัตรา 1% และจะไม่มีฮีโร่ 5★ ตัวอื่นออกมา กฎเหล่านี้ใช้เฉพาะตู้ Cecilia นี้เท่านั้น อย่านำไปใช้กับ Yufine หรือตู้อื่น จำนวนครั้งคงเหลือและสถานะบัญชีส่วนตัวยังดูได้เฉพาะในไคลเอนต์",
       "next_note": "เปิดแล้วตั้งแต่ 26 พ.ย. 2026 03:00 UTC ตรวจประกาศ STOVE และแบนเนอร์ในไคลเอนต์อีกครั้งก่อนสุ่ม",
       "next_source": "STOVE 14638143",
+      "upcoming_kicker": "กำลังจะมา · ยังอัญเชิญไม่ได้",
+      "upcoming_h2": "Psyche (Mystic Summon)",
+      "upcoming_window": "เริ่ม 10 ธันวาคม ผ่าน Mystic Summon ประกาศทางการไม่ให้เวลา ยึดช่วงตาม STOVE และไคลเอนต์",
+      "upcoming_body": "ข้อความทางการ (STOVE 14660493): “Players will be able to meet Psyche through the Mystic Summon starting December 10.” Psyche ยังอัญเชิญไม่ได้ตอนนี้ และไม่ใช่พิกอัพ Covenant ปัจจุบันของหน้านี้ พิกอัพปัจจุบันยังเป็น Bunny Girl Maid Cecilia & Covert Service ถึง 12/17 02:59 UTC หน้าต่างทางการของไลน์อัป Mystic ปัจจุบันถึง 12/10 02:59 UTC หน้านี้ไม่ประกาศว่าไลน์นั้นหมุนแล้ว หรือว่า Psyche เข้าไลน์นั้นแล้ว ค่าใช้จ่าย อัตรา และ pity ที่เผยแพร่แล้วใช้เฉพาะตู้ Cecilia ปัจจุบัน ไม่สร้างให้ Psyche",
+      "upcoming_note": "ตรวจซ้ำ 3 ธันวาคม 2026 Asia/Shanghai จาก STOVE 14660493",
+      "upcoming_source": "STOVE 14660493",
+      "upcoming_href": "https://page.onstove.com/epicseven/global/view/14660493",
       "pickup_source": "ประกาศ STOVE",
       "launch_h2": "พื้นฐานการเปิดตัว Foundry (2026-10-29+)",
       "launch": [
@@ -10771,7 +10799,7 @@ export const CONTENT = {
       ],
       "also": "ดูเพิ่มเติมที่อัปเดตและปิดปรับปรุง",
       "img_alt": "ภาพหน้าจอร้านค้า Steam ของ Epic Seven — อ้างอิงจาก Steam CDN",
-      "answer": "pickup ปัจจุบัน: Bunny Girl Maid Cecilia & Covert Service เพิ่มอัตรา Covenant, 11/26 03:00 – 12/17 02:59 UTC เปิดอยู่แล้ว จบแล้ว: Bunny Girl Mafia Yufine + อาร์ติแฟกต์ 5★ A Boss's Dignity, 2026-11-05 03:00 → 11-26 02:59 UTC รางวัลเปิดตัว Foundry (Luna Rank 70, ซัมมอน Covenant ฟรีรายวัน) ถึง ~2026-12-31 กฎ Cecilia ทางการใช้เฉพาะตู้นั้น ตรวจสอบ STOVE ก่อนสุ่ม Mystic คู่ขนาน: Bunny Girl Great Detective Moro สิ้นสุดเมื่อ 2026-11-19 02:59 UTC (ไม่ใช่ pickup Covenant)"
+      "answer": "pickup ปัจจุบัน: Bunny Girl Maid Cecilia & Covert Service เพิ่มอัตรา Covenant, 11/26 03:00 – 12/17 02:59 UTC เปิดอยู่แล้ว กำลังจะมา: ข้อความทางการระบุว่าจะได้พบ Psyche ผ่าน Mystic Summon เริ่ม 10 ธันวาคม ยังอัญเชิญไม่ได้ และไม่ใช่พิกอัพ Covenant นี้ จบแล้ว: Bunny Girl Mafia Yufine + อาร์ติแฟกต์ 5★ A Boss's Dignity, 2026-11-05 03:00 → 11-26 02:59 UTC รางวัลเปิดตัว Foundry (Luna Rank 70, ซัมมอน Covenant ฟรีรายวัน) ถึง ~2026-12-31 กฎ Cecilia ทางการใช้เฉพาะตู้นั้น ตรวจสอบ STOVE ก่อนสุ่ม Mystic คู่ขนาน: Bunny Girl Great Detective Moro สิ้นสุดเมื่อ 2026-11-19 02:59 UTC (ไม่ใช่ pickup Covenant)"
     },
     "es": {
       "title": "Banners y héroes nuevos de Epic Seven (Steam) | Guía",
@@ -10937,12 +10965,14 @@ export const CONTENT = {
       "lead": "These Epic Seven patch notes are listed newest first. Official notices use UTC (Asia/Shanghai is UTC+8). Maintenance windows, known issues, and patch history also live on [[the maintenance log|/maintenance/]]. We summarize public STOVE / Steam posts — this is not a full official patch mirror.",
       "cards": [
         [
-          "2026-12-02 — Official preview scheduled: Psyche, on the official Epic Seven YouTube channel",
+          "2026-12-02 — Official Developer's Express Mail: Psyche preview, coupon E7_12PSYKE10, Mystic starting December 10",
           [
-            "Checked 2 December 2026, Asia/Shanghai, against official STOVE notice 14658745, titled “Upcoming Preview: Psyche”, published 1 Dec 2026, 10:00 UTC (18:00 Asia/Shanghai) by GM Dominiel on Merurin's Mailbox. Official plaintext: “The preview will be unveiled on the official Epic Seven YouTube channel on December 2 (Wed)!” The same post links https://youtube.com/@EpicSeven. This page does not invent a clock time, a kit, or a claim that the video is already published.",
-            "Official links: [[STOVE 14658745|https://page.onstove.com/epicseven/global/view/14658745]] · [[official Epic Seven YouTube|https://youtube.com/@EpicSeven]]."
+            "Checked 3 December 2026, Asia/Shanghai, against official STOVE posts re-fetched the same morning. A delay notice (STOVE 14660954) said the Developer's Express Mail, originally scheduled for 2 December at 10:00 UTC, was delayed by revisions during the upload process and was then scheduled for 11:00 UTC that day. The published Express Mail (STOVE 14660637) is dated 2 December 2026, 12:00 UTC (20:00 Asia/Shanghai). Official plaintext names the new Hero Psyche, Episode 6 Part 2 “Ashen Apocalypse”, updates on Heroes including Nil, and “Artena's Idle Forge”, where “rewards are ready for you to craft custom equipment tailored just for you.” The post also asks readers to check the video. This page does not invent start clocks, skill numbers, or kit details for those name-drops.",
+            "Coupon published in the same Express Mail: code E7_12PSYKE10. Official period: 12/2 (Wed) 10:30 – 2/11 (Thu) 02:59 UTC. That 2/11 (Thu) is 2027-02-11; this page keeps the official wording and does not rewrite it as 12/11. Official text: delivered to the in-game mailbox, storage period 7 days; eligible target: All Heirs. Official coupon registration page: [[https://epic7.onstove.com/en/coupon|https://epic7.onstove.com/en/coupon]]. Alongside this code, Known Issues (STOVE 14640458, still titled Edited on 11/30 08:09 UTC; item 4 had no strikethrough at this re-check) states an issue affecting the registration of some coupons, and that the in-game coupon registration banner has been temporarily disabled while they investigate. This page does not assert whether this code can or cannot be redeemed on the in-game banner — use the official registration page and confirm in the client and mailbox.",
+            "Psyche preview (STOVE 14660493), official plaintext: “Players will be able to meet Psyche through the Mystic Summon starting December 10.” Official flavor text: “An artificial god bound by the shackles of fate and curses, bearing a twisted divinity.” No clock time is published; confirm the moment on STOVE and in the client. Psyche is not currently summonable. The current Covenant pickup remains Bunny Girl Maid Cecilia & Covert Service through 12/17 02:59 UTC. This page does not announce that the current Mystic roster has already rotated, or that Psyche has already joined it.",
+            "Official links: [[STOVE 14660637|https://page.onstove.com/epicseven/global/view/14660637]] · [[STOVE 14660493|https://page.onstove.com/epicseven/global/view/14660493]] · [[STOVE 14660954|https://page.onstove.com/epicseven/global/view/14660954]] · [[Known Issues 14640458|https://page.onstove.com/epicseven/global/view/14640458]] · [[official coupon page|https://epic7.onstove.com/en/coupon]] · [[official Epic Seven YouTube|https://youtube.com/@EpicSeven]]. The earlier schedule notice was [[STOVE 14658745|https://page.onstove.com/epicseven/global/view/14658745]]."
           ],
-          "STOVE 14658745"
+          "STOVE 14660637 · 14660493 · 14660954 · 14640458"
         ],
         [
           "2026-12-01 — Official E7WC 2026 Grand Final results posted; Known Issues edited 11/30 08:09 UTC",
@@ -11120,9 +11150,9 @@ export const CONTENT = {
           null
         ]
       ],
-      "cont": "Living log — last verified 2026-12-02, Asia/Shanghai. Updated when an official STOVE/Steam post changes a date or status.",
+      "cont": "Living log — last verified 2026-12-03, Asia/Shanghai. Updated when an official STOVE/Steam post changes a date or status.",
       "img_alt": "Steam store screenshot for Epic Seven — Steam CDN citation",
-      "answer": "The latest official Epic Seven patches have already gone live: Version 8.7’s 19 November update and the completed 20 November patch. Cecilia’s rate-up is open through 17 December 2026, and Call of Chaos Season 2 runs through 10 December. Past compensation mails are closed. Known issues and the full official notes are summarized below — confirm any newer post on STOVE."
+      "answer": "Catalyst Search ends today, 3 December 2026, 02:59 UTC (10:59 Asia/Shanghai). Cecilia’s Covenant pickup remains open through 17 December 2026, 02:59 UTC. Upcoming: official plaintext says players can meet Psyche through the Mystic Summon starting December 10 — that is not the current Cecilia pickup, and Psyche is not summonable yet. Coupon E7_12PSYKE10 is in the 2 December Express Mail card below. Version 8.7’s 19 November update and the 20 November patch are already live. Call of Chaos Season 2 runs through 10 December. Past compensation mails are closed. Confirm any newer post on STOVE."
     },
     "ko": {
       "title": "업데이트 — 영웅·이벤트",
@@ -11131,12 +11161,14 @@ export const CONTENT = {
       "lead": "공식 공지는 UTC를 사용합니다. Asia/Shanghai는 UTC+8입니다. 최신 우선. 공개 STOVE/Steam 요약 — 전체 패치 미러 아님.",
       "cards": [
         [
-          "2026-12-02 — 공식 프리뷰 예정: Psyche, 공식 Epic Seven YouTube 채널",
+          "2026-12-02 — 공식 개발자 특급 우편: Psyche 프리뷰, 쿠폰 E7_12PSYKE10, 12월 10일부터 Mystic",
           [
-            "2026년 12월 2일 Asia/Shanghai, 공식 STOVE 공지 14658745를 다시 열었습니다. 제목은 “Upcoming Preview: Psyche”이며, GM Dominiel이 Merurin's Mailbox에 2026년 12월 1일 10:00 UTC(Asia/Shanghai 18:00)에 게시했습니다. 공식 본문: “The preview will be unveiled on the official Epic Seven YouTube channel on December 2 (Wed)!” 같은 글은 https://youtube.com/@EpicSeven 를 링크합니다. 이 페이지는 시각, 키트, 또는 영상이 이미 올라왔다는 주장을 만들어 내지 않습니다.",
-            "공식 링크: [[STOVE 14658745|https://page.onstove.com/epicseven/global/view/14658745]] · [[공식 Epic Seven YouTube|https://youtube.com/@EpicSeven]]."
+            "2026년 12월 3일 Asia/Shanghai, 같은 아침 다시 연 공식 STOVE 글로 확인했습니다. 지연 안내(STOVE 14660954)는 개발자 특급 우편이 원래 12월 2일 10:00 UTC 공개 예정이었으나 업로드 과정 수정으로 당일 11:00 UTC로 변경되었다고 적습니다. 게시된 특급 우편(STOVE 14660637) 일시는 2026년 12월 2일 12:00 UTC(Asia/Shanghai 20:00)입니다. 공식 본문은 신규 영웅 Psyche, Episode 6 Part 2 「Ashen Apocalypse」, Nil을 포함한 영웅 소식, 그리고 “rewards are ready for you to craft custom equipment tailored just for you”라고 적힌 ‘Artena's Idle Forge’만 호명합니다. 영상 확인을 요청합니다. 이 페이지는 이들 항목의 시작 시각, 스킬 수치, 키트를 만들어 내지 않습니다.",
+            "같은 특급 우편의 쿠폰 코드는 E7_12PSYKE10입니다. 공식 기간: 12/2 (Wed) 10:30 – 2/11 (Thu) 02:59 UTC. 이 2/11 (Thu)는 2027-02-11이며, 공식 표기를 유지하고 12/11로 바꾸지 않습니다. 공식 본문: 게임 내 우편함 지급, 보관 7일, 대상 All Heirs. 공식 쿠폰 등록 페이지: [[https://epic7.onstove.com/ko/coupon|https://epic7.onstove.com/ko/coupon]] (영문 페이지 [[https://epic7.onstove.com/en/coupon|https://epic7.onstove.com/en/coupon]]). 이와 함께 Known Issues(STOVE 14640458, 제목은 여전히 Edited on 11/30 08:09 UTC; 이번 재확인에서 항목 4에는 취소선 없음)는 일부 쿠폰 등록 문제가 있으며, 조사 동안 게임 내 쿠폰 등록 배너가 일시적으로 비활성화되었다고 적습니다. 이 페이지는 이 코드가 게임 내 배너에서 등록될 수 있는지 또는 없는지를 단정하지 않습니다. 공식 등록 페이지를 이용하고 클라이언트와 우편함에서 확인하세요.",
+            "Psyche 프리뷰(STOVE 14660493) 공식 본문: “Players will be able to meet Psyche through the Mystic Summon starting December 10.” 공식 설정 문장: “An artificial god bound by the shackles of fate and curses, bearing a twisted divinity.” 구체 시각은 게시되지 않았습니다. 시점은 STOVE와 클라이언트에서 확인하세요. Psyche는 지금 소환할 수 없습니다. 현재 계약 픽업은 Bunny Girl Maid Cecilia & Covert Service이며 12/17 02:59 UTC까지입니다. 이 페이지는 현재 Mystic 라인업이 이미 교체되었거나 Psyche가 이미 합류했다고 발표하지 않습니다.",
+            "공식 링크: [[STOVE 14660637|https://page.onstove.com/epicseven/global/view/14660637]] · [[STOVE 14660493|https://page.onstove.com/epicseven/global/view/14660493]] · [[STOVE 14660954|https://page.onstove.com/epicseven/global/view/14660954]] · [[Known Issues 14640458|https://page.onstove.com/epicseven/global/view/14640458]] · [[공식 쿠폰 등록 페이지|https://epic7.onstove.com/ko/coupon]] · [[공식 Epic Seven YouTube|https://youtube.com/@EpicSeven]]. 이전 일정 안내는 [[STOVE 14658745|https://page.onstove.com/epicseven/global/view/14658745]]였습니다."
           ],
-          "STOVE 14658745"
+          "STOVE 14660637 · 14660493 · 14660954 · 14640458"
         ],
         [
           "2026-12-01 — 공식 E7WC 2026 결승 결과 게시, Known Issues는 11/30 08:09 UTC 편집",
@@ -11314,9 +11346,9 @@ export const CONTENT = {
           null
         ]
       ],
-      "cont": "활페이지 — Last verified 2026-12-02, Asia/Shanghai. 공식 STOVE/Steam 글이 날짜나 상태를 바꿀 때 갱신합니다.",
+      "cont": "활페이지 — Last verified 2026-12-03, Asia/Shanghai. 공식 STOVE/Steam 글이 날짜나 상태를 바꿀 때 갱신합니다.",
       "img_alt": "Epic Seven Steam 스크린샷 — Steam CDN",
-      "answer": "최신 패치: 11/20 (금) 패치가 완료되었습니다. 08:30–09:30 UTC(16:30–17:30 Asia/Shanghai) 창은 종료되었습니다. 최신: 11/19 점검은 완료되었습니다. 공지된 창은 03:00–10:00 UTC(11:00–18:00 Asia/Shanghai)였고 09:30 UTC(17:30 Asia/Shanghai)에 조기 종료되었습니다. 보상은 게임 내 우편함으로 Leif ×6, 보관 7일이었으며 수령 기간은 11/20 14:59 UTC(22:59 Asia/Shanghai)에 끝났습니다. 지금 받는 안내가 아니라 지난 기록입니다. Version 8.7 2nd 업데이트: 2 Leif 업데이트 메일 수령은 11/21 10:30 UTC에 종료; Bunny Girl Maid Cecilia & Covert Service 계약 드롭률 업은 11/26 03:00 – 12/17 02:59 UTC(지금 열림); Call of Chaos 시즌 2는 점검 후 – 12/10 02:59 UTC; 영웅 7명 밸런스는 점검 후 적용. 3,000일 댓글 이벤트는 11/18 14:59 UTC 종료(2 Leif는 11/20 지급 예정, 시각 미공지); 당근 이벤트는 11/26 02:59 UTC에 종료. Moro Mystic과 Lucky Board는 11/19 02:59 UTC 종료, 사이드/Case Files는 12/10 02:59 UTC까지. Last verified 2026-12-02, Asia/Shanghai."
+      "answer": "Catalyst Search는 오늘 2026년 12월 3일 02:59 UTC(10:59 Asia/Shanghai)에 종료됩니다. 현재 계약 픽업은 세실리아이며 12/17 02:59 UTC까지입니다. 공식 본문: Psyche는 Mystic Summon으로 12월 10일부터이며 지금은 소환할 수 없습니다. 쿠폰 E7_12PSYKE10은 아래 12월 2일 특급 우편 카드에 있습니다. 최신 패치: 11/20 (금) 패치가 완료되었습니다. 08:30–09:30 UTC(16:30–17:30 Asia/Shanghai) 창은 종료되었습니다. 최신: 11/19 점검은 완료되었습니다. 공지된 창은 03:00–10:00 UTC(11:00–18:00 Asia/Shanghai)였고 09:30 UTC(17:30 Asia/Shanghai)에 조기 종료되었습니다. 보상은 게임 내 우편함으로 Leif ×6, 보관 7일이었으며 수령 기간은 11/20 14:59 UTC(22:59 Asia/Shanghai)에 끝났습니다. 지금 받는 안내가 아니라 지난 기록입니다. Version 8.7 2nd 업데이트: 2 Leif 업데이트 메일 수령은 11/21 10:30 UTC에 종료; Bunny Girl Maid Cecilia & Covert Service 계약 드롭률 업은 11/26 03:00 – 12/17 02:59 UTC(지금 열림); Call of Chaos 시즌 2는 점검 후 – 12/10 02:59 UTC; 영웅 7명 밸런스는 점검 후 적용. 3,000일 댓글 이벤트는 11/18 14:59 UTC 종료(2 Leif는 11/20 지급 예정, 시각 미공지); 당근 이벤트는 11/26 02:59 UTC에 종료. Moro Mystic과 Lucky Board는 11/19 02:59 UTC 종료, 사이드/Case Files는 12/10 02:59 UTC까지. Last verified 2026-12-03, Asia/Shanghai."
     },
     "ja": {
       "title": "更新 — 英雄＆イベント",
@@ -11325,12 +11357,14 @@ export const CONTENT = {
       "lead": "公式告知の時刻はUTCです。Asia/ShanghaiはUTC+8です。新しい順。公開STOVE/Steamの要約 — 完全パッチミラーではありません。",
       "cards": [
         [
-          "2026-12-02 — 公式プレビュー予定: Psyche（公式 Epic Seven YouTube チャンネル）",
+          "2026-12-02 — 公式開発者特急便: Psycheプレビュー、クーポン E7_12PSYKE10、12月10日からMystic",
           [
-            "2026年12月2日 Asia/Shanghai、公式 STOVE 告知 14658745 を確認しました。タイトルは “Upcoming Preview: Psyche”。GM Dominiel が Merurin's Mailbox に 2026年12月1日 10:00 UTC（Asia/Shanghai 18:00）に投稿しています。公式本文: “The preview will be unveiled on the official Epic Seven YouTube channel on December 2 (Wed)!” 同じ投稿は https://youtube.com/@EpicSeven をリンクしています。このページは公開時刻、キット、または動画がすでに公開済みであるという主張を作りません。",
-            "公式リンク: [[STOVE 14658745|https://page.onstove.com/epicseven/global/view/14658745]] · [[公式 Epic Seven YouTube|https://youtube.com/@EpicSeven]]."
+            "2026年12月3日 Asia/Shanghai、同朝に再取得した公式STOVE投稿で確認しました。遅延案内（STOVE 14660954）では、Developer's Express Mail は当初12月2日 10:00 UTC公開予定でしたが、アップロード過程の修正により同日 11:00 UTCに変更されたとあります。公開された特急便（STOVE 14660637）の日時は2026年12月2日 12:00 UTC（Asia/Shanghai 20:00）です。公式本文は新ヒーロー Psyche、Episode 6 Part 2 「Ashen Apocalypse」、Nilを含むヒーロー更新、および “rewards are ready for you to craft custom equipment tailored just for you” と書かれた ‘Artena's Idle Forge’ を名指しするだけです。動画の確認も求めています。このページはこれらの開始時刻、スキル数値、キットを作りません。",
+            "同じ特急便のクーポンコードは E7_12PSYKE10 です。公式期間: 12/2 (Wed) 10:30 – 2/11 (Thu) 02:59 UTC。この 2/11 (Thu) は 2027-02-11 であり、公式表記を保ち 12/11 には書き換えません。公式本文: ゲーム内メールボックスへ配布、保管7日、対象 All Heirs。公式クーポン登録ページ: [[https://epic7.onstove.com/en/coupon|https://epic7.onstove.com/en/coupon]]。併せて Known Issues（STOVE 14640458、タイトルは依然 Edited on 11/30 08:09 UTC。今回の再確認で項目4に取り消し線なし）は、一部クーポンの登録に問題があり、調査中はゲーム内クーポン登録バナーが一時的に無効化されていると記します。このページは、このコードがゲーム内バナーで登録できる／できないとは断言しません。公式登録ページを使い、クライアントとメールボックスで確認してください。",
+            "Psycheプレビュー（STOVE 14660493）公式本文: “Players will be able to meet Psyche through the Mystic Summon starting December 10.” 公式フレーバー: “An artificial god bound by the shackles of fate and curses, bearing a twisted divinity.” 時刻は公開されていません。時点はSTOVEとクライアントで確認してください。Psycheは現在召喚できません。現在の契約ピックアップは Bunny Girl Maid Cecilia & Covert Service で、12/17 02:59 UTCまでです。このページは、現行Mystic編成がすでに交代した、またはPsycheがすでに加わったとは発表しません。",
+            "公式リンク: [[STOVE 14660637|https://page.onstove.com/epicseven/global/view/14660637]] · [[STOVE 14660493|https://page.onstove.com/epicseven/global/view/14660493]] · [[STOVE 14660954|https://page.onstove.com/epicseven/global/view/14660954]] · [[Known Issues 14640458|https://page.onstove.com/epicseven/global/view/14640458]] · [[公式クーポンページ|https://epic7.onstove.com/en/coupon]] · [[公式 Epic Seven YouTube|https://youtube.com/@EpicSeven]]。以前の予定告知は [[STOVE 14658745|https://page.onstove.com/epicseven/global/view/14658745]] でした。"
           ],
-          "STOVE 14658745"
+          "STOVE 14660637 · 14660493 · 14660954 · 14640458"
         ],
         [
           "2026-11-20 — パッチ完了：08:30–09:30 UTC の枠は終了",
@@ -11440,9 +11474,9 @@ export const CONTENT = {
           null
         ]
       ],
-      "cont": "Living log — Last verified 2026-12-02, Asia/Shanghai。公式STOVE/Steamの告知で日付や状態が変わったときに更新します。",
+      "cont": "Living log — Last verified 2026-12-03, Asia/Shanghai。公式STOVE/Steamの告知で日付や状態が変わったときに更新します。",
       "img_alt": "Epic Seven Steamスクリーンショット — Steam CDN",
-      "answer": "最新パッチ：11/20（金）パッチは完了し、08:30–09:30 UTC（16:30–17:30 Asia/Shanghai）の枠は終了しました。最新：11/19メンテは完了しました。告知枠は03:00–10:00 UTC（11:00–18:00 Asia/Shanghai）で、09:30 UTC（17:30 Asia/Shanghai）に30分早く終了。補償はゲーム内メールのLeif ×6、保管7日で、受取期間は11/20 14:59 UTC（22:59 Asia/Shanghai）に終了済みです。現在の受取案内ではありません。Version 8.7第2弾：2 Leifアップデートメールの受取は11/21 10:30 UTCに終了。Bunny Girl Maid Cecilia＆Covert ServiceのCovenant率アップは11/26 03:00–12/17 02:59 UTC（現在開催中）。Call of Chaosシーズン2はメンテ後–12/10 02:59 UTC。7名のバランスはメンテ後に適用済み。3,000日コメントは11/18 14:59 UTC終了（2 Leifは11/20予定、時刻未公表）、Carrotsは11/26 02:59 UTCに終了。MoroとLucky Boardは11/19 02:59 UTC終了、サイドとCase Filesは12/10 02:59 UTCまで。Last verified 2026-12-02, Asia/Shanghai。"
+      "answer": "最新パッチ：11/20（金）パッチは完了し、08:30–09:30 UTC（16:30–17:30 Asia/Shanghai）の枠は終了しました。最新：11/19メンテは完了しました。告知枠は03:00–10:00 UTC（11:00–18:00 Asia/Shanghai）で、09:30 UTC（17:30 Asia/Shanghai）に30分早く終了。補償はゲーム内メールのLeif ×6、保管7日で、受取期間は11/20 14:59 UTC（22:59 Asia/Shanghai）に終了済みです。現在の受取案内ではありません。Version 8.7第2弾：2 Leifアップデートメールの受取は11/21 10:30 UTCに終了。Bunny Girl Maid Cecilia＆Covert ServiceのCovenant率アップは11/26 03:00–12/17 02:59 UTC（現在開催中）。Call of Chaosシーズン2はメンテ後–12/10 02:59 UTC。7名のバランスはメンテ後に適用済み。3,000日コメントは11/18 14:59 UTC終了（2 Leifは11/20予定、時刻未公表）、Carrotsは11/26 02:59 UTCに終了。MoroとLucky Boardは11/19 02:59 UTC終了、サイドとCase Filesは12/10 02:59 UTCまで。Last verified 2026-12-03, Asia/Shanghai。"
     },
     "zh-tw": {
       "title": "更新 — 英雄與活動",
@@ -11451,12 +11485,14 @@ export const CONTENT = {
       "lead": "官方公告使用 UTC；Asia/Shanghai 為 UTC+8。最新在上。摘要公開 STOVE／Steam——非完整補丁鏡像。",
       "cards": [
         [
-          "2026-12-02 — 官方預告已排程：Psyche，將於官方 Epic Seven YouTube 頻道公開",
+          "2026-12-02 — 官方開發者特快郵已發布：Psyche 預覽、優惠券 E7_12PSYKE10、12 月 10 日起 Mystic",
           [
-            "2026 年 12 月 2 日 Asia/Shanghai，核對官方 STOVE 公告 14658745，標題為 “Upcoming Preview: Psyche”，由 GM Dominiel 於 Merurin's Mailbox 在 2026 年 12 月 1 日 10:00 UTC（Asia/Shanghai 18:00）發布。官方正文：“The preview will be unveiled on the official Epic Seven YouTube channel on December 2 (Wed)!” 同一公告附上 https://youtube.com/@EpicSeven。本頁不編造公開時刻、技能組，也不宣稱影片已經上架。",
-            "官方連結：[[STOVE 14658745|https://page.onstove.com/epicseven/global/view/14658745]] · [[官方 Epic Seven YouTube|https://youtube.com/@EpicSeven]]。"
+            "2026 年 12 月 3 日 Asia/Shanghai，以同日上午再抓取的官方 STOVE 公告核對。延遲說明（STOVE 14660954）寫明：開發者特快郵原定 12 月 2 日 10:00 UTC 發布，因上傳過程需修訂，改為當日 11:00 UTC。已發布的特快郵（STOVE 14660637）頁上時間為 2026 年 12 月 2 日 12:00 UTC（Asia/Shanghai 20:00）。官方正文只點名新英雄 Psyche、Episode 6 Part 2「Ashen Apocalypse」、包括 Nil 在內的英雄消息，以及官方英文寫 “rewards are ready for you to craft custom equipment tailored just for you” 的 ‘Artena's Idle Forge’。該帖也請讀者觀看影片。本頁不編造這些項目的開始鐘點、技能數值或套裝細節。",
+            "同一封特快郵公布優惠券代碼 E7_12PSYKE10。官方期間：12/2 (Wed) 10:30 – 2/11 (Thu) 02:59 UTC。此 2/11 (Thu) 為 2027-02-11；本頁保留官方寫法，不改成 12/11。官方正文：發送到遊戲內信箱，保管 7 天；對象 All Heirs。官方優惠券註冊頁：[[https://epic7.onstove.com/en/coupon|https://epic7.onstove.com/en/coupon]]。須並列 Known Issues（STOVE 14640458，標題仍為 Edited on 11/30 08:09 UTC；此次再核項目 4 無刪除線）：部分優惠券註冊有問題，調查期間遊戲內優惠券註冊橫幅已暫時關閉。本頁不斷言這張碼一定能或不能在遊戲內橫幅兌換——請用官方註冊頁，並在客戶端與信箱自行確認。",
+            "Psyche 預覽（STOVE 14660493）官方正文：“Players will be able to meet Psyche through the Mystic Summon starting December 10.” 官方設定句：“An artificial god bound by the shackles of fate and curses, bearing a twisted divinity.” 未公布具體鐘點；時刻以官方／客戶端為準。Psyche 現在不可抽。目前契約提高掉率仍是 Bunny Girl Maid Cecilia & Covert Service，至 12/17 02:59 UTC。本頁不宣布現網 Mystic 陣容已輪換，或 Psyche 已加入該陣容。",
+            "官方連結：[[STOVE 14660637|https://page.onstove.com/epicseven/global/view/14660637]] · [[STOVE 14660493|https://page.onstove.com/epicseven/global/view/14660493]] · [[STOVE 14660954|https://page.onstove.com/epicseven/global/view/14660954]] · [[Known Issues 14640458|https://page.onstove.com/epicseven/global/view/14640458]] · [[官方優惠券註冊頁|https://epic7.onstove.com/en/coupon]] · [[官方 Epic Seven YouTube|https://youtube.com/@EpicSeven]]。稍早的預告排程為 [[STOVE 14658745|https://page.onstove.com/epicseven/global/view/14658745]]。"
           ],
-          "STOVE 14658745"
+          "STOVE 14660637 · 14660493 · 14660954 · 14640458"
         ],
         [
           "2026-12-01 — 官方已發布 E7WC 2026 決賽結果；Known Issues 已於 11/30 08:09 UTC 修訂",
@@ -11634,9 +11670,9 @@ export const CONTENT = {
           null
         ]
       ],
-      "cont": "活頁日誌 — Last verified 2026-12-02, Asia/Shanghai。官方 STOVE／Steam 貼文改變日期或狀態時更新。",
+      "cont": "活頁日誌 — Last verified 2026-12-03, Asia/Shanghai。官方 STOVE／Steam 貼文改變日期或狀態時更新。",
       "img_alt": "Epic Seven Steam 截圖 — Steam CDN",
-      "answer": "最新補丁：11/20（週五）補丁已完成，08:30–09:30 UTC（16:30–17:30 Asia/Shanghai）窗口已結束。最新：11/19 維護已完成。公告窗口為 03:00–10:00 UTC（11:00–18:00 Asia/Shanghai），實際於 09:30 UTC（17:30 Asia/Shanghai）提前結束。補償為遊戲內信箱 Leif ×6、保存 7 天；領取期已於 11/20 14:59 UTC（22:59 Asia/Shanghai）結束，是過去的紀錄，不是現在可領。Version 8.7 第 2 彈：2 Leif 更新郵件領取已於 11/21 10:30 UTC 結束；Bunny Girl Maid Cecilia & Covert Service 契約提高掉率 11/26 03:00 – 12/17 02:59 UTC（現已開放）；Call of Chaos 第 2 賽季維護後 – 12/10 02:59 UTC；7 名英雄平衡於維護後套用。3,000 天留言活動已於 11/18 14:59 UTC 結束（2 Leif 預定 11/20 發放，未公布時刻）；收胡蘿蔔已於 11/26 02:59 UTC 結束。Moro Mystic 與 Lucky Board 已於 11/19 02:59 UTC 結束，支線／Case Files 仍至 12/10 02:59 UTC。Last verified 2026-12-02, Asia/Shanghai。"
+      "answer": "Catalyst Search 於今日 2026 年 12 月 3 日 02:59 UTC（10:59 Asia/Shanghai）結束。目前契約提高掉率仍是賽西莉亞，至 12/17 02:59 UTC。官方正文：Psyche 自 12 月 10 日起經由 Mystic Summon 登場，現在不可抽。優惠券 E7_12PSYKE10 見下方 12 月 2 日特快郵卡片。最新補丁：11/20（週五）補丁已完成，08:30–09:30 UTC（16:30–17:30 Asia/Shanghai）窗口已結束。最新：11/19 維護已完成。公告窗口為 03:00–10:00 UTC（11:00–18:00 Asia/Shanghai），實際於 09:30 UTC（17:30 Asia/Shanghai）提前結束。補償為遊戲內信箱 Leif ×6、保存 7 天；領取期已於 11/20 14:59 UTC（22:59 Asia/Shanghai）結束，是過去的紀錄，不是現在可領。Version 8.7 第 2 彈：2 Leif 更新郵件領取已於 11/21 10:30 UTC 結束；Bunny Girl Maid Cecilia & Covert Service 契約提高掉率 11/26 03:00 – 12/17 02:59 UTC（現已開放）；Call of Chaos 第 2 賽季維護後 – 12/10 02:59 UTC；7 名英雄平衡於維護後套用。3,000 天留言活動已於 11/18 14:59 UTC 結束（2 Leif 預定 11/20 發放，未公布時刻）；收胡蘿蔔已於 11/26 02:59 UTC 結束。Moro Mystic 與 Lucky Board 已於 11/19 02:59 UTC 結束，支線／Case Files 仍至 12/10 02:59 UTC。Last verified 2026-12-03, Asia/Shanghai。"
     },
     "th": {
       "title": "อัปเดต Epic Seven — ฮีโร่และอีเวนต์",
@@ -11645,12 +11681,14 @@ export const CONTENT = {
       "lead": "ประกาศทางการใช้เวลา UTC (Asia/Shanghai คือ UTC+8) ใหม่สุดขึ้นก่อน เราสรุปโพสต์สาธารณะของ STOVE / Steam — ไม่ใช่การมิเรอร์แพตช์ทั้งหมด",
       "cards": [
         [
-          "2026-12-02 — กำหนดพรีวิวทางการ: Psyche บนช่อง YouTube อย่างเป็นทางการของ Epic Seven",
+          "2026-12-02 — จดหมายด่วนนักพัฒนาทางการ: พรีวิว Psyche, คูปอง E7_12PSYKE10, Mystic เริ่ม 10 ธันวาคม",
           [
-            "ตรวจเมื่อ 2 ธันวาคม 2026, Asia/Shanghai จากประกาศ STOVE ทางการ 14658745 ชื่อ “Upcoming Preview: Psyche” เผยแพร่ 1 ธ.ค. 2026 10:00 UTC (18:00 Asia/Shanghai) โดย GM Dominiel ที่ Merurin's Mailbox ข้อความทางการ: “The preview will be unveiled on the official Epic Seven YouTube channel on December 2 (Wed)!” โพสต์เดียวกันลิงก์ https://youtube.com/@EpicSeven หน้านี้ไม่สมมติเวลา ชุดสกิล หรือการอ้างว่าวิดีโอเผยแพร่แล้ว",
-            "ลิงก์ทางการ: [[STOVE 14658745|https://page.onstove.com/epicseven/global/view/14658745]] · [[YouTube อย่างเป็นทางการของ Epic Seven|https://youtube.com/@EpicSeven]]"
+            "ตรวจเมื่อ 3 ธันวาคม 2026 Asia/Shanghai จากประกาศ STOVE ทางการที่ดึงซ้ำในเช้าเดียวกัน ประกาศเลื่อน (STOVE 14660954) ระบุว่า Developer's Express Mail เดิมกำหนดเผยแพร่ 2 ธันวาคม 10:00 UTC แต่เลื่อนเป็น 11:00 UTC ของวันนั้น เพราะมีการแก้ไขระหว่างอัปโหลด จดหมายด่วนที่เผยแพร่แล้ว (STOVE 14660637) มีวันที่ 2 ธันวาคม 2026 12:00 UTC (20:00 Asia/Shanghai) ข้อความทางการเอ่ยชื่อฮีโร่ใหม่ Psyche, Episode 6 Part 2 「Ashen Apocalypse」, ข่าวฮีโร่รวมถึง Nil และ ‘Artena's Idle Forge’ ที่เขียนว่า “rewards are ready for you to craft custom equipment tailored just for you” และให้ดูวิดีโอ หน้านี้ไม่แต่งเวลาเริ่ม ตัวเลขสกิล หรือรายละเอียดคิตของรายการเหล่านั้น",
+            "คูปองในจดหมายด่วนฉบับเดียวกัน: รหัส E7_12PSYKE10 ช่วงเวลาทางการ: 12/2 (Wed) 10:30 – 2/11 (Thu) 02:59 UTC วัน 2/11 (Thu) คือ 2027-02-11 หน้านี้คงคำทางการไว้และไม่เปลี่ยนเป็น 12/11 ข้อความทางการ: ส่งเข้ากล่องจดหมายในเกม เก็บ 7 วัน กลุ่มเป้าหมาย All Heirs หน้าลงทะเบียนคูปองทางการ: [[https://epic7.onstove.com/en/coupon|https://epic7.onstove.com/en/coupon]] ต้องวางคู่กับ Known Issues (STOVE 14640458 ชื่อเรื่องยังเป็น Edited on 11/30 08:09 UTC รายการที่ 4 ไม่มีขีดฆ่าในการตรวจซ้ำนี้) ซึ่งระบุปัญหาการลงทะเบียนคูปองบางรายการ และแบนเนอร์ลงทะเบียนคูปองในเกมถูกปิดชั่วคราวระหว่างตรวจสอบ หน้านี้ไม่ยืนยันว่าโค้ดนี้ใช้หรือใช้ไม่ได้บนแบนเนอร์ในเกม — ใช้หน้าลงทะเบียนทางการและยืนยันในไคลเอนต์กับกล่องจดหมาย",
+            "พรีวิว Psyche (STOVE 14660493) ข้อความทางการ: “Players will be able to meet Psyche through the Mystic Summon starting December 10.” ประโยคตั้งต้นทางการ: “An artificial god bound by the shackles of fate and curses, bearing a twisted divinity.” ไม่มีนาฬิกาประกาศ ยึดเวลาตามทางการ/ไคลเอนต์ Psyche ยังอัญเชิญไม่ได้ตอนนี้ พิกอัพ Covenant ปัจจุบันยังเป็น Bunny Girl Maid Cecilia & Covert Service ถึง 12/17 02:59 UTC หน้านี้ไม่ประกาศว่าไลน์อัป Mystic ปัจจุบันหมุนแล้ว หรือว่า Psyche เข้าไลน์นั้นแล้ว",
+            "ลิงก์ทางการ: [[STOVE 14660637|https://page.onstove.com/epicseven/global/view/14660637]] · [[STOVE 14660493|https://page.onstove.com/epicseven/global/view/14660493]] · [[STOVE 14660954|https://page.onstove.com/epicseven/global/view/14660954]] · [[Known Issues 14640458|https://page.onstove.com/epicseven/global/view/14640458]] · [[หน้าลงทะเบียนคูปองทางการ|https://epic7.onstove.com/en/coupon]] · [[YouTube ทางการของ Epic Seven|https://youtube.com/@EpicSeven]] ประกาศนัดหมายก่อนหน้าคือ [[STOVE 14658745|https://page.onstove.com/epicseven/global/view/14658745]]"
           ],
-          "STOVE 14658745"
+          "STOVE 14660637 · 14660493 · 14660954 · 14640458"
         ],
         [
           "2026-12-01 — ประกาศผล E7WC 2026 Grand Final ทางการแล้ว; Known Issues แก้ไข 11/30 08:09 UTC",
@@ -11828,9 +11866,9 @@ export const CONTENT = {
           null
         ]
       ],
-      "cont": "บันทึก live — Last verified 2026-12-02, Asia/Shanghai อัปเดตเมื่อโพสต์ STOVE/Steam ทางการเปลี่ยนวันที่หรือสถานะ",
+      "cont": "บันทึก live — Last verified 2026-12-03, Asia/Shanghai อัปเดตเมื่อโพสต์ STOVE/Steam ทางการเปลี่ยนวันที่หรือสถานะ",
       "img_alt": "ภาพหน้าจอร้านค้า Steam ของ Epic Seven — อ้างอิงจาก Steam CDN",
-      "answer": "แพตช์ล่าสุด: แพตช์ 11/20 (ศ.) เสร็จสิ้นแล้ว ช่วง 08:30–09:30 UTC (16:30–17:30 Asia/Shanghai) สิ้นสุดแล้ว ล่าสุด: ปิดปรับปรุง 11/19 เสร็จสิ้นแล้ว ประกาศช่วง 03:00–10:00 UTC (11:00–18:00 Asia/Shanghai) และจบก่อนกำหนด 09:30 UTC (17:30 Asia/Shanghai). ค่าชดเชยคือ Leif ×6 เข้ากล่องจดหมายในเกม เก็บ 7 วัน; ช่วงรับสิ้นสุด 11/20 14:59 UTC (22:59 Asia/Shanghai) จึงเป็นอดีต ไม่ใช่คำแนะนำให้รับตอนนี้. Version 8.7 ครั้งที่ 2: รับ 2 Leif จากอีเมลอัปเดตสิ้นสุด 11/21 10:30 UTC; Bunny Girl Maid Cecilia & Covert Service เพิ่มอัตรา 11/26 03:00 – 12/17 02:59 UTC (เปิดแล้ว); Call of Chaos ซีซัน 2 หลังปิดปรับปรุง – 12/10 02:59 UTC; ปรับสมดุล 7 ฮีโร่หลังปิดปรับปรุง. อีเวนต์คอมเมนต์ 3,000 วันสิ้นสุด 11/18 14:59 UTC (2 Leif กำหนด 11/20 ไม่ระบุเวลา); เก็บแครอทสิ้นสุด 11/26 02:59 UTC. Moro Mystic และ Lucky Board สิ้นสุด 11/19 02:59 UTC; ไซด์สตอรี่/Case Files ถึง 12/10 02:59 UTC. Last verified 2026-12-02, Asia/Shanghai."
+      "answer": "Catalyst Search จบวันนี้ 3 ธันวาคม 2026 02:59 UTC (10:59 Asia/Shanghai) พิกอัพ Covenant ปัจจุบันยังเป็น Cecilia ถึง 12/17 02:59 UTC ข้อความทางการ: Psyche ผ่าน Mystic Summon เริ่ม 10 ธันวาคม และยังอัญเชิญไม่ได้ตอนนี้ คูปอง E7_12PSYKE10 อยู่ในการ์ดจดหมายด่วน 2 ธันวาคม ด้านล่าง แพตช์ล่าสุด: แพตช์ 11/20 (ศ.) เสร็จสิ้นแล้ว ช่วง 08:30–09:30 UTC (16:30–17:30 Asia/Shanghai) สิ้นสุดแล้ว ล่าสุด: ปิดปรับปรุง 11/19 เสร็จสิ้นแล้ว ประกาศช่วง 03:00–10:00 UTC (11:00–18:00 Asia/Shanghai) และจบก่อนกำหนด 09:30 UTC (17:30 Asia/Shanghai). ค่าชดเชยคือ Leif ×6 เข้ากล่องจดหมายในเกม เก็บ 7 วัน; ช่วงรับสิ้นสุด 11/20 14:59 UTC (22:59 Asia/Shanghai) จึงเป็นอดีต ไม่ใช่คำแนะนำให้รับตอนนี้. Version 8.7 ครั้งที่ 2: รับ 2 Leif จากอีเมลอัปเดตสิ้นสุด 11/21 10:30 UTC; Bunny Girl Maid Cecilia & Covert Service เพิ่มอัตรา 11/26 03:00 – 12/17 02:59 UTC (เปิดแล้ว); Call of Chaos ซีซัน 2 หลังปิดปรับปรุง – 12/10 02:59 UTC; ปรับสมดุล 7 ฮีโร่หลังปิดปรับปรุง. อีเวนต์คอมเมนต์ 3,000 วันสิ้นสุด 11/18 14:59 UTC (2 Leif กำหนด 11/20 ไม่ระบุเวลา); เก็บแครอทสิ้นสุด 11/26 02:59 UTC. Moro Mystic และ Lucky Board สิ้นสุด 11/19 02:59 UTC; ไซด์สตอรี่/Case Files ถึง 12/10 02:59 UTC. Last verified 2026-12-03, Asia/Shanghai."
     },
     "es": {
       "title": "Actualizaciones de Epic Seven — héroes y eventos",
@@ -11839,12 +11877,14 @@ export const CONTENT = {
       "lead": "Los avisos oficiales usan UTC; Asia/Shanghai es UTC+8. Lo más reciente primero. Resumimos publicaciones públicas de STOVE y Steam; no somos un espejo completo de los parches.",
       "cards": [
         [
-          "2026-12-02 — Vista previa oficial programada: Psyche, en el canal de YouTube oficial de Epic Seven",
+          "2026-12-02 — Correo exprés oficial del desarrollador: avance de Psyche, cupón E7_12PSYKE10, Mystic desde el 10 de diciembre",
           [
-            "Comprobado el 2 de diciembre de 2026, Asia/Shanghai, con el aviso oficial de STOVE 14658745, titulado “Upcoming Preview: Psyche”, publicado el 1 dic 2026, 10:00 UTC (18:00 Asia/Shanghai) por GM Dominiel en Merurin's Mailbox. Texto oficial: “The preview will be unveiled on the official Epic Seven YouTube channel on December 2 (Wed)!” El mismo aviso enlaza https://youtube.com/@EpicSeven. Esta página no inventa una hora, un kit, ni afirma que el vídeo ya esté publicado.",
-            "Enlaces oficiales: [[STOVE 14658745|https://page.onstove.com/epicseven/global/view/14658745]] · [[YouTube oficial de Epic Seven|https://youtube.com/@EpicSeven]]."
+            "Comprobado el 3 de diciembre de 2026, Asia/Shanghai, con publicaciones oficiales de STOVE reconsultadas esa misma mañana. El aviso de retraso (STOVE 14660954) indica que el Developer's Express Mail, previsto originalmente el 2 de diciembre a las 10:00 UTC, se retrasó por revisiones durante la subida y quedó programado a las 11:00 UTC de ese día. El correo exprés publicado (STOVE 14660637) está fechado el 2 de diciembre de 2026 a las 12:00 UTC (20:00 Asia/Shanghai). El texto oficial solo nombra a la nueva heroína Psyche, Episode 6 Part 2 “Ashen Apocalypse”, actualizaciones de héroes que incluyen a Nil, y ‘Artena's Idle Forge’, donde “rewards are ready for you to craft custom equipment tailored just for you.” También pide ver el vídeo. Esta página no inventa horas de inicio, cifras de habilidades ni detalles de kit.",
+            "Cupón del mismo correo exprés: código E7_12PSYKE10. Periodo oficial: 12/2 (Wed) 10:30 – 2/11 (Thu) 02:59 UTC. Ese 2/11 (Thu) es el 2027-02-11; se conserva la redacción oficial y no se cambia a 12/11. Texto oficial: se entrega al buzón del juego, almacenamiento 7 días; destinatarios: All Heirs. Página oficial de registro: [[https://epic7.onstove.com/en/coupon|https://epic7.onstove.com/en/coupon]]. Junto a este código, Known Issues (STOVE 14640458, el título sigue siendo Edited on 11/30 08:09 UTC; en esta nueva comprobación el punto 4 no tenía tachado) indica un problema que afecta al registro de algunos cupones, y que el banner de registro de cupones en el juego se ha desactivado temporalmente mientras investigan. Esta página no afirma si este código se puede o no canjear en el banner del juego: use la página oficial de registro y confirme en el cliente y en el buzón.",
+            "Avance de Psyche (STOVE 14660493), texto oficial: “Players will be able to meet Psyche through the Mystic Summon starting December 10.” Texto de ambientación oficial: “An artificial god bound by the shackles of fate and curses, bearing a twisted divinity.” No se ha publicado una hora; confirme el momento en STOVE y en el cliente. Psyche no se puede invocar ahora. El pickup de Covenant actual sigue siendo Bunny Girl Maid Cecilia & Covert Service hasta el 12/17 02:59 UTC. Esta página no anuncia que la plantilla Mystic actual ya haya rotado ni que Psyche ya se haya unido a ella.",
+            "Enlaces oficiales: [[STOVE 14660637|https://page.onstove.com/epicseven/global/view/14660637]] · [[STOVE 14660493|https://page.onstove.com/epicseven/global/view/14660493]] · [[STOVE 14660954|https://page.onstove.com/epicseven/global/view/14660954]] · [[Known Issues 14640458|https://page.onstove.com/epicseven/global/view/14640458]] · [[página oficial de cupones|https://epic7.onstove.com/en/coupon]] · [[YouTube oficial de Epic Seven|https://youtube.com/@EpicSeven]]. El aviso de programación anterior fue [[STOVE 14658745|https://page.onstove.com/epicseven/global/view/14658745]]."
           ],
-          "STOVE 14658745"
+          "STOVE 14660637 · 14660493 · 14660954 · 14640458"
         ],
         [
           "2026-11-20 — Parche completado: la ventana 08:30–09:30 UTC terminó",
@@ -11954,9 +11994,9 @@ export const CONTENT = {
           null
         ]
       ],
-      "cont": "Registro vivo — Last verified 2026-12-02, Asia/Shanghai. Se actualiza cuando una publicación oficial de STOVE/Steam cambia una fecha o un estado.",
+      "cont": "Registro vivo — Last verified 2026-12-03, Asia/Shanghai. Se actualiza cuando una publicación oficial de STOVE/Steam cambia una fecha o un estado.",
       "img_alt": "Captura de la tienda de Steam de Epic Seven — cita del CDN de Steam",
-      "answer": "Parche más reciente: el parche del 11/20 (vie) está completado; su ventana 08:30–09:30 UTC (16:30–17:30 Asia/Shanghai) ha terminado. Último: el mantenimiento del 11/19 está completado. La ventana publicada era 03:00–10:00 UTC (11:00–18:00 Asia/Shanghai) y terminó antes, a las 09:30 UTC (17:30 Asia/Shanghai). La compensación fue Leif ×6 al buzón, almacenamiento 7 días; el periodo de reclamo terminó el 11/20 14:59 UTC (22:59 Asia/Shanghai), así que es pasado y no una instrucción para reclamar. Version 8.7 2.ª parte: la recogida de 2 Leif por correo terminó el 11/21 10:30 UTC; el rate-up de Bunny Girl Maid Cecilia & Covert Service va del 11/26 03:00 al 12/17 02:59 UTC (ahora abierto); Call of Chaos S2 va tras el mantenimiento – 12/10 02:59 UTC; siete héroes se ajustaron tras el mantenimiento. El evento de comentarios de 3.000 días terminó el 11/18 14:59 UTC (2 Leif previstos el 11/20, sin hora); las zanahorias terminaron el 11/26 02:59 UTC. Moro y Lucky Board terminaron el 11/19 02:59 UTC; la historia secundaria y Case Files siguen hasta el 12/10 02:59 UTC. Last verified 2026-12-02, Asia/Shanghai."
+      "answer": "Parche más reciente: el parche del 11/20 (vie) está completado; su ventana 08:30–09:30 UTC (16:30–17:30 Asia/Shanghai) ha terminado. Último: el mantenimiento del 11/19 está completado. La ventana publicada era 03:00–10:00 UTC (11:00–18:00 Asia/Shanghai) y terminó antes, a las 09:30 UTC (17:30 Asia/Shanghai). La compensación fue Leif ×6 al buzón, almacenamiento 7 días; el periodo de reclamo terminó el 11/20 14:59 UTC (22:59 Asia/Shanghai), así que es pasado y no una instrucción para reclamar. Version 8.7 2.ª parte: la recogida de 2 Leif por correo terminó el 11/21 10:30 UTC; el rate-up de Bunny Girl Maid Cecilia & Covert Service va del 11/26 03:00 al 12/17 02:59 UTC (ahora abierto); Call of Chaos S2 va tras el mantenimiento – 12/10 02:59 UTC; siete héroes se ajustaron tras el mantenimiento. El evento de comentarios de 3.000 días terminó el 11/18 14:59 UTC (2 Leif previstos el 11/20, sin hora); las zanahorias terminaron el 11/26 02:59 UTC. Moro y Lucky Board terminaron el 11/19 02:59 UTC; la historia secundaria y Case Files siguen hasta el 12/10 02:59 UTC. Last verified 2026-12-03, Asia/Shanghai."
     },
     "pt": {
       "title": "Atualizações de Epic Seven — heróis e eventos",
@@ -11965,12 +12005,14 @@ export const CONTENT = {
       "lead": "Os avisos oficiais usam UTC; Asia/Shanghai é UTC+8. Mais recente primeiro. Resumimos posts públicos do STOVE e da Steam; não somos um espelho completo dos patches.",
       "cards": [
         [
-          "2026-12-02 — Prévia oficial agendada: Psyche, no canal oficial do Epic Seven no YouTube",
+          "2026-12-02 — Correio expresso oficial do desenvolvedor: prévia de Psyche, cupom E7_12PSYKE10, Mystic a partir de 10 de dezembro",
           [
-            "Conferido em 2 de dezembro de 2026, Asia/Shanghai, no aviso oficial da STOVE 14658745, intitulado “Upcoming Preview: Psyche”, publicado em 1 dez 2026, 10:00 UTC (18:00 Asia/Shanghai) por GM Dominiel em Merurin's Mailbox. Texto oficial: “The preview will be unveiled on the official Epic Seven YouTube channel on December 2 (Wed)!” O mesmo post aponta para https://youtube.com/@EpicSeven. Esta página não inventa horário, kit, nem afirma que o vídeo já foi publicado.",
-            "Links oficiais: [[STOVE 14658745|https://page.onstove.com/epicseven/global/view/14658745]] · [[YouTube oficial do Epic Seven|https://youtube.com/@EpicSeven]]."
+            "Verificado em 3 de dezembro de 2026, Asia/Shanghai, com publicações oficiais do STOVE reconsultadas na mesma manhã. O aviso de atraso (STOVE 14660954) diz que o Developer's Express Mail, originalmente previsto para 2 de dezembro às 10:00 UTC, atrasou por revisões no envio e passou a estar agendado para 11:00 UTC nesse dia. O correio expresso publicado (STOVE 14660637) está datado de 2 de dezembro de 2026, 12:00 UTC (20:00 Asia/Shanghai). O texto oficial apenas cita a nova heroína Psyche, Episode 6 Part 2 “Ashen Apocalypse”, atualizações de heróis incluindo Nil, e ‘Artena's Idle Forge’, onde “rewards are ready for you to craft custom equipment tailored just for you.” Também pede para ver o vídeo. Esta página não inventa horários de início, números de habilidade nem detalhes de kit.",
+            "Cupom no mesmo correio expresso: código E7_12PSYKE10. Período oficial: 12/2 (Wed) 10:30 – 2/11 (Thu) 02:59 UTC. Esse 2/11 (Thu) é 2027-02-11; a redação oficial é mantida e não é reescrita como 12/11. Texto oficial: entregue na caixa de correio do jogo, armazenamento 7 dias; público: All Heirs. Página oficial de registro: [[https://epic7.onstove.com/en/coupon|https://epic7.onstove.com/en/coupon]]. Junto deste código, Known Issues (STOVE 14640458, o título continua Edited on 11/30 08:09 UTC; nesta nova verificação o item 4 não tinha tachado) informa um problema que afeta o registro de alguns cupons e que o banner de registro de cupons no jogo foi temporariamente desativado enquanto investigam. Esta página não afirma se este código pode ou não ser resgatado no banner do jogo — use a página oficial de registro e confirme no cliente e na caixa de correio.",
+            "Prévia de Psyche (STOVE 14660493), texto oficial: “Players will be able to meet Psyche through the Mystic Summon starting December 10.” Texto oficial de ambientação: “An artificial god bound by the shackles of fate and curses, bearing a twisted divinity.” Nenhum horário foi publicado; confirme o momento no STOVE e no cliente. Psyche não pode ser evocada agora. O pickup de Covenant atual continua sendo Bunny Girl Maid Cecilia & Covert Service até 12/17 02:59 UTC. Esta página não anuncia que o elenco Mystic atual já tenha rodado nem que Psyche já tenha entrado nele.",
+            "Links oficiais: [[STOVE 14660637|https://page.onstove.com/epicseven/global/view/14660637]] · [[STOVE 14660493|https://page.onstove.com/epicseven/global/view/14660493]] · [[STOVE 14660954|https://page.onstove.com/epicseven/global/view/14660954]] · [[Known Issues 14640458|https://page.onstove.com/epicseven/global/view/14640458]] · [[página oficial de cupons|https://epic7.onstove.com/en/coupon]] · [[YouTube oficial de Epic Seven|https://youtube.com/@EpicSeven]]. O aviso de agendamento anterior foi [[STOVE 14658745|https://page.onstove.com/epicseven/global/view/14658745]]."
           ],
-          "STOVE 14658745"
+          "STOVE 14660637 · 14660493 · 14660954 · 14640458"
         ],
         [
           "2026-11-20 — Patch concluído: a janela 08:30–09:30 UTC terminou",
@@ -12080,9 +12122,9 @@ export const CONTENT = {
           null
         ]
       ],
-      "cont": "Registro vivo — Last verified 2026-12-02, Asia/Shanghai. Atualizado quando um post oficial do STOVE/Steam muda uma data ou status.",
+      "cont": "Registro vivo — Last verified 2026-12-03, Asia/Shanghai. Atualizado quando um post oficial do STOVE/Steam muda uma data ou status.",
       "img_alt": "Captura da loja do Steam de Epic Seven — citação do CDN do Steam",
-      "answer": "Patch mais recente: o patch de 11/20 (sex) está concluído; a janela 08:30–09:30 UTC (16:30–17:30 Asia/Shanghai) terminou. Mais recente: a manutenção de 11/19 está concluída. A janela publicada era 03:00–10:00 UTC (11:00–18:00 Asia/Shanghai) e terminou antes, às 09:30 UTC (17:30 Asia/Shanghai). A compensação foi Leif ×6 no correio, armazenamento 7 dias; o período de resgate terminou em 11/20 14:59 UTC (22:59 Asia/Shanghai), então é passado e não uma instrução para resgatar. Version 8.7 2.ª parte: a coleta de 2 Leif por e-mail terminou em 11/21 10:30 UTC; o rate-up de Bunny Girl Maid Cecilia & Covert Service vai de 11/26 03:00 a 12/17 02:59 UTC (agora aberto); Call of Chaos S2 vai após a manutenção – 12/10 02:59 UTC; sete heróis foram ajustados após a manutenção. O evento de comentários de 3.000 dias terminou em 11/18 14:59 UTC (2 Leif previstos para 11/20, sem hora); as cenouras terminaram em 11/26 02:59 UTC. Moro e Lucky Board terminaram em 11/19 02:59 UTC; a história secundária e o Case Files seguem até 12/10 02:59 UTC. Last verified 2026-12-02, Asia/Shanghai."
+      "answer": "Patch mais recente: o patch de 11/20 (sex) está concluído; a janela 08:30–09:30 UTC (16:30–17:30 Asia/Shanghai) terminou. Mais recente: a manutenção de 11/19 está concluída. A janela publicada era 03:00–10:00 UTC (11:00–18:00 Asia/Shanghai) e terminou antes, às 09:30 UTC (17:30 Asia/Shanghai). A compensação foi Leif ×6 no correio, armazenamento 7 dias; o período de resgate terminou em 11/20 14:59 UTC (22:59 Asia/Shanghai), então é passado e não uma instrução para resgatar. Version 8.7 2.ª parte: a coleta de 2 Leif por e-mail terminou em 11/21 10:30 UTC; o rate-up de Bunny Girl Maid Cecilia & Covert Service vai de 11/26 03:00 a 12/17 02:59 UTC (agora aberto); Call of Chaos S2 vai após a manutenção – 12/10 02:59 UTC; sete heróis foram ajustados após a manutenção. O evento de comentários de 3.000 dias terminou em 11/18 14:59 UTC (2 Leif previstos para 11/20, sem hora); as cenouras terminaram em 11/26 02:59 UTC. Moro e Lucky Board terminaram em 11/19 02:59 UTC; a história secundária e o Case Files seguem até 12/10 02:59 UTC. Last verified 2026-12-03, Asia/Shanghai."
     },
     "de": {
       "title": "Epic Seven Updates — Helden & Events",
@@ -12091,12 +12133,14 @@ export const CONTENT = {
       "lead": "Offizielle Hinweise verwenden UTC; Asia/Shanghai ist UTC+8. Neueste zuerst. Wir fassen öffentliche STOVE-/Steam-Beiträge zusammen — kein vollständiger Patch-Spiegel.",
       "cards": [
         [
-          "2026-12-02 — Offizielle Vorschau geplant: Psyche, auf dem offiziellen Epic-Seven-YouTube-Kanal",
+          "2026-12-02 — Offizielle Entwickler-Express-Mail: Psyche-Vorschau, Coupon E7_12PSYKE10, Mystic ab dem 10. Dezember",
           [
-            "Geprüft am 2. Dezember 2026, Asia/Shanghai, anhand der offiziellen STOVE-Mitteilung 14658745 mit dem Titel “Upcoming Preview: Psyche”, veröffentlicht am 1. Dez. 2026, 10:00 UTC (18:00 Asia/Shanghai) von GM Dominiel in Merurin's Mailbox. Offizieller Wortlaut: “The preview will be unveiled on the official Epic Seven YouTube channel on December 2 (Wed)!” Derselbe Beitrag verlinkt https://youtube.com/@EpicSeven. Diese Seite erfindet keine Uhrzeit, kein Kit und behauptet nicht, dass das Video bereits veröffentlicht ist.",
-            "Offizielle Links: [[STOVE 14658745|https://page.onstove.com/epicseven/global/view/14658745]] · [[offizieller Epic-Seven-YouTube-Kanal|https://youtube.com/@EpicSeven]]."
+            "Geprüft am 3. Dezember 2026, Asia/Shanghai, anhand offizieller STOVE-Beiträge, die am selben Morgen erneut abgerufen wurden. Die Verzögerungsmitteilung (STOVE 14660954) sagt, die Developer's Express Mail sollte ursprünglich am 2. Dezember um 10:00 UTC erscheinen, wurde wegen Korrekturen während des Uploads verschoben und dann für 11:00 UTC desselben Tages angesetzt. Die veröffentlichte Express-Mail (STOVE 14660637) trägt das Datum 2. Dezember 2026, 12:00 UTC (20:00 Asia/Shanghai). Der offizielle Text nennt nur die neue Heldin Psyche, Episode 6 Part 2 „Ashen Apocalypse“, Updates zu Helden einschließlich Nil sowie ‘Artena's Idle Forge’, wo „rewards are ready for you to craft custom equipment tailored just for you.“ Außerdem wird um Ansicht des Videos gebeten. Diese Seite erfindet keine Startzeiten, Skill-Zahlen oder Kit-Details.",
+            "Coupon in derselben Express-Mail: Code E7_12PSYKE10. Offizieller Zeitraum: 12/2 (Wed) 10:30 – 2/11 (Thu) 02:59 UTC. Dieses 2/11 (Thu) ist der 2027-02-11; die offizielle Formulierung bleibt stehen und wird nicht in 12/11 umgeschrieben. Offizieller Text: Zustellung ins Ingame-Postfach, Aufbewahrung 7 Tage; Zielgruppe: All Heirs. Offizielle Coupon-Registrierungsseite: [[https://epic7.onstove.com/en/coupon|https://epic7.onstove.com/en/coupon]]. Daneben steht in Known Issues (STOVE 14640458, Titel weiterhin Edited on 11/30 08:09 UTC; Punkt 4 ohne Durchstreichung bei dieser erneuten Prüfung), dass die Registrierung einiger Coupons betroffen ist und das Ingame-Banner zur Coupon-Registrierung vorübergehend deaktiviert wurde, solange untersucht wird. Diese Seite behauptet nicht, ob dieser Code im Ingame-Banner eingelöst werden kann oder nicht — nutzen Sie die offizielle Registrierungsseite und prüfen Sie Client und Postfach.",
+            "Psyche-Vorschau (STOVE 14660493), offizieller Wortlaut: “Players will be able to meet Psyche through the Mystic Summon starting December 10.” Offizieller Flavor-Text: “An artificial god bound by the shackles of fate and curses, bearing a twisted divinity.” Es wurde keine Uhrzeit veröffentlicht; den Zeitpunkt bitte auf STOVE und im Client prüfen. Psyche ist derzeit nicht beschwörbar. Das aktuelle Covenant-Pickup bleibt Bunny Girl Maid Cecilia & Covert Service bis 12/17 02:59 UTC. Diese Seite kündigt nicht an, dass die aktuelle Mystic-Aufstellung bereits gewechselt hat oder dass Psyche ihr bereits beigetreten ist.",
+            "Offizielle Links: [[STOVE 14660637|https://page.onstove.com/epicseven/global/view/14660637]] · [[STOVE 14660493|https://page.onstove.com/epicseven/global/view/14660493]] · [[STOVE 14660954|https://page.onstove.com/epicseven/global/view/14660954]] · [[Known Issues 14640458|https://page.onstove.com/epicseven/global/view/14640458]] · [[offizielle Coupon-Seite|https://epic7.onstove.com/en/coupon]] · [[offizieller Epic-Seven-YouTube-Kanal|https://youtube.com/@EpicSeven]]. Die frühere Terminankündigung war [[STOVE 14658745|https://page.onstove.com/epicseven/global/view/14658745]]."
           ],
-          "STOVE 14658745"
+          "STOVE 14660637 · 14660493 · 14660954 · 14640458"
         ],
         [
           "2026-11-20 — Patch abgeschlossen: Fenster 08:30–09:30 UTC beendet",
@@ -12206,9 +12250,9 @@ export const CONTENT = {
           null
         ]
       ],
-      "cont": "Laufendes Protokoll — Last verified 2026-12-02, Asia/Shanghai. Wird aktualisiert, wenn ein offizieller STOVE-/Steam-Beitrag ein Datum oder einen Status ändert.",
+      "cont": "Laufendes Protokoll — Last verified 2026-12-03, Asia/Shanghai. Wird aktualisiert, wenn ein offizieller STOVE-/Steam-Beitrag ein Datum oder einen Status ändert.",
       "img_alt": "Steam-Store-Screenshot zu Epic Seven — Steam-CDN-Quelle",
-      "answer": "Jüngster Patch: Der Patch vom 11/20 (Fr) ist abgeschlossen; sein Fenster 08:30–09:30 UTC (16:30–17:30 Asia/Shanghai) ist beendet. Neuestes: Die Wartung am 11/19 ist abgeschlossen. Angekündigt war 03:00–10:00 UTC (11:00–18:00 Asia/Shanghai); sie endete vorzeitig um 09:30 UTC (17:30 Asia/Shanghai). Die Entschädigung war Leif ×6 ins Postfach, 7 Tage; der Abholzeitraum endete am 11/20 14:59 UTC (22:59 Asia/Shanghai), ist also Vergangenheit und keine Aufforderung, jetzt abzuholen. Version 8.7 2. Teil: Die 2-Leif-Mail endete am 11/21 10:30 UTC; der Rate-up von Bunny Girl Maid Cecilia & Covert Service läuft 11/26 03:00 – 12/17 02:59 UTC (jetzt geöffnet); Call of Chaos S2 läuft nach der Wartung – 12/10 02:59 UTC; sieben Helden wurden nach der Wartung angepasst. Das 3.000-Tage-Kommentar-Event endete am 11/18 14:59 UTC (2 Leif am 11/20 geplant, ohne Uhrzeit); Carrots endeten am 11/26 02:59 UTC. Moro und Lucky Board endeten am 11/19 02:59 UTC; Nebenstory und Case Files laufen bis 12/10 02:59 UTC. Last verified 2026-12-02, Asia/Shanghai."
+      "answer": "Jüngster Patch: Der Patch vom 11/20 (Fr) ist abgeschlossen; sein Fenster 08:30–09:30 UTC (16:30–17:30 Asia/Shanghai) ist beendet. Neuestes: Die Wartung am 11/19 ist abgeschlossen. Angekündigt war 03:00–10:00 UTC (11:00–18:00 Asia/Shanghai); sie endete vorzeitig um 09:30 UTC (17:30 Asia/Shanghai). Die Entschädigung war Leif ×6 ins Postfach, 7 Tage; der Abholzeitraum endete am 11/20 14:59 UTC (22:59 Asia/Shanghai), ist also Vergangenheit und keine Aufforderung, jetzt abzuholen. Version 8.7 2. Teil: Die 2-Leif-Mail endete am 11/21 10:30 UTC; der Rate-up von Bunny Girl Maid Cecilia & Covert Service läuft 11/26 03:00 – 12/17 02:59 UTC (jetzt geöffnet); Call of Chaos S2 läuft nach der Wartung – 12/10 02:59 UTC; sieben Helden wurden nach der Wartung angepasst. Das 3.000-Tage-Kommentar-Event endete am 11/18 14:59 UTC (2 Leif am 11/20 geplant, ohne Uhrzeit); Carrots endeten am 11/26 02:59 UTC. Moro und Lucky Board endeten am 11/19 02:59 UTC; Nebenstory und Case Files laufen bis 12/10 02:59 UTC. Last verified 2026-12-03, Asia/Shanghai."
     },
     "fr": {
       "title": "Mises à jour Epic Seven — héros et événements",
@@ -12217,12 +12261,14 @@ export const CONTENT = {
       "lead": "Les annonces officielles utilisent l’UTC ; Asia/Shanghai correspond à UTC+8. Les plus récentes d’abord. Nous résumons les publications publiques STOVE / Steam — pas un miroir complet des patches.",
       "cards": [
         [
-          "2026-12-02 — Aperçu officiel programmé : Psyche, sur la chaîne YouTube officielle d’Epic Seven",
+          "2026-12-02 — Courrier express officiel des développeurs : aperçu de Psyche, coupon E7_12PSYKE10, Mystic à partir du 10 décembre",
           [
-            "Vérifié le 2 décembre 2026, Asia/Shanghai, d’après l’avis officiel STOVE 14658745, intitulé “Upcoming Preview: Psyche”, publié le 1er déc. 2026 à 10:00 UTC (18:00 Asia/Shanghai) par GM Dominiel sur Merurin's Mailbox. Texte officiel : “The preview will be unveiled on the official Epic Seven YouTube channel on December 2 (Wed) !” Le même message pointe vers https://youtube.com/@EpicSeven. Cette page n’invente ni horaire, ni kit, et n’affirme pas que la vidéo est déjà en ligne.",
-            "Liens officiels : [[STOVE 14658745|https://page.onstove.com/epicseven/global/view/14658745]] · [[YouTube officiel d’Epic Seven|https://youtube.com/@EpicSeven]]."
+            "Vérifié le 3 décembre 2026, Asia/Shanghai, d’après les publications officielles STOVE reconsultées le même matin. L’avis de retard (STOVE 14660954) indique que le Developer's Express Mail, initialement prévu le 2 décembre à 10:00 UTC, a été retardé en raison de révisions pendant le téléversement, puis programmé pour 11:00 UTC le même jour. Le courrier express publié (STOVE 14660637) est daté du 2 décembre 2026 à 12:00 UTC (20:00 Asia/Shanghai). Le texte officiel se contente de nommer la nouvelle héroïne Psyche, Episode 6 Part 2 « Ashen Apocalypse », des mises à jour de héros dont Nil, et ‘Artena's Idle Forge’, où « rewards are ready for you to craft custom equipment tailored just for you ». Il invite aussi à regarder la vidéo. Cette page n’invente ni horaires de début, ni chiffres de compétences, ni détails de kit.",
+            "Coupon du même courrier express : code E7_12PSYKE10. Période officielle : 12/2 (Wed) 10:30 – 2/11 (Thu) 02:59 UTC. Ce 2/11 (Thu) correspond au 2027-02-11 ; la formulation officielle est conservée et n’est pas réécrite en 12/11. Texte officiel : livré dans la boîte aux lettres en jeu, conservation 7 jours ; public : All Heirs. Page officielle d’enregistrement : [[https://epic7.onstove.com/en/coupon|https://epic7.onstove.com/en/coupon]]. En regard de ce code, Known Issues (STOVE 14640458, le titre reste Edited on 11/30 08:09 UTC ; le point 4 n’avait pas de barre de radiation lors de cette nouvelle vérification) indiquent un problème affectant l’enregistrement de certains coupons, et que la bannière d’enregistrement des coupons en jeu a été temporairement désactivée le temps de l’enquête. Cette page n’affirme pas que ce code peut ou ne peut pas être utilisé sur la bannière en jeu — utilisez la page officielle d’enregistrement et confirmez dans le client et la boîte aux lettres.",
+            "Aperçu de Psyche (STOVE 14660493), texte officiel : “Players will be able to meet Psyche through the Mystic Summon starting December 10.” Texte d’ambiance officiel : “An artificial god bound by the shackles of fate and curses, bearing a twisted divinity.” Aucune heure n’est publiée ; confirmez le moment sur STOVE et dans le client. Psyche n’est pas invocable actuellement. Le pickup Covenant actuel reste Bunny Girl Maid Cecilia & Covert Service jusqu’au 12/17 02:59 UTC. Cette page n’annonce pas que la formation Mystic actuelle a déjà tourné, ni que Psyche l’a déjà rejointe.",
+            "Liens officiels : [[STOVE 14660637|https://page.onstove.com/epicseven/global/view/14660637]] · [[STOVE 14660493|https://page.onstove.com/epicseven/global/view/14660493]] · [[STOVE 14660954|https://page.onstove.com/epicseven/global/view/14660954]] · [[Known Issues 14640458|https://page.onstove.com/epicseven/global/view/14640458]] · [[page officielle des coupons|https://epic7.onstove.com/en/coupon]] · [[YouTube officiel d’Epic Seven|https://youtube.com/@EpicSeven]]. L’avis de programmation antérieur était [[STOVE 14658745|https://page.onstove.com/epicseven/global/view/14658745]]."
           ],
-          "STOVE 14658745"
+          "STOVE 14660637 · 14660493 · 14660954 · 14640458"
         ],
         [
           "2026-11-20 — Correctif terminé : la fenêtre 08:30–09:30 UTC est close",
@@ -12332,9 +12378,9 @@ export const CONTENT = {
           null
         ]
       ],
-      "cont": "Journal vivant — Last verified 2026-12-02, Asia/Shanghai. Mis à jour lorsqu’une publication officielle STOVE/Steam change une date ou un statut.",
+      "cont": "Journal vivant — Last verified 2026-12-03, Asia/Shanghai. Mis à jour lorsqu’une publication officielle STOVE/Steam change une date ou un statut.",
       "img_alt": "Capture d'écran de la boutique Steam pour Epic Seven — citation du CDN Steam",
-      "answer": "Correctif le plus récent : le correctif du 11/20 (ven) est terminé ; sa fenêtre 08:30–09:30 UTC (16:30–17:30 Asia/Shanghai) est close. Dernier point : la maintenance du 11/19 est terminée. Elle était annoncée pour 03:00–10:00 UTC (11:00–18:00 Asia/Shanghai) et s’est achevée en avance à 09:30 UTC (17:30 Asia/Shanghai). La compensation était Leif ×6 en boîte aux lettres, conservation 7 jours ; la période de récupération a pris fin le 11/20 14:59 UTC (22:59 Asia/Shanghai), c’est donc du passé et non une consigne de récupérer maintenant. Version 8.7 2e partie : la collecte des 2 Leif par mail a pris fin le 11/21 10:30 UTC ; le rate-up de Bunny Girl Maid Cecilia & Covert Service court du 11/26 03:00 au 12/17 02:59 UTC (désormais ouvert) ; Call of Chaos S2 court après la maintenance – 12/10 02:59 UTC ; sept héros ont été ajustés après la maintenance. L’événement commentaire des 3 000 jours a pris fin le 11/18 14:59 UTC (2 Leif prévus le 11/20, sans heure) ; les carottes ont pris fin le 11/26 02:59 UTC. Moro et Lucky Board ont pris fin le 11/19 02:59 UTC ; l’histoire annexe et Case Files vont jusqu’au 12/10 02:59 UTC. Last verified 2026-12-02, Asia/Shanghai."
+      "answer": "Correctif le plus récent : le correctif du 11/20 (ven) est terminé ; sa fenêtre 08:30–09:30 UTC (16:30–17:30 Asia/Shanghai) est close. Dernier point : la maintenance du 11/19 est terminée. Elle était annoncée pour 03:00–10:00 UTC (11:00–18:00 Asia/Shanghai) et s’est achevée en avance à 09:30 UTC (17:30 Asia/Shanghai). La compensation était Leif ×6 en boîte aux lettres, conservation 7 jours ; la période de récupération a pris fin le 11/20 14:59 UTC (22:59 Asia/Shanghai), c’est donc du passé et non une consigne de récupérer maintenant. Version 8.7 2e partie : la collecte des 2 Leif par mail a pris fin le 11/21 10:30 UTC ; le rate-up de Bunny Girl Maid Cecilia & Covert Service court du 11/26 03:00 au 12/17 02:59 UTC (désormais ouvert) ; Call of Chaos S2 court après la maintenance – 12/10 02:59 UTC ; sept héros ont été ajustés après la maintenance. L’événement commentaire des 3 000 jours a pris fin le 11/18 14:59 UTC (2 Leif prévus le 11/20, sans heure) ; les carottes ont pris fin le 11/26 02:59 UTC. Moro et Lucky Board ont pris fin le 11/19 02:59 UTC ; l’histoire annexe et Case Files vont jusqu’au 12/10 02:59 UTC. Last verified 2026-12-03, Asia/Shanghai."
     },
     "pl": {
       "title": "Aktualizacje Epic Seven — bohaterowie i wydarzenia",
@@ -12343,12 +12389,14 @@ export const CONTENT = {
       "lead": "Oficjalne ogłoszenia podają czas UTC; Asia/Shanghai to UTC+8. Najnowsze najpierw. Streszczamy publiczne wpisy STOVE / Steam — to nie jest pełne lustro patchy.",
       "cards": [
         [
-          "2026-12-02 — Zaplanowany oficjalny podgląd: Psyche, na oficjalnym kanale YouTube Epic Seven",
+          "2026-12-02 — Oficjalna poczta ekspresowa deweloperów: zapowiedź Psyche, kupon E7_12PSYKE10, Mystic od 10 grudnia",
           [
-            "Sprawdzono 2 grudnia 2026, Asia/Shanghai, na podstawie oficjalnego komunikatu STOVE 14658745, zatytułowanego “Upcoming Preview: Psyche”, opublikowanego 1 grudnia 2026 o 10:00 UTC (18:00 Asia/Shanghai) przez GM Dominiel w Merurin's Mailbox. Oficjalny tekst: “The preview will be unveiled on the official Epic Seven YouTube channel on December 2 (Wed)!” Ten sam wpis prowadzi do https://youtube.com/@EpicSeven. Ta strona nie wymyśla godziny, zestawu umiejętności ani nie twierdzi, że film jest już opublikowany.",
-            "Oficjalne linki: [[STOVE 14658745|https://page.onstove.com/epicseven/global/view/14658745]] · [[oficjalny YouTube Epic Seven|https://youtube.com/@EpicSeven]]."
+            "Sprawdzono 3 grudnia 2026, Asia/Shanghai, na podstawie oficjalnych wpisów STOVE ponownie pobranych tego samego ranka. Komunikat o opóźnieniu (STOVE 14660954) podaje, że Developer's Express Mail, pierwotnie zaplanowany na 2 grudnia o 10:00 UTC, został opóźniony z powodu poprawek w trakcie wgrywania i miał się ukazać o 11:00 UTC tego dnia. Opublikowana poczta ekspresowa (STOVE 14660637) jest datowana na 2 grudnia 2026, 12:00 UTC (20:00 Asia/Shanghai). Oficjalny tekst wymienia tylko nową bohaterkę Psyche, Episode 6 Part 2 „Ashen Apocalypse”, aktualizacje bohaterów w tym Nil oraz ‘Artena's Idle Forge’, gdzie „rewards are ready for you to craft custom equipment tailored just for you.” Prosi też o obejrzenie filmu. Ta strona nie wymyśla godzin startu, liczb umiejętności ani szczegółów zestawu.",
+            "Kupon z tej samej poczty ekspresowej: kod E7_12PSYKE10. Oficjalny okres: 12/2 (Wed) 10:30 – 2/11 (Thu) 02:59 UTC. To 2/11 (Thu) to 2027-02-11; oficjalne brzmienie zostaje zachowane i nie jest zmieniane na 12/11. Oficjalny tekst: dostawa do skrzynki w grze, przechowywanie 7 dni; odbiorcy: All Heirs. Oficjalna strona rejestracji kuponu: [[https://epic7.onstove.com/en/coupon|https://epic7.onstove.com/en/coupon]]. Obok tego kodu Known Issues (STOVE 14640458, tytuł nadal Edited on 11/30 08:09 UTC; w tej ponownej weryfikacji punkt 4 nie miał przekreślenia) informuje o problemie z rejestracją niektórych kuponów oraz że baner rejestracji kuponów w grze został tymczasowo wyłączony na czas dochodzenia. Ta strona nie rozstrzyga, czy ten kod da się albo nie da się zrealizować na banerze w grze — skorzystaj z oficjalnej strony rejestracji i potwierdź w kliencie oraz w skrzynce.",
+            "Zapowiedź Psyche (STOVE 14660493), oficjalny tekst: “Players will be able to meet Psyche through the Mystic Summon starting December 10.” Oficjalny tekst fabularny: “An artificial god bound by the shackles of fate and curses, bearing a twisted divinity.” Nie podano godziny; moment potwierdź na STOVE i w kliencie. Psyche nie jest teraz przywoływalna. Aktualny pickup Przymierza pozostaje Bunny Girl Maid Cecilia & Covert Service do 12/17 02:59 UTC. Ta strona nie ogłasza, że obecny skład Mystic już się zmienił ani że Psyche już do niego dołączyła.",
+            "Oficjalne linki: [[STOVE 14660637|https://page.onstove.com/epicseven/global/view/14660637]] · [[STOVE 14660493|https://page.onstove.com/epicseven/global/view/14660493]] · [[STOVE 14660954|https://page.onstove.com/epicseven/global/view/14660954]] · [[Known Issues 14640458|https://page.onstove.com/epicseven/global/view/14640458]] · [[oficjalna strona kuponów|https://epic7.onstove.com/en/coupon]] · [[oficjalny YouTube Epic Seven|https://youtube.com/@EpicSeven]]. Wcześniejszym ogłoszeniem harmonogramu było [[STOVE 14658745|https://page.onstove.com/epicseven/global/view/14658745]]."
           ],
-          "STOVE 14658745"
+          "STOVE 14660637 · 14660493 · 14660954 · 14640458"
         ],
         [
           "2026-11-20 — Patch zakończony: okno 08:30–09:30 UTC dobiegło końca",
@@ -12458,9 +12506,9 @@ export const CONTENT = {
           null
         ]
       ],
-      "cont": "Dziennik na żywo — Last verified 2026-12-02, Asia/Shanghai. Aktualizowany, gdy oficjalny wpis STOVE/Steam zmieni datę lub status.",
+      "cont": "Dziennik na żywo — Last verified 2026-12-03, Asia/Shanghai. Aktualizowany, gdy oficjalny wpis STOVE/Steam zmieni datę lub status.",
       "img_alt": "Zrzut ekranu ze sklepu Steam dla Epic Seven — cytat z CDN Steam",
-      "answer": "Najnowszy patch: patch z 11/20 (pt) jest zakończony; jego okno 08:30–09:30 UTC (16:30–17:30 Asia/Shanghai) dobiegło końca. Najnowsze: konserwacja 11/19 jest zakończona. Ogłoszono ją na 03:00–10:00 UTC (11:00–18:00 Asia/Shanghai), a zakończyła się wcześniej o 09:30 UTC (17:30 Asia/Shanghai). Rekompensata to Leif ×6 do skrzynki, 7 dni; okres odbioru zakończył się 11/20 14:59 UTC (22:59 Asia/Shanghai), więc to przeszłość, a nie polecenie odbioru teraz. Version 8.7 część 2: odbiór 2 Leif z maila zakończył się 11/21 10:30 UTC; rate-up Bunny Girl Maid Cecilia & Covert Service trwa 11/26 03:00 – 12/17 02:59 UTC (teraz otwarty); Call of Chaos S2 trwa po konserwacji – 12/10 02:59 UTC; siedmiu bohaterów zmieniono po konserwacji. Wydarzenie komentarzy 3000 dni zakończyło się 11/18 14:59 UTC (2 Leif zaplanowane na 11/20, bez godziny); marchewki zakończyły się 11/26 02:59 UTC. Moro i Lucky Board zakończyły się 11/19 02:59 UTC; historia poboczna i Case Files trwają do 12/10 02:59 UTC. Last verified 2026-12-02, Asia/Shanghai."
+      "answer": "Najnowszy patch: patch z 11/20 (pt) jest zakończony; jego okno 08:30–09:30 UTC (16:30–17:30 Asia/Shanghai) dobiegło końca. Najnowsze: konserwacja 11/19 jest zakończona. Ogłoszono ją na 03:00–10:00 UTC (11:00–18:00 Asia/Shanghai), a zakończyła się wcześniej o 09:30 UTC (17:30 Asia/Shanghai). Rekompensata to Leif ×6 do skrzynki, 7 dni; okres odbioru zakończył się 11/20 14:59 UTC (22:59 Asia/Shanghai), więc to przeszłość, a nie polecenie odbioru teraz. Version 8.7 część 2: odbiór 2 Leif z maila zakończył się 11/21 10:30 UTC; rate-up Bunny Girl Maid Cecilia & Covert Service trwa 11/26 03:00 – 12/17 02:59 UTC (teraz otwarty); Call of Chaos S2 trwa po konserwacji – 12/10 02:59 UTC; siedmiu bohaterów zmieniono po konserwacji. Wydarzenie komentarzy 3000 dni zakończyło się 11/18 14:59 UTC (2 Leif zaplanowane na 11/20, bez godziny); marchewki zakończyły się 11/26 02:59 UTC. Moro i Lucky Board zakończyły się 11/19 02:59 UTC; historia poboczna i Case Files trwają do 12/10 02:59 UTC. Last verified 2026-12-03, Asia/Shanghai."
     }
   },
   "/maintenance/": {
@@ -16491,10 +16539,10 @@ export const CONTENT = {
   "/quests/": {
     "en": {
       "title": "Epic Seven Foundry Quests and Events — Current Deadlines",
-      "meta": "Current Epic Seven Foundry quest and event deadlines — Catalyst Search, Dirge Rewind, Palace Maid, and Case Files — and how they differ on a transferred legacy account.",
+      "meta": "Current Epic Seven Foundry quest and event deadlines — Catalyst Search ends today 3 December 2026, 02:59 UTC, while Dirge Rewind, Palace Maid, and Case Files continue — and how they differ on a transferred legacy account.",
       "h1": "Epic Seven Foundry Quests — Current Events and Deadlines",
       "lead": "Foundry quests follow a Steam-era rhythm: story unlocks, daily and weekly loops, and launch-window event hubs. Use the in-game clock and STOVE notices for timers, not this page. Foundry characters track quests separately from legacy Heirs.",
-      "answer": "Current Foundry event deadlines: Emergency Mission! Catalyst Search through 3 December 2026; Case Files through 10 December; Dirge of the End: Rewind and Daily Life of a Palace Maid through 17 December. Start with expiring claims, then daily summons and case clues.",
+      "answer": "Catalyst Search ends today, 3 December 2026, 02:59 UTC (10:59 Asia/Shanghai); leftover Ruins Exploration Coins will be removed when it closes. Case Files continue through 10 December; Dirge of the End: Rewind and Daily Life of a Palace Maid continue through 17 December — they do not end today. Start with expiring claims, then daily summons and case clues.",
       "img_alt": "Self-drawn quest rhythm diagram: main, daily, weekly, events",
       "img_ss_alt": "Official Steam screenshot of Epic Seven world presentation — Steam CDN",
       "main_h2": "Main story",
@@ -16524,7 +16572,7 @@ export const CONTENT = {
       ],
       "event_h2": "Launch-window events",
       "event": [
-        "Current Foundry dungeon: Emergency Mission! Catalyst Search, through 12/3 02:59 UTC. The previous charm week / Ruins Reclamation ended 26 Nov 2026, 02:59 UTC; leftover medals were removed. Use the checklist above for entry, eligibility and token expiry.",
+        "Emergency Mission! Catalyst Search ends today, 12/3 02:59 UTC (10:59 Asia/Shanghai). Leftover Ruins Exploration Coins will be removed when the mission closes, and the exchange closes at the same time. The previous charm week / Ruins Reclamation ended 26 Nov 2026, 02:59 UTC; leftover medals were removed. Palace Maid and Dirge do not end today. Use the checklist above for entry, eligibility and token expiry.",
         "Secret Rabbit♥Hole side story + Case Files (still to 12/10 02:59 UTC) + Lucky Board (ended 11/19 02:59 UTC) — lobby icon; details on the Rabbit Hole page.",
         "Mailbox growth / wishlist / welcome skin mails on Foundry are time-gated — open mail early.",
         "Lobby icons for Rabbit♥Hole / boards disappear when the event ends — claim currencies early.",
@@ -16612,7 +16660,7 @@ export const CONTENT = {
       ],
       "event_h2": "런칭 창 이벤트",
       "event": [
-        "현재 파운드리 던전은 Emergency Mission! Catalyst Search이며 2026년 12월 3일 02:59 UTC까지입니다. 이전 매력 주간/Ruins Reclamation은 2026년 11월 26일 02:59 UTC에 종료되었고 남은 메달은 삭제되었습니다. 입장·조건·토큰 만료는 위 체크리스트를 보세요.",
+        "Emergency Mission! Catalyst Search는 오늘 2026년 12월 3일 02:59 UTC(10:59 Asia/Shanghai)에 종료됩니다. 남은 Ruins Exploration Coin은 임무 종료 시 제거되고 교환소도 함께 닫힙니다. 이전 매력 주간/Ruins Reclamation은 2026년 11월 26일 02:59 UTC에 종료되었고 남은 메달은 삭제되었습니다. Palace Maid와 Dirge는 오늘 함께 종료되지 않습니다. 입장·조건·토큰 만료는 위 체크리스트를 보세요.",
         "파운드리 긴급 촉매 주간은 교체 전에 수령하세요.",
         "로비 아이콘은 이벤트 종료 시 사라지니 재화를 일찍 교환하세요.",
         "3,000일 댓글 이벤트: 11/18 (수) 14:59 UTC에 종료되었습니다. 2 Leif는 2026/11/20 지급 예정이며 시각은 공지되지 않았습니다. 형식 “Nickname / Server / Day 3,000 Celebration Message”. 공식 게시글: [[STOVE 14628607|https://page.onstove.com/epicseven/global/view/14628607]]. [[3,000일 축하 댓글 이벤트|/updates/#celebrate-3000-comment]] 절 참고.",
@@ -16786,7 +16834,7 @@ export const CONTENT = {
       ],
       "event_h2": "上架窗口活動",
       "event": [
-        "當前Foundry副本為Emergency Mission! Catalyst Search，至2026年12月3日 02:59 UTC。上一檔魅力週／Ruins Reclamation已於2026年11月26日 02:59 UTC結束，剩餘勳章已移除。入口、條件與代幣期限見上方清單。",
+        "Emergency Mission! Catalyst Search 於今日 2026 年 12 月 3 日 02:59 UTC（10:59 Asia/Shanghai）結束。剩餘 Ruins Exploration Coin 會在任務關閉時被移除，兌換所同步關閉。上一檔魅力週／Ruins Reclamation已於2026年11月26日 02:59 UTC結束，剩餘勳章已移除。Palace Maid 與 Dirge 並非今天一起結束。入口、條件與代幣期限見上方清單。",
         "Foundry 緊急催化劑週輪替——換週前領取。",
         "活動結束大廳圖示會消失，貨幣盡早換。",
         "3,000 天留言活動：已於 11/18（週三）14:59 UTC結束；2 Leif 預定 2026/11/20 發放，未公布時刻。格式「Nickname / Server / Day 3,000 Celebration Message」。官方貼文：[[STOVE 14628607|https://page.onstove.com/epicseven/global/view/14628607]]。參見[[3,000 天慶祝留言活動|/updates/#celebrate-3000-comment]]節。",
@@ -16878,7 +16926,7 @@ export const CONTENT = {
       ],
       "event_h2": "อีเวนต์ช่วงเปิดตัว",
       "event": [
-        "ดันเจียน Foundry ปัจจุบันคือ Emergency Mission! Catalyst Search ถึง 3 ธ.ค. 2026 02:59 UTC สัปดาห์ชาร์ม / Ruins Reclamation ก่อนหน้าจบแล้วเมื่อ 26 พ.ย. 2026 02:59 UTC และเหรียญที่เหลือถูกลบ ดูทางเข้า เงื่อนไข และอายุโทเคนในรายการด้านบน",
+        "Emergency Mission! Catalyst Search จบวันนี้ 3 ธ.ค. 2026 02:59 UTC (10:59 Asia/Shanghai) เหรียญ Ruins Exploration Coin ที่เหลือจะถูกลบเมื่อภารกิจปิด และร้านแลกปิดพร้อมกัน สัปดาห์ชาร์ม / Ruins Reclamation ก่อนหน้าจบแล้วเมื่อ 26 พ.ย. 2026 02:59 UTC และเหรียญที่เหลือถูกลบ Palace Maid และ Dirge ไม่ได้จบวันนี้ด้วย ดูทางเข้า เงื่อนไข และอายุโทเคนในรายการด้านบน",
         "Side story Secret Rabbit♥Hole + Case Files (ถึง 12/10 02:59 UTC) + Lucky Board (สิ้นสุด 11/19 02:59 UTC) — ไอคอนในล็อบบี้ รายละเอียดอยู่ในหน้า Rabbit Hole",
         "จดหมายกล่องจดหมายการเติบโต / wishlist / สกินต้อนรับบน Foundry มีกำหนดเวลา — เปิดจดหมายตั้งแต่เนิ่น ๆ",
         "ไอคอนล็อบบี้ของ Rabbit♥Hole / บอร์ดจะหายไปเมื่ออีเวนต์จบ — รับสกุลเงินแต่เนิ่น ๆ",
