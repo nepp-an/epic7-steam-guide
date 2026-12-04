@@ -7079,7 +7079,7 @@ export const CONTENT = {
       "side_h2": "Side story",
       "side": "Deep dive: Secret Rabbit♥Hole (Case Files, Lucky Board, lobby pack).",
       "src_h2": "Sources",
-      "answer": "The Epic Seven Foundry server is a new server with its own schedule, growth buffs, Guild War, and Rank 70 Luna path through 31 December 2026. World Arena is scheduled after the 10 December maintenance. A new Foundry character should claim daily summons and time-limited mail, then work toward Rank 70; login transfer does not move a legacy Heir onto Foundry.",
+      "answer": "The Epic Seven Foundry server is a new server with its own schedule, growth buffs, Guild War, and Rank 70 Luna path through 31 December 2026. Official End-of-Year Full Buffs (STOVE 14657753) will not be held on the Foundry server — do not confuse that legacy-server event with Foundry’s own launch growth buffs. World Arena is scheduled after the 10 December maintenance. A new Foundry character should claim daily summons and time-limited mail, then work toward Rank 70; login transfer does not move a legacy Heir onto Foundry.",
       "img_alt": "Self-drawn Foundry calendar visual covering launch buffs, Rabbit Hole, Guild War, and World Arena",
       "img_ss_alt": "Official Steam screenshot illustrating Epic Seven presentation — Steam CDN",
       "faq_h2": "Foundry FAQ",
@@ -7407,7 +7407,7 @@ export const CONTENT = {
       "side_h2": "사이드 스토리",
       "side": "상세: Secret Rabbit♥Hole.",
       "src_h2": "출처",
-      "answer": "새 파운드리 캐릭터라면 일일 소환과 기간제 우편을 먼저 확인하고 Rank70을 목표로 하세요. 기존 캐릭터를 유지하려면 전환 가이드를 이용하세요. 로그인 전환은 서버 이전이 아닙니다.",
+      "answer": "새 파운드리 캐릭터라면 일일 소환과 기간제 우편을 먼저 확인하고 Rank70을 목표로 하세요. 기존 캐릭터를 유지하려면 전환 가이드를 이용하세요. 로그인 전환은 서버 이전이 아닙니다. 공식 연말 Full Buffs(STOVE 14657753)는 Foundry 서버에서 개최되지 않으며, 파운드리 자체 성장 버프와 혼동하지 마세요.",
       "img_alt": "파운드리 캘린더 자작 시각자료(버프·래빗홀·길드전·WA)",
       "img_ss_alt": "Epic Seven 공식 Steam 스크린샷 — Steam CDN",
       "faq_h2": "파운드리 FAQ",
@@ -8057,7 +8057,7 @@ export const CONTENT = {
       "side_h2": "支線",
       "side": "詳見：Secret Rabbit♥Hole。",
       "src_h2": "來源",
-      "answer": "Foundry新角色：領每日召喚、檢查限時郵件，再推進Rank70。要保留原服角色請走轉移指南；變更登入不會換伺服器。",
+      "answer": "Foundry新角色：領每日召喚、檢查限時郵件，再推進Rank70。要保留原服角色請走轉移指南；變更登入不會換伺服器。官方年末 Full Buffs（STOVE 14657753）不在 Foundry 伺服器舉辦，請勿與 Foundry 自身成長加成混淆。",
       "img_alt": "Foundry 日程自繪月曆（增益、兔子洞、公會戰、WA）",
       "img_ss_alt": "Epic Seven 官方 Steam 截圖 — Steam CDN",
       "faq_h2": "Foundry FAQ",
@@ -8387,7 +8387,7 @@ export const CONTENT = {
       "side_h2": "เรื่องราวเสริม",
       "side": "เจาะลึก: Secret Rabbit♥Hole (Case Files, Lucky Board, แพ็กล็อบบี้)",
       "src_h2": "แหล่งอ้างอิง",
-      "answer": "ตัวละคร Foundry ใหม่: รับซัมมอนรายวัน ตรวจจดหมายจำกัดเวลา แล้วเดินหน้าสู่ Rank70 ถ้าต้องการตัวเดิมให้ใช้คู่มือย้ายล็อกอิน การแปลงล็อกอินไม่เปลี่ยนเซิร์ฟเวอร์",
+      "answer": "ตัวละคร Foundry ใหม่: รับซัมมอนรายวัน ตรวจจดหมายจำกัดเวลา แล้วเดินหน้าสู่ Rank70 ถ้าต้องการตัวเดิมให้ใช้คู่มือย้ายล็อกอิน การแปลงล็อกอินไม่เปลี่ยนเซิร์ฟเวอร์ อีเวนต์ Full Buffs สิ้นปีทางการ (STOVE 14657753) จะไม่จัดบนเซิร์ฟเวอร์ Foundry อย่าสับสนกับบัฟเติบโตของ Foundry เอง",
       "img_alt": "ภาพปฏิทิน Foundry ที่วาดเอง ครอบคลุมบัฟเปิดตัว, Rabbit Hole, Guild War และ World Arena",
       "img_ss_alt": "ภาพหน้าจอทางการจาก Steam แสดงการนำเสนอของ Epic Seven — Steam CDN",
       "faq_h2": "คำถามที่พบบ่อยเกี่ยวกับ Foundry",
@@ -10965,6 +10965,19 @@ export const CONTENT = {
       "lead": "These Epic Seven patch notes are listed newest first. Official notices use UTC (Asia/Shanghai is UTC+8). Maintenance windows, known issues, and patch history also live on [[the maintenance log|/maintenance/]]. We summarize public STOVE / Steam posts — this is not a full official patch mirror.",
       "cards": [
         [
+          "2026-12-04 — End-of-Year Full Buffs, Hero of the Year, version survey; E7WC 2 Leif official send date",
+          [
+            "Checked 4 December 2026, Asia/Shanghai, against official STOVE posts first published 3 December after the previous living-log check. Steam news (appid 5019180) still has no post newer than the 18 Nov 2026, 18:30 Asia/Shanghai Version 8.7 update. Known Issues (STOVE 14640458) is still titled Edited on 11/30 08:09 UTC (body last updated 11/30 07:09 UTC). The Foundry event notice is still titled Edited 11/24 06:03 UTC (STOVE 14571828). A Psyche PV post (STOVE 14657231) shows an update timestamp of 4 Dec 2026, 01:44 UTC; its published body at this check is only the hashtag #EpicSeven, with no new schedule or kit text, so it is not written onto this living calendar as a new window. No official 12/10 maintenance hours have been published. This page does not invent a reward delivery, a survey prize, or Foundry participation in the buff event.",
+            "End-of-Year Celebration! Full Buffs Event (STOVE 14657753), posted 3 Dec 2026, 09:00 UTC. Official servers and windows: Korea/Asia/Japan 12/3 (Thu) 18:00 – 12/7 (Mon) 17:59 UTC (already underway at this check); Europe 12/4 (Fri) 03:00 – 12/8 (Tue) 02:59 UTC; Global 12/4 (Fri) 10:00 – 12/8 (Tue) 09:59 UTC (Global had not started at this 10:00 Asia/Shanghai / 02:00 UTC check). Official details: 2x Spirit Altar rune drop rate; 30% gold increase; 50% Hunt equipment craft-material drop rate increase; 20% Otherworld Breach & Otherworldly Hunt & Rift equipment drop rate increase; 50% Catalyst Points received increase; 30% EXP increase. Official note: the event “will not be held on the Foundry server.” Official text also says dates differ by server reset, and that the original Hunt Buff (50% Equipment Craft Material Drop Rate Increase) will not be applied to Hunt - Otherworldly difficulty. This card does not copy shop-pack purchase details.",
+            "Introduce Your ‘Hero of the Year’ Event (STOVE 14662136), posted 3 Dec 2026, 10:00 UTC by GM Sez. Official schedule: 12/3 (Thu) – 12/9 (Wed) 14:59 UTC. Official entry: leave a comment in the format “Nickname / Server / Hero You Used Most This Year & Reason for Your Choice”; comments that do not follow the format, or include special characters not specified in it, may be excluded. Official participation reward: all participants 2 Leif, sent to the in-game mailbox on 2026/12/11 (Fri), storage period 7 days. Official notes include using the correct nickname and server, one prize per account, and that the same event cannot be entered on other-language STOVE communities.",
+            "Epic Seven Version Update Survey (STOVE 14660931), posted 3 Dec 2026, 09:00 UTC. Official schedule: 12/3 (Thu) 09:00 – 12/10 (Thu) 02:59 UTC. Official survey URL: https://ko.surveymonkey.com/r/T7YGQVX. The official post does not publish a survey reward.",
+            "E7WC cheer-comment 2 Leif (STOVE 14650455): official text still says rewards will be sent to the in-game mailbox on 2026/12/4 (Fri), storage period 7 days. Today is that official send date. No delivery hour was published, and no later official post confirming that the mail has already arrived was found at this check. This is the official send date, not confirmation that the mail is already in your inbox, and not an instruction to claim now. Storage is 7 days from receipt.",
+            "Unchanged and still current: Cecilia Covenant Drop Rate Up through 12/17 02:59 UTC; Daily Life of a Palace Maid and Dirge of the End: Rewind through 17 Dec 2026, 02:59 UTC; Case Files / Secret Rabbit♥Hole and Call of Chaos Season 2 through 12/10 02:59 UTC (Call of Chaos grace to 12/17 02:59 UTC). Catalyst Search remains ended 3 Dec 2026, 02:59 UTC. Coupon E7_12PSYKE10 remains in the 2 December Express Mail card (official period through 2/11 (Thu) 02:59 UTC = 2027-02-11); Known Issues item 4 still states the in-game coupon registration banner is temporarily disabled.",
+            "Official links: [[STOVE 14657753|https://page.onstove.com/epicseven/global/view/14657753]] · [[STOVE 14662136|https://page.onstove.com/epicseven/global/view/14662136]] · [[STOVE 14660931|https://page.onstove.com/epicseven/global/view/14660931]] · [[STOVE 14650455|https://page.onstove.com/epicseven/global/view/14650455]] · [[Known Issues 14640458|https://page.onstove.com/epicseven/global/view/14640458]]. Current routes: [[event routes|/quests/#event-routes]], [[banners|/banners/]], [[E7WC Grand Final|/e7wc-2026-grand-final/]], [[Foundry|/foundry/]]."
+          ],
+          "STOVE 14657753 · 14662136 · 14660931 · 14650455 · 14640458"
+        ],
+        [
           "2026-12-03 — Emergency Mission! Catalyst Search has ended",
           [
             "Checked 3 December 2026, Asia/Shanghai, after the official 3 Dec 2026, 02:59 UTC (10:59 Asia/Shanghai) end. Official notice 14638258 (title unchanged: Event Dungeon, “Emergency Mission! Catalyst Search” Open; last edited 24 Nov 2026, 15:00 UTC) still lists the window as 11/26 (Thu) 03:00 – 12/3 (Thu) 02:59 UTC. No official delay or extension was found.",
@@ -11160,9 +11173,9 @@ export const CONTENT = {
           null
         ]
       ],
-      "cont": "Living log — last verified 2026-12-03, Asia/Shanghai. Updated when an official STOVE/Steam post changes a date or status.",
+      "cont": "Living log — last verified 2026-12-04, Asia/Shanghai. Updated when an official STOVE/Steam post changes a date or status.",
       "img_alt": "Steam store screenshot for Epic Seven — Steam CDN citation",
-      "answer": "Catalyst Search ended 3 December 2026, 02:59 UTC (10:59 Asia/Shanghai). Cecilia’s Covenant pickup remains open through 17 December 2026, 02:59 UTC. Upcoming: official plaintext says players can meet Psyche through the Mystic Summon starting December 10 — that is not the current Cecilia pickup, and Psyche is not summonable yet. Coupon E7_12PSYKE10 is in the 2 December Express Mail card below. Version 8.7’s 19 November update and the 20 November patch are already live. Call of Chaos Season 2 runs through 10 December. Past compensation mails are closed. Confirm any newer post on STOVE."
+      "answer": "Catalyst Search ended 3 December 2026, 02:59 UTC (10:59 Asia/Shanghai). Cecilia’s Covenant pickup remains open through 17 December 2026, 02:59 UTC. End-of-Year Full Buffs are underway on Korea/Asia/Japan (through 7 December, 17:59 UTC); Europe starts 4 December, 03:00 UTC and Global starts 4 December, 10:00 UTC — official text says this event will not be held on the Foundry server. Hero of the Year comments remain open through 9 December, 14:59 UTC; 2 Leif is scheduled for 11 December. The version-update survey remains open through 10 December, 02:59 UTC. Official E7WC cheer 2 Leif is scheduled for the in-game mailbox on 4 December; no delivery hour was published, and this is not confirmation that the mail is already in your inbox. Upcoming: official plaintext says players can meet Psyche through the Mystic Summon starting December 10 — that is not the current Cecilia pickup, and Psyche is not summonable yet. Coupon E7_12PSYKE10 is in the 2 December Express Mail card below. Version 8.7’s 19 November update and the 20 November patch are already live. Call of Chaos Season 2 runs through 10 December. Past compensation mails are closed. Confirm any newer post on STOVE."
     },
     "ko": {
       "title": "업데이트 — 영웅·이벤트",
@@ -11170,6 +11183,19 @@ export const CONTENT = {
       "h1": "업데이트 — 영웅·이벤트",
       "lead": "공식 공지는 UTC를 사용합니다. Asia/Shanghai는 UTC+8입니다. 최신 우선. 공개 STOVE/Steam 요약 — 전체 패치 미러 아님.",
       "cards": [
+        [
+          "2026-12-04 — 연말 Full Buffs, Hero of the Year, 버전 설문; E7WC 2 Leif 공식 지급일",
+          [
+            "확인 시각 2026년 12월 4일 Asia/Shanghai. 직전 활페이지 점검 이후인 12월 3일에 처음 게시된 공식 STOVE 글을 대조했습니다. Steam 뉴스(appid 5019180)는 여전히 2026년 11월 18일 18:30 Asia/Shanghai의 Version 8.7 공지보다 새로운 글이 없습니다. Known Issues(STOVE 14640458) 제목은 여전히 Edited on 11/30 08:09 UTC(본문 마지막 수정 11/30 07:09 UTC)입니다. Foundry 이벤트 공지는 여전히 Edited 11/24 06:03 UTC(STOVE 14571828)입니다. Psyche PV 글(STOVE 14657231)은 2026년 12월 4일 01:44 UTC 수정 시각이 있으나, 이 점검에서 공개된 본문은 해시태그 #EpicSeven뿐이며 새 일정이나 스킬 수치가 없어 이 활페이지 달력에 새 창으로 쓰지 않습니다. 12/10 점검 시각은 아직 공지되지 않았습니다. 이 페이지는 보상 도착, 설문 경품, Foundry의 버프 이벤트 참여를 지어내지 않습니다.",
+            "End-of-Year Celebration! Full Buffs Event(STOVE 14657753), 2026년 12월 3일 09:00 UTC 게시. 공식 서버와 기간: Korea/Asia/Japan 12/3 (목) 18:00 – 12/7 (월) 17:59 UTC(이 점검 시점에 이미 진행 중); Europe 12/4 (금) 03:00 – 12/8 (화) 02:59 UTC; Global 12/4 (금) 10:00 – 12/8 (화) 09:59 UTC(이 점검 시각 10:00 Asia/Shanghai / 02:00 UTC에는 Global이 아직 시작되지 않음). 공식 내용: Spirit Altar 룬 드롭 2배; 골드 30% 증가; Hunt 장비 제작 재료 드롭 50% 증가; Otherworld Breach & Otherworldly Hunt & Rift 장비 드롭 20% 증가; Catalyst Points 획득 50% 증가; 경험치 30% 증가. 공식 주석: 이 이벤트는 Foundry 서버에서는 개최되지 않습니다. 공식 문은 서버 리셋에 따라 날짜가 다르며, 기존 Hunt Buff(장비 제작 재료 드롭 50% 증가)는 Hunt - Otherworldly 난이도에 적용되지 않는다고 적습니다. 이 카드는 상점 패키지 구매 안내를 옮기지 않습니다.",
+            "Introduce Your ‘Hero of the Year’ Event(STOVE 14662136), 2026년 12월 3일 10:00 UTC, GM Sez. 공식 일정: 12/3 (목) – 12/9 (수) 14:59 UTC. 공식 참여: “Nickname / Server / Hero You Used Most This Year & Reason for Your Choice” 형식으로 댓글을 남깁니다. 형식을 따르지 않거나 지정되지 않은 특수문자가 있으면 제외될 수 있습니다. 공식 참여 보상: 전원 2 Leif, 2026/12/11 (금) 게임 내 우편함 지급, 보관 기간 7일. 공식 주의: 정확한 닉네임과 서버, 계정당 1회, 다른 언어 STOVE 커뮤니티에서 같은 이벤트에 중복 참여 불가.",
+            "Epic Seven Version Update Survey(STOVE 14660931), 2026년 12월 3일 09:00 UTC 게시. 공식 일정: 12/3 (목) 09:00 – 12/10 (목) 02:59 UTC. 공식 설문 URL: https://ko.surveymonkey.com/r/T7YGQVX. 공식 글은 설문 보상을 게시하지 않습니다.",
+            "E7WC 응원 댓글 2 Leif(STOVE 14650455): 공식 문은 여전히 보상을 2026/12/4 (금) 게임 내 우편함으로 지급하며 보관 기간은 7일이라고 적습니다. 오늘이 그 공식 지급일입니다. 지급 시각은 공지되지 않았고, 이미 도착했음을 확인하는 후속 공식 글은 이 점검에서 찾지 못했습니다. 공식 지급일일 뿐, 우편함에 이미 있다는 확인이 아니며 지금 수령하라는 안내가 아닙니다. 보관은 수령 후 7일입니다.",
+            "변동 없이 유지: Cecilia 계약 드롭률 업은 12/17 02:59 UTC까지; Daily Life of a Palace Maid와 Dirge of the End: Rewind는 2026년 12월 17일 02:59 UTC까지; Case Files / Secret Rabbit♥Hole과 Call of Chaos 시즌 2는 12/10 02:59 UTC까지(Call of Chaos 유예는 12/17 02:59 UTC). Catalyst Search는 2026년 12월 3일 02:59 UTC에 종료된 상태로 유지됩니다. 쿠폰 E7_12PSYKE10은 12월 2일 특급 우편 카드에 있으며 공식 기간은 2/11 (목) 02:59 UTC=2027-02-11까지입니다. Known Issues 4항은 게임 내 쿠폰 등록 배너가 일시 비활성화되어 있다고 그대로 적습니다.",
+            "공식 링크: [[STOVE 14657753|https://page.onstove.com/epicseven/global/view/14657753]] · [[STOVE 14662136|https://page.onstove.com/epicseven/global/view/14662136]] · [[STOVE 14660931|https://page.onstove.com/epicseven/global/view/14660931]] · [[STOVE 14650455|https://page.onstove.com/epicseven/global/view/14650455]] · [[Known Issues 14640458|https://page.onstove.com/epicseven/global/view/14640458]]. 현재 경로: [[이벤트 루트|/quests/#event-routes]], [[배너|/banners/]], [[E7WC 결승|/e7wc-2026-grand-final/]], [[파운드리|/foundry/]]."
+          ],
+          "STOVE 14657753 · 14662136 · 14660931 · 14650455 · 14640458"
+        ],
         [
           "2026-12-03 — Emergency Mission! Catalyst Search 종료",
           [
@@ -11366,9 +11392,9 @@ export const CONTENT = {
           null
         ]
       ],
-      "cont": "활페이지 — Last verified 2026-12-03, Asia/Shanghai. 공식 STOVE/Steam 글이 날짜나 상태를 바꿀 때 갱신합니다.",
+      "cont": "활페이지 — Last verified 2026-12-04, Asia/Shanghai. 공식 STOVE/Steam 글이 날짜나 상태를 바꿀 때 갱신합니다.",
       "img_alt": "Epic Seven Steam 스크린샷 — Steam CDN",
-      "answer": "Catalyst Search는 2026년 12월 3일 02:59 UTC(10:59 Asia/Shanghai)에 종료되었습니다. 현재 계약 픽업은 세실리아이며 12/17 02:59 UTC까지입니다. 공식 본문: Psyche는 Mystic Summon으로 12월 10일부터이며 지금은 소환할 수 없습니다. 쿠폰 E7_12PSYKE10은 아래 12월 2일 특급 우편 카드에 있습니다. 최신 패치: 11/20 (금) 패치가 완료되었습니다. 08:30–09:30 UTC(16:30–17:30 Asia/Shanghai) 창은 종료되었습니다. 최신: 11/19 점검은 완료되었습니다. 공지된 창은 03:00–10:00 UTC(11:00–18:00 Asia/Shanghai)였고 09:30 UTC(17:30 Asia/Shanghai)에 조기 종료되었습니다. 보상은 게임 내 우편함으로 Leif ×6, 보관 7일이었으며 수령 기간은 11/20 14:59 UTC(22:59 Asia/Shanghai)에 끝났습니다. 지금 받는 안내가 아니라 지난 기록입니다. Version 8.7 2nd 업데이트: 2 Leif 업데이트 메일 수령은 11/21 10:30 UTC에 종료; Bunny Girl Maid Cecilia & Covert Service 계약 드롭률 업은 11/26 03:00 – 12/17 02:59 UTC(지금 열림); Call of Chaos 시즌 2는 점검 후 – 12/10 02:59 UTC; 영웅 7명 밸런스는 점검 후 적용. 3,000일 댓글 이벤트는 11/18 14:59 UTC 종료(2 Leif는 11/20 지급 예정, 시각 미공지); 당근 이벤트는 11/26 02:59 UTC에 종료. Moro Mystic과 Lucky Board는 11/19 02:59 UTC 종료, 사이드/Case Files는 12/10 02:59 UTC까지. Last verified 2026-12-03, Asia/Shanghai."
+      "answer": "Catalyst Search는 2026년 12월 3일 02:59 UTC(10:59 Asia/Shanghai)에 종료되었습니다. 연말 Full Buffs는 Korea/Asia/Japan에서 진행 중이며(12/7 17:59 UTC까지) Europe은 12/4 03:00 UTC, Global은 12/4 10:00 UTC에 시작합니다. 공식 문은 Foundry 서버에서는 개최되지 않는다고 적습니다. Hero of the Year 댓글은 12/9 14:59 UTC까지, 2 Leif는 12/11 지급 예정. 버전 업데이트 설문은 12/10 02:59 UTC까지. E7WC 응원 2 Leif의 공식 지급일은 12/4이며 시각은 공지되지 않았고, 우편함에 이미 있다는 확인이 아닙니다. 현재 계약 픽업은 세실리아이며 12/17 02:59 UTC까지입니다. 공식 본문: Psyche는 Mystic Summon으로 12월 10일부터이며 지금은 소환할 수 없습니다. 쿠폰 E7_12PSYKE10은 아래 12월 2일 특급 우편 카드에 있습니다. 최신 패치: 11/20 (금) 패치가 완료되었습니다. 08:30–09:30 UTC(16:30–17:30 Asia/Shanghai) 창은 종료되었습니다. 최신: 11/19 점검은 완료되었습니다. 공지된 창은 03:00–10:00 UTC(11:00–18:00 Asia/Shanghai)였고 09:30 UTC(17:30 Asia/Shanghai)에 조기 종료되었습니다. 보상은 게임 내 우편함으로 Leif ×6, 보관 7일이었으며 수령 기간은 11/20 14:59 UTC(22:59 Asia/Shanghai)에 끝났습니다. 지금 받는 안내가 아니라 지난 기록입니다. Version 8.7 2nd 업데이트: 2 Leif 업데이트 메일 수령은 11/21 10:30 UTC에 종료; Bunny Girl Maid Cecilia & Covert Service 계약 드롭률 업은 11/26 03:00 – 12/17 02:59 UTC(지금 열림); Call of Chaos 시즌 2는 점검 후 – 12/10 02:59 UTC; 영웅 7명 밸런스는 점검 후 적용. 3,000일 댓글 이벤트는 11/18 14:59 UTC 종료(2 Leif는 11/20 지급 예정, 시각 미공지); 당근 이벤트는 11/26 02:59 UTC에 종료. Moro Mystic과 Lucky Board는 11/19 02:59 UTC 종료, 사이드/Case Files는 12/10 02:59 UTC까지. Last verified 2026-12-04, Asia/Shanghai."
     },
     "ja": {
       "title": "更新 — 英雄＆イベント",
@@ -11494,9 +11520,9 @@ export const CONTENT = {
           null
         ]
       ],
-      "cont": "Living log — Last verified 2026-12-03, Asia/Shanghai。公式STOVE/Steamの告知で日付や状態が変わったときに更新します。",
+      "cont": "Living log — Last verified 2026-12-04, Asia/Shanghai。公式STOVE/Steamの告知で日付や状態が変わったときに更新します。",
       "img_alt": "Epic Seven Steamスクリーンショット — Steam CDN",
-      "answer": "最新パッチ：11/20（金）パッチは完了し、08:30–09:30 UTC（16:30–17:30 Asia/Shanghai）の枠は終了しました。最新：11/19メンテは完了しました。告知枠は03:00–10:00 UTC（11:00–18:00 Asia/Shanghai）で、09:30 UTC（17:30 Asia/Shanghai）に30分早く終了。補償はゲーム内メールのLeif ×6、保管7日で、受取期間は11/20 14:59 UTC（22:59 Asia/Shanghai）に終了済みです。現在の受取案内ではありません。Version 8.7第2弾：2 Leifアップデートメールの受取は11/21 10:30 UTCに終了。Bunny Girl Maid Cecilia＆Covert ServiceのCovenant率アップは11/26 03:00–12/17 02:59 UTC（現在開催中）。Call of Chaosシーズン2はメンテ後–12/10 02:59 UTC。7名のバランスはメンテ後に適用済み。3,000日コメントは11/18 14:59 UTC終了（2 Leifは11/20予定、時刻未公表）、Carrotsは11/26 02:59 UTCに終了。MoroとLucky Boardは11/19 02:59 UTC終了、サイドとCase Filesは12/10 02:59 UTCまで。Last verified 2026-12-03, Asia/Shanghai。"
+      "answer": "最新パッチ：11/20（金）パッチは完了し、08:30–09:30 UTC（16:30–17:30 Asia/Shanghai）の枠は終了しました。最新：11/19メンテは完了しました。告知枠は03:00–10:00 UTC（11:00–18:00 Asia/Shanghai）で、09:30 UTC（17:30 Asia/Shanghai）に30分早く終了。補償はゲーム内メールのLeif ×6、保管7日で、受取期間は11/20 14:59 UTC（22:59 Asia/Shanghai）に終了済みです。現在の受取案内ではありません。Version 8.7第2弾：2 Leifアップデートメールの受取は11/21 10:30 UTCに終了。Bunny Girl Maid Cecilia＆Covert ServiceのCovenant率アップは11/26 03:00–12/17 02:59 UTC（現在開催中）。Call of Chaosシーズン2はメンテ後–12/10 02:59 UTC。7名のバランスはメンテ後に適用済み。3,000日コメントは11/18 14:59 UTC終了（2 Leifは11/20予定、時刻未公表）、Carrotsは11/26 02:59 UTCに終了。MoroとLucky Boardは11/19 02:59 UTC終了、サイドとCase Filesは12/10 02:59 UTCまで。Last verified 2026-12-04, Asia/Shanghai。"
     },
     "zh-tw": {
       "title": "更新 — 英雄與活動",
@@ -11504,6 +11530,19 @@ export const CONTENT = {
       "h1": "更新 — 英雄與活動",
       "lead": "官方公告使用 UTC；Asia/Shanghai 為 UTC+8。最新在上。摘要公開 STOVE／Steam——非完整補丁鏡像。",
       "cards": [
+        [
+          "2026-12-04 — 年末 Full Buffs、Hero of the Year、版本問卷；E7WC 2 Leif 官方發放日",
+          [
+            "核對時間 2026 年 12 月 4 日 Asia/Shanghai，對照上一輪活頁日誌之後、於 12 月 3 日首次發布的官方 STOVE 貼文。Steam 新聞（appid 5019180）仍無新於 2026 年 11 月 18 日 18:30 Asia/Shanghai 的 Version 8.7 公告。Known Issues（STOVE 14640458）標題仍為 Edited on 11/30 08:09 UTC（正文最後更新 11/30 07:09 UTC）。Foundry 活動公告標題仍為 Edited 11/24 06:03 UTC（STOVE 14571828）。Psyche PV 貼文（STOVE 14657231）有 2026 年 12 月 4 日 01:44 UTC 的修改時間；本輪公開正文僅有 hashtag #EpicSeven，沒有新的時段或技能數值，故不寫進本活頁日曆作為新窗口。12/10 維護時段仍未公布。本頁不編造獎勵已到賬、問卷獎品，或 Foundry 有參加此加成活動。",
+            "End-of-Year Celebration! Full Buffs Event（STOVE 14657753），2026 年 12 月 3 日 09:00 UTC 發布。官方伺服器與時段：Korea/Asia/Japan 12/3（四）18:00 – 12/7（一）17:59 UTC（本輪核對時已在進行中）；Europe 12/4（五）03:00 – 12/8（二）02:59 UTC；Global 12/4（五）10:00 – 12/8（二）09:59 UTC（本輪核對為 10:00 Asia/Shanghai / 02:00 UTC，Global 尚未開始）。官方內容：Spirit Altar 符文掉落 2 倍；金幣增加 30%；Hunt 裝備製作材料掉落增加 50%；Otherworld Breach & Otherworldly Hunt & Rift 裝備掉落增加 20%；Catalyst Points 獲得量增加 50%；經驗值增加 30%。官方註明：此活動「will not be held on the Foundry server」。官方亦寫各伺服器重置時間不同，且原有 Hunt Buff（裝備製作材料掉落增加 50%）不會套用到 Hunt - Otherworldly 難度。本卡不轉寫商店禮包購買細節。",
+            "Introduce Your ‘Hero of the Year’ Event（STOVE 14662136），2026 年 12 月 3 日 10:00 UTC，GM Sez。官方時程：12/3（四）– 12/9（三）14:59 UTC。官方參與方式：以「Nickname / Server / Hero You Used Most This Year & Reason for Your Choice」格式留言；未依格式或含未指定特殊字元者可能被排除。官方參加獎：全體 2 Leif，於 2026/12/11（五）發至遊戲內信箱，保管 7 天。官方注意事項包括正確暱稱與伺服器、每帳號一次獎勵，且不可在其他語系 STOVE 社群重複參加同一活動。",
+            "Epic Seven Version Update Survey（STOVE 14660931），2026 年 12 月 3 日 09:00 UTC 發布。官方時程：12/3（四）09:00 – 12/10（四）02:59 UTC。官方問卷網址：https://ko.surveymonkey.com/r/T7YGQVX。官方貼文未公布問卷獎勵。",
+            "E7WC 應援留言 2 Leif（STOVE 14650455）：官方正文仍寫獎勵將於 2026/12/4（五）發至遊戲內信箱，保管 7 天。今天就是該官方發放日。未公布發放時刻，本輪也未找到確認已經入箱的後續官方貼文。這是官方發放日，不是確認信已在信箱，也不是請你現在領取的說明。保管是自收件起 7 天。",
+            "未變且仍有效：Cecilia 契約提高掉率至 12/17 02:59 UTC；Daily Life of a Palace Maid 與 Dirge of the End: Rewind 至 2026 年 12 月 17 日 02:59 UTC；Case Files / Secret Rabbit♥Hole 與 Call of Chaos 第 2 賽季至 12/10 02:59 UTC（Call of Chaos 寬限期至 12/17 02:59 UTC）。Catalyst Search 仍為 2026 年 12 月 3 日 02:59 UTC 已結束。優惠券 E7_12PSYKE10 仍在 12 月 2 日特快郵卡片（官方期間至 2/11（四）02:59 UTC，即 2027-02-11）；Known Issues 第 4 項仍寫遊戲內優惠券登錄橫幅暫時關閉。",
+            "官方連結：[[STOVE 14657753|https://page.onstove.com/epicseven/global/view/14657753]] · [[STOVE 14662136|https://page.onstove.com/epicseven/global/view/14662136]] · [[STOVE 14660931|https://page.onstove.com/epicseven/global/view/14660931]] · [[STOVE 14650455|https://page.onstove.com/epicseven/global/view/14650455]] · [[Known Issues 14640458|https://page.onstove.com/epicseven/global/view/14640458]]。目前路徑：[[活動路線|/quests/#event-routes]]、[[卡池|/banners/]]、[[E7WC 決賽|/e7wc-2026-grand-final/]]、[[鑄造所|/foundry/]]。"
+          ],
+          "STOVE 14657753 · 14662136 · 14660931 · 14650455 · 14640458"
+        ],
         [
           "2026-12-03 — Emergency Mission! Catalyst Search 已結束",
           [
@@ -11700,9 +11739,9 @@ export const CONTENT = {
           null
         ]
       ],
-      "cont": "活頁日誌 — Last verified 2026-12-03, Asia/Shanghai。官方 STOVE／Steam 貼文改變日期或狀態時更新。",
+      "cont": "活頁日誌 — Last verified 2026-12-04, Asia/Shanghai。官方 STOVE／Steam 貼文改變日期或狀態時更新。",
       "img_alt": "Epic Seven Steam 截圖 — Steam CDN",
-      "answer": "Catalyst Search 已於 2026 年 12 月 3 日 02:59 UTC（10:59 Asia/Shanghai）結束。目前契約提高掉率仍是賽西莉亞，至 12/17 02:59 UTC。官方正文：Psyche 自 12 月 10 日起經由 Mystic Summon 登場，現在不可抽。優惠券 E7_12PSYKE10 見下方 12 月 2 日特快郵卡片。最新補丁：11/20（週五）補丁已完成，08:30–09:30 UTC（16:30–17:30 Asia/Shanghai）窗口已結束。最新：11/19 維護已完成。公告窗口為 03:00–10:00 UTC（11:00–18:00 Asia/Shanghai），實際於 09:30 UTC（17:30 Asia/Shanghai）提前結束。補償為遊戲內信箱 Leif ×6、保存 7 天；領取期已於 11/20 14:59 UTC（22:59 Asia/Shanghai）結束，是過去的紀錄，不是現在可領。Version 8.7 第 2 彈：2 Leif 更新郵件領取已於 11/21 10:30 UTC 結束；Bunny Girl Maid Cecilia & Covert Service 契約提高掉率 11/26 03:00 – 12/17 02:59 UTC（現已開放）；Call of Chaos 第 2 賽季維護後 – 12/10 02:59 UTC；7 名英雄平衡於維護後套用。3,000 天留言活動已於 11/18 14:59 UTC 結束（2 Leif 預定 11/20 發放，未公布時刻）；收胡蘿蔔已於 11/26 02:59 UTC 結束。Moro Mystic 與 Lucky Board 已於 11/19 02:59 UTC 結束，支線／Case Files 仍至 12/10 02:59 UTC。Last verified 2026-12-03, Asia/Shanghai。"
+      "answer": "Catalyst Search 已於 2026 年 12 月 3 日 02:59 UTC（10:59 Asia/Shanghai）結束。年末 Full Buffs 已在 Korea/Asia/Japan 進行中（至 12/7 17:59 UTC）；Europe 於 12/4 03:00 UTC、Global 於 12/4 10:00 UTC 開始。官方寫明 Foundry 伺服器不舉辦此活動。Hero of the Year 留言開放至 12/9 14:59 UTC，2 Leif 預定 12/11 發放。版本更新問卷開放至 12/10 02:59 UTC。E7WC 應援 2 Leif 的官方發放日是 12/4，未公布時刻，不是確認信已在信箱。目前契約提高掉率仍是賽西莉亞，至 12/17 02:59 UTC。官方正文：Psyche 自 12 月 10 日起經由 Mystic Summon 登場，現在不可抽。優惠券 E7_12PSYKE10 見下方 12 月 2 日特快郵卡片。最新補丁：11/20（週五）補丁已完成，08:30–09:30 UTC（16:30–17:30 Asia/Shanghai）窗口已結束。最新：11/19 維護已完成。公告窗口為 03:00–10:00 UTC（11:00–18:00 Asia/Shanghai），實際於 09:30 UTC（17:30 Asia/Shanghai）提前結束。補償為遊戲內信箱 Leif ×6、保存 7 天；領取期已於 11/20 14:59 UTC（22:59 Asia/Shanghai）結束，是過去的紀錄，不是現在可領。Version 8.7 第 2 彈：2 Leif 更新郵件領取已於 11/21 10:30 UTC 結束；Bunny Girl Maid Cecilia & Covert Service 契約提高掉率 11/26 03:00 – 12/17 02:59 UTC（現已開放）；Call of Chaos 第 2 賽季維護後 – 12/10 02:59 UTC；7 名英雄平衡於維護後套用。3,000 天留言活動已於 11/18 14:59 UTC 結束（2 Leif 預定 11/20 發放，未公布時刻）；收胡蘿蔔已於 11/26 02:59 UTC 結束。Moro Mystic 與 Lucky Board 已於 11/19 02:59 UTC 結束，支線／Case Files 仍至 12/10 02:59 UTC。Last verified 2026-12-04, Asia/Shanghai。"
     },
     "th": {
       "title": "อัปเดต Epic Seven — ฮีโร่และอีเวนต์",
@@ -11710,6 +11749,19 @@ export const CONTENT = {
       "h1": "อัปเดต — ฮีโร่และอีเวนต์",
       "lead": "ประกาศทางการใช้เวลา UTC (Asia/Shanghai คือ UTC+8) ใหม่สุดขึ้นก่อน เราสรุปโพสต์สาธารณะของ STOVE / Steam — ไม่ใช่การมิเรอร์แพตช์ทั้งหมด",
       "cards": [
+        [
+          "2026-12-04 — Full Buffs สิ้นปี, Hero of the Year, แบบสำรวจเวอร์ชัน; วันส่ง 2 Leif ทางการของ E7WC",
+          [
+            "ตรวจสอบ 4 ธันวาคม 2026 Asia/Shanghai เทียบกับโพสต์ STOVE ทางการที่เผยแพร่ครั้งแรกวันที่ 3 ธันวาคม หลังการตรวจบันทึก live รอบก่อน Steam ข่าว (appid 5019180) ยังไม่มีโพสต์ใหม่กว่าประกาศ Version 8.7 วันที่ 18 พ.ย. 2026 18:30 Asia/Shanghai Known Issues (STOVE 14640458) ยังมีชื่อ Edited on 11/30 08:09 UTC (เนื้อหาอัปเดตล่าสุด 11/30 07:09 UTC) ประกาศอีเวนต์ Foundry ยังมีชื่อ Edited 11/24 06:03 UTC (STOVE 14571828) โพสต์ PV ของ Psyche (STOVE 14657231) มีเวลาแก้ไข 4 ธ.ค. 2026 01:44 UTC แต่เนื้อที่เผยแพร่ในการตรวจนี้มีเพียงแฮชแท็ก #EpicSeven ไม่มีตารางหรือตัวเลขสกิลใหม่ จึงไม่เขียนลงปฏิทิน live เป็นหน้าต่างใหม่ ชั่วโมงปิดปรับปรุง 12/10 ยังไม่ได้ประกาศ หน้านี้ไม่แต่งเรื่องการส่งรางวัล รางวัลแบบสำรวจ หรือว่า Foundry ร่วมอีเวนต์บัฟนี้",
+            "End-of-Year Celebration! Full Buffs Event (STOVE 14657753) โพสต์ 3 ธ.ค. 2026 09:00 UTC เซิร์ฟเวอร์และช่วงทางการ: Korea/Asia/Japan 12/3 (พฤ.) 18:00 – 12/7 (จ.) 17:59 UTC (กำลังดำเนินอยู่แล้วเมื่อตรวจครั้งนี้); Europe 12/4 (ศ.) 03:00 – 12/8 (อ.) 02:59 UTC; Global 12/4 (ศ.) 10:00 – 12/8 (อ.) 09:59 UTC (Global ยังไม่เริ่มเมื่อตรวจเวลา 10:00 Asia/Shanghai / 02:00 UTC) รายละเอียดทางการ: เรตดรอปรูนใน Spirit Altar 2 เท่า; ทอง +30%; เรตดรอปวัสดุคราฟต์อุปกรณ์ Hunt +50%; เรตดรอปอุปกรณ์ Otherworld Breach & Otherworldly Hunt & Rift +20%; Catalyst Points ที่ได้รับ +50%; EXP +30% หมายเหตุทางการ: อีเวนต์นี้ will not be held on the Foundry server ข้อความทางการยังระบุว่าวันที่ต่างกันตามรีเซ็ตเซิร์ฟเวอร์ และ Hunt Buff เดิม (เรตดรอปวัสดุคราฟต์อุปกรณ์ +50%) จะไม่ถูกใช้กับความยาก Hunt - Otherworldly การ์ดนี้ไม่คัดลอกรายละเอียดแพ็กในร้าน",
+            "Introduce Your ‘Hero of the Year’ Event (STOVE 14662136) โพสต์ 3 ธ.ค. 2026 10:00 UTC โดย GM Sez ช่วงทางการ: 12/3 (พฤ.) – 12/9 (พ.) 14:59 UTC วิธีเข้าร่วมทางการ: แสดงความคิดเห็นในรูปแบบ “Nickname / Server / Hero You Used Most This Year & Reason for Your Choice” ความคิดเห็นที่ไม่ตามรูปแบบ หรือมีอักขระพิเศษที่ไม่ได้ระบุ อาจถูกตัดออก รางวัลผู้เข้าร่วมทางการ: ทุกคน 2 Leif ส่งเข้ากล่องจดหมายในเกมวันที่ 2026/12/11 (ศ.) เก็บ 7 วัน หมายเหตุทางการรวมถึงใช้ชื่อและเซิร์ฟเวอร์ให้ถูกต้อง รางวัลบัญชีละครั้ง และห้ามร่วมอีเวนต์เดียวกันในชุมชน STOVE ภาษาอื่น",
+            "Epic Seven Version Update Survey (STOVE 14660931) โพสต์ 3 ธ.ค. 2026 09:00 UTC ช่วงทางการ: 12/3 (พฤ.) 09:00 – 12/10 (พฤ.) 02:59 UTC URL แบบสำรวจทางการ: https://ko.surveymonkey.com/r/T7YGQVX โพสต์ทางการไม่ได้ประกาศรางวัลแบบสำรวจ",
+            "2 Leif จากคอมเมนต์เชียร์ E7WC (STOVE 14650455): ข้อความทางการยังระบุว่าจะส่งรางวัลเข้ากล่องจดหมายในเกมวันที่ 2026/12/4 (ศ.) เก็บ 7 วัน วันนี้คือวันส่งทางการนั้น ไม่มีการประกาศชั่วโมงส่ง และในการตรวจนี้ไม่พบโพสต์ทางการ後來ที่ยืนยันว่าเมลมาถึงแล้ว นี่คือวันส่งทางการ ไม่ใช่การยืนยันว่าเมลอยู่ในกล่องแล้ว และไม่ใช่คำแนะนำให้กดรับตอนนี้ ระยะเก็บคือ 7 วันนับจากได้รับ",
+            "ยังไม่เปลี่ยนและยังใช้ได้: Cecilia Covenant Drop Rate Up ถึง 12/17 02:59 UTC; Daily Life of a Palace Maid และ Dirge of the End: Rewind ถึง 17 ธ.ค. 2026 02:59 UTC; Case Files / Secret Rabbit♥Hole และ Call of Chaos ซีซัน 2 ถึง 12/10 02:59 UTC (ช่วงผ่อนผัน Call of Chaos ถึง 12/17 02:59 UTC) Catalyst Search ยังจบแล้วเมื่อ 3 ธ.ค. 2026 02:59 UTC คูปอง E7_12PSYKE10 ยังอยู่ในการ์ดจดหมายด่วน 2 ธันวาคม (ช่วงทางการถึง 2/11 (พฤ.) 02:59 UTC = 11 ก.พ. 2027); Known Issues ข้อ 4 ยังระบุว่าแบนเนอร์ลงทะเบียนคูปองในเกมถูกปิดชั่วคราว",
+            "ลิงก์ทางการ: [[STOVE 14657753|https://page.onstove.com/epicseven/global/view/14657753]] · [[STOVE 14662136|https://page.onstove.com/epicseven/global/view/14662136]] · [[STOVE 14660931|https://page.onstove.com/epicseven/global/view/14660931]] · [[STOVE 14650455|https://page.onstove.com/epicseven/global/view/14650455]] · [[Known Issues 14640458|https://page.onstove.com/epicseven/global/view/14640458]] เส้นทางปัจจุบัน: [[เส้นทางอีเวนต์|/quests/#event-routes]], [[แบนเนอร์|/banners/]], [[E7WC รอบชิง|/e7wc-2026-grand-final/]], [[Foundry|/foundry/]]"
+          ],
+          "STOVE 14657753 · 14662136 · 14660931 · 14650455 · 14640458"
+        ],
         [
           "2026-12-03 — Emergency Mission! Catalyst Search จบแล้ว",
           [
@@ -11906,9 +11958,9 @@ export const CONTENT = {
           null
         ]
       ],
-      "cont": "บันทึก live — Last verified 2026-12-03, Asia/Shanghai อัปเดตเมื่อโพสต์ STOVE/Steam ทางการเปลี่ยนวันที่หรือสถานะ",
+      "cont": "บันทึก live — Last verified 2026-12-04, Asia/Shanghai อัปเดตเมื่อโพสต์ STOVE/Steam ทางการเปลี่ยนวันที่หรือสถานะ",
       "img_alt": "ภาพหน้าจอร้านค้า Steam ของ Epic Seven — อ้างอิงจาก Steam CDN",
-      "answer": "Catalyst Search จบแล้ว 3 ธันวาคม 2026 02:59 UTC (10:59 Asia/Shanghai) พิกอัพ Covenant ปัจจุบันยังเป็น Cecilia ถึง 12/17 02:59 UTC ข้อความทางการ: Psyche ผ่าน Mystic Summon เริ่ม 10 ธันวาคม และยังอัญเชิญไม่ได้ตอนนี้ คูปอง E7_12PSYKE10 อยู่ในการ์ดจดหมายด่วน 2 ธันวาคม ด้านล่าง แพตช์ล่าสุด: แพตช์ 11/20 (ศ.) เสร็จสิ้นแล้ว ช่วง 08:30–09:30 UTC (16:30–17:30 Asia/Shanghai) สิ้นสุดแล้ว ล่าสุด: ปิดปรับปรุง 11/19 เสร็จสิ้นแล้ว ประกาศช่วง 03:00–10:00 UTC (11:00–18:00 Asia/Shanghai) และจบก่อนกำหนด 09:30 UTC (17:30 Asia/Shanghai). ค่าชดเชยคือ Leif ×6 เข้ากล่องจดหมายในเกม เก็บ 7 วัน; ช่วงรับสิ้นสุด 11/20 14:59 UTC (22:59 Asia/Shanghai) จึงเป็นอดีต ไม่ใช่คำแนะนำให้รับตอนนี้. Version 8.7 ครั้งที่ 2: รับ 2 Leif จากอีเมลอัปเดตสิ้นสุด 11/21 10:30 UTC; Bunny Girl Maid Cecilia & Covert Service เพิ่มอัตรา 11/26 03:00 – 12/17 02:59 UTC (เปิดแล้ว); Call of Chaos ซีซัน 2 หลังปิดปรับปรุง – 12/10 02:59 UTC; ปรับสมดุล 7 ฮีโร่หลังปิดปรับปรุง. อีเวนต์คอมเมนต์ 3,000 วันสิ้นสุด 11/18 14:59 UTC (2 Leif กำหนด 11/20 ไม่ระบุเวลา); เก็บแครอทสิ้นสุด 11/26 02:59 UTC. Moro Mystic และ Lucky Board สิ้นสุด 11/19 02:59 UTC; ไซด์สตอรี่/Case Files ถึง 12/10 02:59 UTC. Last verified 2026-12-03, Asia/Shanghai."
+      "answer": "Catalyst Search จบแล้ว 3 ธันวาคม 2026 02:59 UTC (10:59 Asia/Shanghai) Full Buffs สิ้นปีกำลังดำเนินบน Korea/Asia/Japan (ถึง 7 ธ.ค. 17:59 UTC); Europe เริ่ม 4 ธ.ค. 03:00 UTC และ Global เริ่ม 4 ธ.ค. 10:00 UTC — ข้อความทางการระบุว่าอีเวนต์นี้จะไม่จัดบนเซิร์ฟเวอร์ Foundry คอมเมนต์ Hero of the Year เปิดถึง 9 ธ.ค. 14:59 UTC และ 2 Leif กำหนด 11 ธ.ค. แบบสำรวจอัปเดตเวอร์ชันเปิดถึง 10 ธ.ค. 02:59 UTC วันส่งทางการของ 2 Leif จากเชียร์ E7WC คือ 4 ธ.ค. ไม่มีการประกาศชั่วโมง และไม่ยืนยันว่าเมลอยู่ในกล่องแล้ว พิกอัพ Covenant ปัจจุบันยังเป็น Cecilia ถึง 12/17 02:59 UTC ข้อความทางการ: Psyche ผ่าน Mystic Summon เริ่ม 10 ธันวาคม และยังอัญเชิญไม่ได้ตอนนี้ คูปอง E7_12PSYKE10 อยู่ในการ์ดจดหมายด่วน 2 ธันวาคม ด้านล่าง แพตช์ล่าสุด: แพตช์ 11/20 (ศ.) เสร็จสิ้นแล้ว ช่วง 08:30–09:30 UTC (16:30–17:30 Asia/Shanghai) สิ้นสุดแล้ว ล่าสุด: ปิดปรับปรุง 11/19 เสร็จสิ้นแล้ว ประกาศช่วง 03:00–10:00 UTC (11:00–18:00 Asia/Shanghai) และจบก่อนกำหนด 09:30 UTC (17:30 Asia/Shanghai). ค่าชดเชยคือ Leif ×6 เข้ากล่องจดหมายในเกม เก็บ 7 วัน; ช่วงรับสิ้นสุด 11/20 14:59 UTC (22:59 Asia/Shanghai) จึงเป็นอดีต ไม่ใช่คำแนะนำให้รับตอนนี้. Version 8.7 ครั้งที่ 2: รับ 2 Leif จากอีเมลอัปเดตสิ้นสุด 11/21 10:30 UTC; Bunny Girl Maid Cecilia & Covert Service เพิ่มอัตรา 11/26 03:00 – 12/17 02:59 UTC (เปิดแล้ว); Call of Chaos ซีซัน 2 หลังปิดปรับปรุง – 12/10 02:59 UTC; ปรับสมดุล 7 ฮีโร่หลังปิดปรับปรุง. อีเวนต์คอมเมนต์ 3,000 วันสิ้นสุด 11/18 14:59 UTC (2 Leif กำหนด 11/20 ไม่ระบุเวลา); เก็บแครอทสิ้นสุด 11/26 02:59 UTC. Moro Mystic และ Lucky Board สิ้นสุด 11/19 02:59 UTC; ไซด์สตอรี่/Case Files ถึง 12/10 02:59 UTC. Last verified 2026-12-04, Asia/Shanghai."
     },
     "es": {
       "title": "Actualizaciones de Epic Seven — héroes y eventos",
@@ -12034,9 +12086,9 @@ export const CONTENT = {
           null
         ]
       ],
-      "cont": "Registro vivo — Last verified 2026-12-03, Asia/Shanghai. Se actualiza cuando una publicación oficial de STOVE/Steam cambia una fecha o un estado.",
+      "cont": "Registro vivo — Last verified 2026-12-04, Asia/Shanghai. Se actualiza cuando una publicación oficial de STOVE/Steam cambia una fecha o un estado.",
       "img_alt": "Captura de la tienda de Steam de Epic Seven — cita del CDN de Steam",
-      "answer": "Parche más reciente: el parche del 11/20 (vie) está completado; su ventana 08:30–09:30 UTC (16:30–17:30 Asia/Shanghai) ha terminado. Último: el mantenimiento del 11/19 está completado. La ventana publicada era 03:00–10:00 UTC (11:00–18:00 Asia/Shanghai) y terminó antes, a las 09:30 UTC (17:30 Asia/Shanghai). La compensación fue Leif ×6 al buzón, almacenamiento 7 días; el periodo de reclamo terminó el 11/20 14:59 UTC (22:59 Asia/Shanghai), así que es pasado y no una instrucción para reclamar. Version 8.7 2.ª parte: la recogida de 2 Leif por correo terminó el 11/21 10:30 UTC; el rate-up de Bunny Girl Maid Cecilia & Covert Service va del 11/26 03:00 al 12/17 02:59 UTC (ahora abierto); Call of Chaos S2 va tras el mantenimiento – 12/10 02:59 UTC; siete héroes se ajustaron tras el mantenimiento. El evento de comentarios de 3.000 días terminó el 11/18 14:59 UTC (2 Leif previstos el 11/20, sin hora); las zanahorias terminaron el 11/26 02:59 UTC. Moro y Lucky Board terminaron el 11/19 02:59 UTC; la historia secundaria y Case Files siguen hasta el 12/10 02:59 UTC. Last verified 2026-12-03, Asia/Shanghai."
+      "answer": "Parche más reciente: el parche del 11/20 (vie) está completado; su ventana 08:30–09:30 UTC (16:30–17:30 Asia/Shanghai) ha terminado. Último: el mantenimiento del 11/19 está completado. La ventana publicada era 03:00–10:00 UTC (11:00–18:00 Asia/Shanghai) y terminó antes, a las 09:30 UTC (17:30 Asia/Shanghai). La compensación fue Leif ×6 al buzón, almacenamiento 7 días; el periodo de reclamo terminó el 11/20 14:59 UTC (22:59 Asia/Shanghai), así que es pasado y no una instrucción para reclamar. Version 8.7 2.ª parte: la recogida de 2 Leif por correo terminó el 11/21 10:30 UTC; el rate-up de Bunny Girl Maid Cecilia & Covert Service va del 11/26 03:00 al 12/17 02:59 UTC (ahora abierto); Call of Chaos S2 va tras el mantenimiento – 12/10 02:59 UTC; siete héroes se ajustaron tras el mantenimiento. El evento de comentarios de 3.000 días terminó el 11/18 14:59 UTC (2 Leif previstos el 11/20, sin hora); las zanahorias terminaron el 11/26 02:59 UTC. Moro y Lucky Board terminaron el 11/19 02:59 UTC; la historia secundaria y Case Files siguen hasta el 12/10 02:59 UTC. Last verified 2026-12-04, Asia/Shanghai."
     },
     "pt": {
       "title": "Atualizações de Epic Seven — heróis e eventos",
@@ -12162,9 +12214,9 @@ export const CONTENT = {
           null
         ]
       ],
-      "cont": "Registro vivo — Last verified 2026-12-03, Asia/Shanghai. Atualizado quando um post oficial do STOVE/Steam muda uma data ou status.",
+      "cont": "Registro vivo — Last verified 2026-12-04, Asia/Shanghai. Atualizado quando um post oficial do STOVE/Steam muda uma data ou status.",
       "img_alt": "Captura da loja do Steam de Epic Seven — citação do CDN do Steam",
-      "answer": "Patch mais recente: o patch de 11/20 (sex) está concluído; a janela 08:30–09:30 UTC (16:30–17:30 Asia/Shanghai) terminou. Mais recente: a manutenção de 11/19 está concluída. A janela publicada era 03:00–10:00 UTC (11:00–18:00 Asia/Shanghai) e terminou antes, às 09:30 UTC (17:30 Asia/Shanghai). A compensação foi Leif ×6 no correio, armazenamento 7 dias; o período de resgate terminou em 11/20 14:59 UTC (22:59 Asia/Shanghai), então é passado e não uma instrução para resgatar. Version 8.7 2.ª parte: a coleta de 2 Leif por e-mail terminou em 11/21 10:30 UTC; o rate-up de Bunny Girl Maid Cecilia & Covert Service vai de 11/26 03:00 a 12/17 02:59 UTC (agora aberto); Call of Chaos S2 vai após a manutenção – 12/10 02:59 UTC; sete heróis foram ajustados após a manutenção. O evento de comentários de 3.000 dias terminou em 11/18 14:59 UTC (2 Leif previstos para 11/20, sem hora); as cenouras terminaram em 11/26 02:59 UTC. Moro e Lucky Board terminaram em 11/19 02:59 UTC; a história secundária e o Case Files seguem até 12/10 02:59 UTC. Last verified 2026-12-03, Asia/Shanghai."
+      "answer": "Patch mais recente: o patch de 11/20 (sex) está concluído; a janela 08:30–09:30 UTC (16:30–17:30 Asia/Shanghai) terminou. Mais recente: a manutenção de 11/19 está concluída. A janela publicada era 03:00–10:00 UTC (11:00–18:00 Asia/Shanghai) e terminou antes, às 09:30 UTC (17:30 Asia/Shanghai). A compensação foi Leif ×6 no correio, armazenamento 7 dias; o período de resgate terminou em 11/20 14:59 UTC (22:59 Asia/Shanghai), então é passado e não uma instrução para resgatar. Version 8.7 2.ª parte: a coleta de 2 Leif por e-mail terminou em 11/21 10:30 UTC; o rate-up de Bunny Girl Maid Cecilia & Covert Service vai de 11/26 03:00 a 12/17 02:59 UTC (agora aberto); Call of Chaos S2 vai após a manutenção – 12/10 02:59 UTC; sete heróis foram ajustados após a manutenção. O evento de comentários de 3.000 dias terminou em 11/18 14:59 UTC (2 Leif previstos para 11/20, sem hora); as cenouras terminaram em 11/26 02:59 UTC. Moro e Lucky Board terminaram em 11/19 02:59 UTC; a história secundária e o Case Files seguem até 12/10 02:59 UTC. Last verified 2026-12-04, Asia/Shanghai."
     },
     "de": {
       "title": "Epic Seven Updates — Helden & Events",
@@ -12290,9 +12342,9 @@ export const CONTENT = {
           null
         ]
       ],
-      "cont": "Laufendes Protokoll — Last verified 2026-12-03, Asia/Shanghai. Wird aktualisiert, wenn ein offizieller STOVE-/Steam-Beitrag ein Datum oder einen Status ändert.",
+      "cont": "Laufendes Protokoll — Last verified 2026-12-04, Asia/Shanghai. Wird aktualisiert, wenn ein offizieller STOVE-/Steam-Beitrag ein Datum oder einen Status ändert.",
       "img_alt": "Steam-Store-Screenshot zu Epic Seven — Steam-CDN-Quelle",
-      "answer": "Jüngster Patch: Der Patch vom 11/20 (Fr) ist abgeschlossen; sein Fenster 08:30–09:30 UTC (16:30–17:30 Asia/Shanghai) ist beendet. Neuestes: Die Wartung am 11/19 ist abgeschlossen. Angekündigt war 03:00–10:00 UTC (11:00–18:00 Asia/Shanghai); sie endete vorzeitig um 09:30 UTC (17:30 Asia/Shanghai). Die Entschädigung war Leif ×6 ins Postfach, 7 Tage; der Abholzeitraum endete am 11/20 14:59 UTC (22:59 Asia/Shanghai), ist also Vergangenheit und keine Aufforderung, jetzt abzuholen. Version 8.7 2. Teil: Die 2-Leif-Mail endete am 11/21 10:30 UTC; der Rate-up von Bunny Girl Maid Cecilia & Covert Service läuft 11/26 03:00 – 12/17 02:59 UTC (jetzt geöffnet); Call of Chaos S2 läuft nach der Wartung – 12/10 02:59 UTC; sieben Helden wurden nach der Wartung angepasst. Das 3.000-Tage-Kommentar-Event endete am 11/18 14:59 UTC (2 Leif am 11/20 geplant, ohne Uhrzeit); Carrots endeten am 11/26 02:59 UTC. Moro und Lucky Board endeten am 11/19 02:59 UTC; Nebenstory und Case Files laufen bis 12/10 02:59 UTC. Last verified 2026-12-03, Asia/Shanghai."
+      "answer": "Jüngster Patch: Der Patch vom 11/20 (Fr) ist abgeschlossen; sein Fenster 08:30–09:30 UTC (16:30–17:30 Asia/Shanghai) ist beendet. Neuestes: Die Wartung am 11/19 ist abgeschlossen. Angekündigt war 03:00–10:00 UTC (11:00–18:00 Asia/Shanghai); sie endete vorzeitig um 09:30 UTC (17:30 Asia/Shanghai). Die Entschädigung war Leif ×6 ins Postfach, 7 Tage; der Abholzeitraum endete am 11/20 14:59 UTC (22:59 Asia/Shanghai), ist also Vergangenheit und keine Aufforderung, jetzt abzuholen. Version 8.7 2. Teil: Die 2-Leif-Mail endete am 11/21 10:30 UTC; der Rate-up von Bunny Girl Maid Cecilia & Covert Service läuft 11/26 03:00 – 12/17 02:59 UTC (jetzt geöffnet); Call of Chaos S2 läuft nach der Wartung – 12/10 02:59 UTC; sieben Helden wurden nach der Wartung angepasst. Das 3.000-Tage-Kommentar-Event endete am 11/18 14:59 UTC (2 Leif am 11/20 geplant, ohne Uhrzeit); Carrots endeten am 11/26 02:59 UTC. Moro und Lucky Board endeten am 11/19 02:59 UTC; Nebenstory und Case Files laufen bis 12/10 02:59 UTC. Last verified 2026-12-04, Asia/Shanghai."
     },
     "fr": {
       "title": "Mises à jour Epic Seven — héros et événements",
@@ -12418,9 +12470,9 @@ export const CONTENT = {
           null
         ]
       ],
-      "cont": "Journal vivant — Last verified 2026-12-03, Asia/Shanghai. Mis à jour lorsqu’une publication officielle STOVE/Steam change une date ou un statut.",
+      "cont": "Journal vivant — Last verified 2026-12-04, Asia/Shanghai. Mis à jour lorsqu’une publication officielle STOVE/Steam change une date ou un statut.",
       "img_alt": "Capture d'écran de la boutique Steam pour Epic Seven — citation du CDN Steam",
-      "answer": "Correctif le plus récent : le correctif du 11/20 (ven) est terminé ; sa fenêtre 08:30–09:30 UTC (16:30–17:30 Asia/Shanghai) est close. Dernier point : la maintenance du 11/19 est terminée. Elle était annoncée pour 03:00–10:00 UTC (11:00–18:00 Asia/Shanghai) et s’est achevée en avance à 09:30 UTC (17:30 Asia/Shanghai). La compensation était Leif ×6 en boîte aux lettres, conservation 7 jours ; la période de récupération a pris fin le 11/20 14:59 UTC (22:59 Asia/Shanghai), c’est donc du passé et non une consigne de récupérer maintenant. Version 8.7 2e partie : la collecte des 2 Leif par mail a pris fin le 11/21 10:30 UTC ; le rate-up de Bunny Girl Maid Cecilia & Covert Service court du 11/26 03:00 au 12/17 02:59 UTC (désormais ouvert) ; Call of Chaos S2 court après la maintenance – 12/10 02:59 UTC ; sept héros ont été ajustés après la maintenance. L’événement commentaire des 3 000 jours a pris fin le 11/18 14:59 UTC (2 Leif prévus le 11/20, sans heure) ; les carottes ont pris fin le 11/26 02:59 UTC. Moro et Lucky Board ont pris fin le 11/19 02:59 UTC ; l’histoire annexe et Case Files vont jusqu’au 12/10 02:59 UTC. Last verified 2026-12-03, Asia/Shanghai."
+      "answer": "Correctif le plus récent : le correctif du 11/20 (ven) est terminé ; sa fenêtre 08:30–09:30 UTC (16:30–17:30 Asia/Shanghai) est close. Dernier point : la maintenance du 11/19 est terminée. Elle était annoncée pour 03:00–10:00 UTC (11:00–18:00 Asia/Shanghai) et s’est achevée en avance à 09:30 UTC (17:30 Asia/Shanghai). La compensation était Leif ×6 en boîte aux lettres, conservation 7 jours ; la période de récupération a pris fin le 11/20 14:59 UTC (22:59 Asia/Shanghai), c’est donc du passé et non une consigne de récupérer maintenant. Version 8.7 2e partie : la collecte des 2 Leif par mail a pris fin le 11/21 10:30 UTC ; le rate-up de Bunny Girl Maid Cecilia & Covert Service court du 11/26 03:00 au 12/17 02:59 UTC (désormais ouvert) ; Call of Chaos S2 court après la maintenance – 12/10 02:59 UTC ; sept héros ont été ajustés après la maintenance. L’événement commentaire des 3 000 jours a pris fin le 11/18 14:59 UTC (2 Leif prévus le 11/20, sans heure) ; les carottes ont pris fin le 11/26 02:59 UTC. Moro et Lucky Board ont pris fin le 11/19 02:59 UTC ; l’histoire annexe et Case Files vont jusqu’au 12/10 02:59 UTC. Last verified 2026-12-04, Asia/Shanghai."
     },
     "pl": {
       "title": "Aktualizacje Epic Seven — bohaterowie i wydarzenia",
@@ -12546,9 +12598,9 @@ export const CONTENT = {
           null
         ]
       ],
-      "cont": "Dziennik na żywo — Last verified 2026-12-03, Asia/Shanghai. Aktualizowany, gdy oficjalny wpis STOVE/Steam zmieni datę lub status.",
+      "cont": "Dziennik na żywo — Last verified 2026-12-04, Asia/Shanghai. Aktualizowany, gdy oficjalny wpis STOVE/Steam zmieni datę lub status.",
       "img_alt": "Zrzut ekranu ze sklepu Steam dla Epic Seven — cytat z CDN Steam",
-      "answer": "Najnowszy patch: patch z 11/20 (pt) jest zakończony; jego okno 08:30–09:30 UTC (16:30–17:30 Asia/Shanghai) dobiegło końca. Najnowsze: konserwacja 11/19 jest zakończona. Ogłoszono ją na 03:00–10:00 UTC (11:00–18:00 Asia/Shanghai), a zakończyła się wcześniej o 09:30 UTC (17:30 Asia/Shanghai). Rekompensata to Leif ×6 do skrzynki, 7 dni; okres odbioru zakończył się 11/20 14:59 UTC (22:59 Asia/Shanghai), więc to przeszłość, a nie polecenie odbioru teraz. Version 8.7 część 2: odbiór 2 Leif z maila zakończył się 11/21 10:30 UTC; rate-up Bunny Girl Maid Cecilia & Covert Service trwa 11/26 03:00 – 12/17 02:59 UTC (teraz otwarty); Call of Chaos S2 trwa po konserwacji – 12/10 02:59 UTC; siedmiu bohaterów zmieniono po konserwacji. Wydarzenie komentarzy 3000 dni zakończyło się 11/18 14:59 UTC (2 Leif zaplanowane na 11/20, bez godziny); marchewki zakończyły się 11/26 02:59 UTC. Moro i Lucky Board zakończyły się 11/19 02:59 UTC; historia poboczna i Case Files trwają do 12/10 02:59 UTC. Last verified 2026-12-03, Asia/Shanghai."
+      "answer": "Najnowszy patch: patch z 11/20 (pt) jest zakończony; jego okno 08:30–09:30 UTC (16:30–17:30 Asia/Shanghai) dobiegło końca. Najnowsze: konserwacja 11/19 jest zakończona. Ogłoszono ją na 03:00–10:00 UTC (11:00–18:00 Asia/Shanghai), a zakończyła się wcześniej o 09:30 UTC (17:30 Asia/Shanghai). Rekompensata to Leif ×6 do skrzynki, 7 dni; okres odbioru zakończył się 11/20 14:59 UTC (22:59 Asia/Shanghai), więc to przeszłość, a nie polecenie odbioru teraz. Version 8.7 część 2: odbiór 2 Leif z maila zakończył się 11/21 10:30 UTC; rate-up Bunny Girl Maid Cecilia & Covert Service trwa 11/26 03:00 – 12/17 02:59 UTC (teraz otwarty); Call of Chaos S2 trwa po konserwacji – 12/10 02:59 UTC; siedmiu bohaterów zmieniono po konserwacji. Wydarzenie komentarzy 3000 dni zakończyło się 11/18 14:59 UTC (2 Leif zaplanowane na 11/20, bez godziny); marchewki zakończyły się 11/26 02:59 UTC. Moro i Lucky Board zakończyły się 11/19 02:59 UTC; historia poboczna i Case Files trwają do 12/10 02:59 UTC. Last verified 2026-12-04, Asia/Shanghai."
     }
   },
   "/maintenance/": {
@@ -16582,7 +16634,7 @@ export const CONTENT = {
       "meta": "Current Epic Seven Foundry quest and event deadlines — Catalyst Search ended 3 December 2026, 02:59 UTC, while Dirge Rewind, Palace Maid, and Case Files continue — and how they differ on a transferred legacy account.",
       "h1": "Epic Seven Foundry Quests — Current Events and Deadlines",
       "lead": "Foundry quests follow a Steam-era rhythm: story unlocks, daily and weekly loops, and launch-window event hubs. Use the in-game clock and STOVE notices for timers, not this page. Foundry characters track quests separately from legacy Heirs.",
-      "answer": "Catalyst Search ended 3 December 2026, 02:59 UTC (10:59 Asia/Shanghai); leftover Ruins Exploration Coins were removed when it closed. Case Files continue through 10 December; Dirge of the End: Rewind and Daily Life of a Palace Maid continue through 17 December — they did not end with Catalyst Search. Start with expiring claims, then daily summons and case clues.",
+      "answer": "Catalyst Search ended 3 December 2026, 02:59 UTC (10:59 Asia/Shanghai); leftover Ruins Exploration Coins were removed when it closed. Case Files continue through 10 December; Dirge of the End: Rewind and Daily Life of a Palace Maid continue through 17 December — they did not end with Catalyst Search. Official End-of-Year Full Buffs (STOVE 14657753) will not be held on the Foundry server; legacy-server windows are on the updates log. Start with expiring claims, then daily summons and case clues.",
       "img_alt": "Self-drawn quest rhythm diagram: main, daily, weekly, events",
       "img_ss_alt": "Official Steam screenshot of Epic Seven world presentation — Steam CDN",
       "main_h2": "Main story",
@@ -16673,7 +16725,7 @@ export const CONTENT = {
       "meta": "파운드리 퀘스트 ≠ Steam 이전 후 레거시 진행. 일일/주간 리듬 + 파운드리 캘린더. STOVE 인용. 비공식.",
       "h1": "Foundry 퀘스트 — 일일 / 주간 vs 레거시",
       "lead": "Epic Seven Steam 시대 퀘스트 리듬: 스토리 해금, 일일/주간 루프, 런칭 창 이벤트 허브. 타이머는 인게임 시계와 STOVE 공지를 따르며 이 비공식 페이지가 아닙니다. 파운드리 캐릭 퀘스트는 레거시 후계자와 별도로 집계됩니다.",
-      "answer": "만료되는 보상부터 확인한 뒤 일일 소환과 사건 단서를 진행하세요. 아래5개는 현재 파운드리 계획이며 모든 게임 일일 퀘스트 목록은 아닙니다.",
+      "answer": "만료되는 보상부터 확인한 뒤 일일 소환과 사건 단서를 진행하세요. 아래5개는 현재 파운드리 계획이며 모든 게임 일일 퀘스트 목록은 아닙니다. 공식 연말 Full Buffs(STOVE 14657753)는 Foundry 서버에서 개최되지 않습니다.",
       "img_alt": "메인/일일/주간/이벤트 퀘스트 리듬 자작 도해",
       "img_ss_alt": "Epic Seven 공식 Steam 스크린샷 — Steam CDN",
       "main_h2": "메인 스토리",
@@ -16847,7 +16899,7 @@ export const CONTENT = {
       "meta": "Foundry 任務 ≠ Steam 轉移後的原服進度。每日／每週節奏 + Foundry 日程。引述 STOVE。非官方。",
       "h1": "Foundry 任務 — 每日／每週 vs 原服",
       "lead": "Epic Seven Steam 時代任務節奏：劇情解鎖、每日／每週循環，以及上架窗口活動入口。計時以遊戲內時鐘與 STOVE 公告為準，不是本非官方頁。Foundry 角色任務與原服繼承人分開計算。",
-      "answer": "先處理即將到期的領取，再做每日召喚和案件線索。這份5項清單針對當期Foundry路線，不是全部遊戲每日任務。",
+      "answer": "先處理即將到期的領取，再做每日召喚和案件線索。這份5項清單針對當期Foundry路線，不是全部遊戲每日任務。官方年末 Full Buffs（STOVE 14657753）不在 Foundry 伺服器舉辦。",
       "img_alt": "主線／每日／每週／活動節奏自繪圖",
       "img_ss_alt": "Epic Seven 官方 Steam 截圖 — Steam CDN",
       "main_h2": "主線劇情",
@@ -16936,7 +16988,7 @@ export const CONTENT = {
       "meta": "เควส Foundry ≠ ความคืบหน้า Legacy หลังย้ายผ่าน Steam จังหวะรายวัน/รายสัปดาห์ + ปฏิทิน Foundry อ้างอิง STOVE ไม่เป็นทางการ",
       "h1": "เควส Foundry — รายวัน / รายสัปดาห์ vs Legacy",
       "lead": "จังหวะเควสยุค Steam ของ Epic Seven: การปลดล็อกเนื้อเรื่อง ลูปรายวัน/รายสัปดาห์ และศูนย์รวมอีเวนต์ช่วงเปิดตัว ไทม์เมอร์เป็นไปตามนาฬิกาในเกมและประกาศ STOVE ไม่ใช่หน้านี้ที่ไม่เป็นทางการ ตัวละคร Foundry ติดตามเควสแยกจาก Heirs เดิม",
-      "answer": "เริ่มของใกล้หมดเวลา แล้วซัมมอนรายวันและเบาะแสคดี เช็กลิสต์5งานนี้ใช้วางแผนช่วง Foundry ปัจจุบัน ไม่ใช่ภารกิจรายวันทั้งหมดในเกม",
+      "answer": "เริ่มของใกล้หมดเวลา แล้วซัมมอนรายวันและเบาะแสคดี เช็กลิสต์5งานนี้ใช้วางแผนช่วง Foundry ปัจจุบัน ไม่ใช่ภารกิจรายวันทั้งหมดในเกม อีเวนต์ Full Buffs สิ้นปีทางการ (STOVE 14657753) จะไม่จัดบนเซิร์ฟเวอร์ Foundry",
       "img_alt": "แผนภาพจังหวะเควสที่วาดเอง: เนื้อเรื่องหลัก, รายวัน, รายสัปดาห์, อีเวนต์",
       "img_ss_alt": "ภาพหน้าจอ Steam ทางการที่แสดงการนำเสนอโลกของ Epic Seven — Steam CDN",
       "main_h2": "เนื้อเรื่องหลัก",

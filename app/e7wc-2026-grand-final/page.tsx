@@ -47,6 +47,9 @@ export default function Page() {
         Official STOVE notices reopened{' '}
         <time dateTime="2026-12-01">2026-12-01</time> (Asia/Shanghai), including
         the official results post published 30 Nov 2026, 10:00 UTC (STOVE 14657729).
+        The 2 Leif send date in STOVE 14650455 was re-checked{' '}
+        <time dateTime="2026-12-04">2026-12-04</time> (Asia/Shanghai); no delivery
+        hour or later arrival confirmation was published.
       </p>
       <p className="quick-answer">
         <strong>Official result: the E7WC 2026 champion is Heir Keith. </strong>
@@ -57,6 +60,9 @@ export default function Page() {
         Nov 2026, 03:00 UTC. The cheer comment event ended 28 Nov 2026, 09:00
         UTC. Official rewards of 2 Leif for eligible participants will be sent
         to the in-game mailbox on 2026/12/4 (Fri). Storage period: 7 days.
+        Today is that official send date. No delivery hour was published, and
+        no later official post confirming arrival was found at this check —
+        this is not confirmation that the mail is already in your inbox.
       </p>
       <nav className="anchor-nav" aria-label="On this page">
         <a href="#results">Official results</a>
@@ -153,8 +159,10 @@ export default function Page() {
         </ul>
         <h3>Reward</h3>
         <p>
-          All participants: 2 Leif. Rewards will be sent to the in-game mailbox
-          on 2026/12/4 (Fri). Storage period: 7 days.
+          All participants: 2 Leif. Official text: rewards will be sent to the
+          in-game mailbox on 2026/12/4 (Fri). Storage period: 7 days. Today is
+          that official send date. No delivery hour was published, and this is
+          not confirmation that the mail is already in your inbox.
         </p>
         <h3>Please note</h3>
         <ul>

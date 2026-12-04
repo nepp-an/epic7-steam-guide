@@ -13,7 +13,7 @@ const CARDS = [
     id: 'e7wc-grand-final',
     status: 'Ended',
     title: 'E7WC 2026 Grand Final cheer comment event',
-    lead: 'Official STOVE results (30 Nov 2026, 10:00 UTC): the E7WC 2026 champion is Keith, with a $50,000 USD prize and special champion rewards. The cheer comment event ended 28 November 2026. Eligible participants receive 2 Leif on 4 December, stored for 7 days. Rewatch is on the official Epic Seven YouTube channel.',
+    lead: 'Official STOVE results (30 Nov 2026, 10:00 UTC): the E7WC 2026 champion is Keith, with a $50,000 USD prize and special champion rewards. The cheer comment event ended 28 November 2026. Official send date for eligible participants’ 2 Leif is 4 December, stored 7 days; no delivery hour was published, and this is not confirmation the mail is already in the inbox. Rewatch is on the official Epic Seven YouTube channel.',
     href: '/e7wc-2026-grand-final/',
     link: 'E7WC 2026 Grand Final and cheer comment page',
   },
