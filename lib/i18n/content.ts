@@ -13751,6 +13751,14 @@ export const CONTENT = {
       "dom": "Apex: epicsevensteam.com (Cloudflare Registrar → Cloudflare Pages, project epicsevensteam, branch master).",
       "contact_h2": "Contact",
       "contact": "privacy@epicsevensteam.com (Cloudflare Email Routing → site operator). Do not send passwords.",
+      "how_h2": "How pages are maintained",
+      "how": [
+        "Living pages such as banners, updates, maintenance, and the Foundry calendar are updated from publicly posted official notices. We cite those posts and do not invent dates, compensation, or unpublished rates.",
+        "The guide is published in 10 languages. When a locale page covers a schedule, it should match the same official facts as the English page.",
+        "If official information changes, follow the official notice even if a page here has not yet been refreshed. Send a correction from the Contact page if you spot a mismatch."
+      ],
+      "legal_h2": "Privacy, terms, and contact",
+      "legal": "How advertising and server logs work is explained in the Privacy policy. The Terms of use describe what this unofficial guide is and is not. To write to the site operator, use the Contact page or privacy@epicsevensteam.com. Do not send passwords.",
       "off_h2": "Official destinations"
     },
     "ko": {
@@ -13775,6 +13783,14 @@ export const CONTENT = {
       "dom": "Apex: epicsevensteam.com (Cloudflare Registrar → Cloudflare Pages, 프로젝트 epicsevensteam, 브랜치 master).",
       "contact_h2": "연락",
       "contact": "privacy@epicsevensteam.com (Cloudflare Email Routing → 운영자). 비밀번호를 보내지 마세요.",
+      "how_h2": "페이지를 유지하는 방식",
+      "how": [
+        "배너, 업데이트, 점검, 파운드리 캘린더 같은 활페이지는 공개된 공식 공지를 바탕으로 갱신합니다. 해당 공지를 인용하며 날짜, 보상, 미공개 확률을 만들어 내지 않습니다.",
+        "이 가이드는 10개 언어로 제공됩니다. 로케일 페이지가 일정을 다룰 때는 영어 페이지와 같은 공식 사실을 따라야 합니다.",
+        "공식 정보가 바뀌면, 이 사이트의 페이지가 아직 갱신되지 않았더라도 공식 공지를 따르세요. 불일치를 발견하면 연락 페이지로 수정을 보내 주세요."
+      ],
+      "legal_h2": "개인정보, 약관, 연락",
+      "legal": "광고와 서버 로그의 작동 방식은 개인정보 페이지에 설명되어 있습니다. 이용약관은 이 비공식 가이드가 무엇이고 무엇이 아닌지를 정합니다. 운영자에게 쓰려면 연락 페이지 또는 privacy@epicsevensteam.com을 이용하세요. 비밀번호는 보내지 마세요.",
       "off_h2": "공식 목적지"
     },
     "ja": {
@@ -13799,6 +13815,14 @@ export const CONTENT = {
       "dom": "Apex: epicsevensteam.com（Cloudflare Registrar → Cloudflare Pages、プロジェクト epicsevensteam、ブランチ master）。",
       "contact_h2": "連絡",
       "contact": "privacy@epicsevensteam.com（Cloudflare Email Routing → 運営）。パスワードは送らないでください。",
+      "how_h2": "ページの更新方針",
+      "how": [
+        "バナー、更新、メンテナンス、ファウンドリカレンダーなどのliving pageは、公開されている公式告知をもとに更新します。それらの告知を引用し、日付、補償、未公開の確率は作りません。",
+        "このガイドは10言語で公開しています。ロケールページが日程を扱う場合、英語ページと同じ公式事実に揃えるべきです。",
+        "公式情報が変わった場合、こちらのページがまだ更新されていなくても公式告知に従ってください。食い違いを見つけたら、お問い合わせページから訂正を送ってください。"
+      ],
+      "legal_h2": "プライバシー、利用規約、連絡",
+      "legal": "広告とサーバーログの扱いはプライバシーのページで説明しています。利用規約は、この非公式ガイドが何であり何でないかを定めています。運営者へ書くには、お問い合わせページまたは privacy@epicsevensteam.com を使ってください。パスワードは送らないでください。",
       "off_h2": "公式先"
     },
     "zh-tw": {
@@ -13823,6 +13847,14 @@ export const CONTENT = {
       "dom": "Apex：epicsevensteam.com（Cloudflare Registrar → Cloudflare Pages，專案 epicsevensteam，分支 master）。",
       "contact_h2": "聯絡",
       "contact": "privacy@epicsevensteam.com（Cloudflare Email Routing → 站長）。請勿寄密碼。",
+      "how_h2": "頁面如何維護",
+      "how": [
+        "卡池、更新、維護與 Foundry 日曆等活頁，會依公開的官方公告更新。我們引用這些公告，不編造日期、補償或未公布的機率。",
+        "本指南以 10 種語言發布。當語系頁面涵蓋時程時，應與英文頁使用相同的官方事實。",
+        "若官方資訊有變，即使本站頁面尚未更新，仍請以官方公告為準。若發現不符，請從聯絡頁回報更正。"
+      ],
+      "legal_h2": "隱私、條款與聯絡",
+      "legal": "廣告與伺服器紀錄的作法說明於隱私權頁面。使用條款說明本非官方指南是什麼、不是什麼。要寫信給站長，請用聯絡頁或 privacy@epicsevensteam.com。請勿寄密碼。",
       "off_h2": "官方目的地"
     },
     "th": {
@@ -13847,6 +13879,14 @@ export const CONTENT = {
       "dom": "Apex: epicsevensteam.com (Cloudflare Registrar → Cloudflare Pages, โปรเจกต์ epicsevensteam, branch master)",
       "contact_h2": "ติดต่อ",
       "contact": "privacy@epicsevensteam.com (Cloudflare Email Routing → ผู้ดูแลเว็บไซต์) อย่าส่งรหัสผ่านมา",
+      "how_h2": "วิธีดูแลหน้าเว็บ",
+      "how": [
+        "หน้าที่มีชีวิต เช่น แบนเนอร์ อัปเดต บำรุงรักษา และปฏิทิน Foundry อัปเดตจากประกาศทางการที่เผยแพร่ต่อสาธารณะ เราอ้างประกาศเหล่านั้น และไม่สร้างวัน เวลา ค่าชดเชย หรืออัตราที่ยังไม่เผยแพร่",
+        "ไกด์นี้เผยแพร่ 10 ภาษา เมื่อหน้าภาษาใดครอบคลุมตาราง ควรตรงกับข้อเท็จจริงทางการเดียวกับหน้าภาษาอังกฤษ",
+        "หากข้อมูลทางการเปลี่ยน ให้ยึดประกาศทางการแม้หน้าในเว็บนี้ยังไม่ได้อัปเดต หากพบความไม่ตรงกัน ส่งการแก้ไขจากหน้าติดต่อ"
+      ],
+      "legal_h2": "ความเป็นส่วนตัว ข้อกำหนด และการติดต่อ",
+      "legal": "วิธีทำงานของโฆษณาและบันทึกเซิร์ฟเวอร์อธิบายไว้ในหน้าความเป็นส่วนตัว ข้อกำหนดการใช้งานบอกว่าไกด์อย่างไม่เป็นทางการนี้เป็นอะไรและไม่เป็นอะไร หากจะเขียนถึงผู้ดูแลเว็บ ใช้หน้าติดต่อหรือ privacy@epicsevensteam.com อย่าส่งรหัสผ่าน",
       "off_h2": "ปลายทางทางการ"
     },
     "es": {
@@ -13871,6 +13911,14 @@ export const CONTENT = {
       "dom": "Apex: epicsevensteam.com (Cloudflare Registrar → Cloudflare Pages, proyecto epicsevensteam, rama master).",
       "contact_h2": "Contacto",
       "contact": "privacy@epicsevensteam.com (Cloudflare Email Routing → operador del sitio). No envíes contraseñas.",
+      "how_h2": "Cómo se mantienen las páginas",
+      "how": [
+        "Las páginas vivas como banners, actualizaciones, mantenimiento y el calendario de Foundry se actualizan a partir de avisos oficiales publicados. Citamos esos avisos y no inventamos fechas, compensaciones ni tasas no publicadas.",
+        "La guía se publica en 10 idiomas. Cuando una página de idioma cubre un calendario, debe coincidir con los mismos hechos oficiales que la página en inglés.",
+        "Si la información oficial cambia, sigue el aviso oficial aunque una página de este sitio aún no se haya actualizado. Envía una corrección desde Contacto si ves una discrepancia."
+      ],
+      "legal_h2": "Privacidad, términos y contacto",
+      "legal": "Cómo funcionan la publicidad y los registros del servidor se explica en la política de privacidad. Los Términos de uso describen qué es y qué no es esta guía no oficial. Para escribir al operador del sitio, usa Contacto o privacy@epicsevensteam.com. No envíes contraseñas.",
       "off_h2": "Destinos oficiales"
     },
     "pt": {
@@ -13895,6 +13943,14 @@ export const CONTENT = {
       "dom": "Apex: epicsevensteam.com (Cloudflare Registrar → Cloudflare Pages, projeto epicsevensteam, branch master).",
       "contact_h2": "Contato",
       "contact": "privacy@epicsevensteam.com (Cloudflare Email Routing → operador do site). Não envie senhas.",
+      "how_h2": "Como as páginas são mantidas",
+      "how": [
+        "Páginas vivas como banners, atualizações, manutenção e o calendário do Foundry são atualizadas a partir de avisos oficiais publicados. Citamos esses avisos e não inventamos datas, compensações nem taxas não publicadas.",
+        "O guia é publicado em 10 idiomas. Quando uma página de idioma cobre um calendário, deve coincidir com os mesmos fatos oficiais da página em inglês.",
+        "Se a informação oficial mudar, siga o aviso oficial mesmo que uma página neste site ainda não tenha sido atualizada. Envie uma correção pela página de Contato se notar uma divergência."
+      ],
+      "legal_h2": "Privacidade, termos e contato",
+      "legal": "Como funcionam a publicidade e os registros do servidor está explicado na política de privacidade. Os Termos de uso descrevem o que este guia não oficial é e o que não é. Para escrever ao operador do site, use Contato ou privacy@epicsevensteam.com. Não envie senhas.",
       "off_h2": "Destinos oficiais"
     },
     "de": {
@@ -13919,6 +13975,14 @@ export const CONTENT = {
       "dom": "Apex: epicsevensteam.com (Cloudflare Registrar → Cloudflare Pages, Projekt epicsevensteam, Branch master).",
       "contact_h2": "Kontakt",
       "contact": "privacy@epicsevensteam.com (Cloudflare Email Routing → Seitenbetreiber). Sende keine Passwörter.",
+      "how_h2": "Wie Seiten aktuell gehalten werden",
+      "how": [
+        "Lebende Seiten wie Banner, Updates, Wartung und der Foundry-Kalender werden anhand öffentlich veröffentlichter offizieller Hinweise aktualisiert. Wir zitieren diese Hinweise und erfinden keine Daten, Entschädigungen oder unveröffentlichten Raten.",
+        "Der Guide erscheint in 10 Sprachen. Wenn eine Sprachseite einen Zeitplan behandelt, soll sie denselben offiziellen Fakten entsprechen wie die englische Seite.",
+        "Ändert sich offizielle Information, folge dem offiziellen Hinweis, auch wenn eine Seite hier noch nicht aktualisiert wurde. Schicke eine Korrektur über die Kontaktseite, wenn dir eine Abweichung auffällt."
+      ],
+      "legal_h2": "Datenschutz, Bedingungen und Kontakt",
+      "legal": "Wie Werbung und Serverprotokolle funktionieren, erklärt die Datenschutzerklärung. Die Nutzungsbedingungen beschreiben, was dieser inoffizielle Guide ist und was nicht. Um dem Seitenbetreiber zu schreiben, nutze die Kontaktseite oder privacy@epicsevensteam.com. Sende keine Passwörter.",
       "off_h2": "Offizielle Ziele"
     },
     "fr": {
@@ -13943,6 +14007,14 @@ export const CONTENT = {
       "dom": "Apex : epicsevensteam.com (Cloudflare Registrar → Cloudflare Pages, projet epicsevensteam, branche master).",
       "contact_h2": "Contact",
       "contact": "privacy@epicsevensteam.com (Cloudflare Email Routing → opérateur du site). N'envoyez pas de mots de passe.",
+      "how_h2": "Comment les pages sont tenues à jour",
+      "how": [
+        "Les pages vivantes telles que les bannières, les mises à jour, la maintenance et le calendrier Foundry sont actualisées à partir d'avis officiels publiés. Nous citons ces avis et n'inventons ni dates, ni indemnités, ni taux non publiés.",
+        "Le guide est publié en 10 langues. Lorsqu'une page de langue couvre un calendrier, elle doit correspondre aux mêmes faits officiels que la page anglaise.",
+        "Si l'information officielle change, suivez l'avis officiel même si une page ici n'a pas encore été mise à jour. Envoyez une correction depuis la page Contact si vous voyez un écart."
+      ],
+      "legal_h2": "Confidentialité, conditions et contact",
+      "legal": "Le fonctionnement de la publicité et des journaux serveur est expliqué dans la page de confidentialité. Les Conditions d'utilisation décrivent ce qu'est et n'est pas ce guide non officiel. Pour écrire à l'opérateur du site, utilisez Contact ou privacy@epicsevensteam.com. N'envoyez pas de mots de passe.",
       "off_h2": "Destinations officielles"
     },
     "pl": {
@@ -13967,231 +14039,380 @@ export const CONTENT = {
       "dom": "Apex: epicsevensteam.com (Cloudflare Registrar → Cloudflare Pages, projekt epicsevensteam, gałąź master).",
       "contact_h2": "Kontakt",
       "contact": "privacy@epicsevensteam.com (Cloudflare Email Routing → operator strony). Nie wysyłaj haseł.",
+      "how_h2": "Jak strony są utrzymywane",
+      "how": [
+        "Żywe strony, takie jak bannery, aktualizacje, konserwacja i kalendarz Foundry, są odświeżane na podstawie publicznie opublikowanych oficjalnych komunikatów. Cytujemy te wpisy i nie wymyślamy dat, odszkodowań ani nieopublikowanych szans.",
+        "Poradnik ukazuje się w 10 językach. Gdy strona językowa opisuje harmonogram, powinna być zgodna z tymi samymi oficjalnymi faktami co strona angielska.",
+        "Jeśli oficjalne informacje się zmienią, stosuj się do oficjalnego komunikatu nawet wtedy, gdy strona tutaj nie została jeszcze odświeżona. Wyślij korektę ze strony Kontakt, jeśli zauważysz rozbieżność."
+      ],
+      "legal_h2": "Prywatność, regulamin i kontakt",
+      "legal": "To, jak działają reklamy i dzienniki serwera, wyjaśnia strona prywatności. Regulamin opisuje, czym ten nieoficjalny poradnik jest, a czym nie jest. Aby napisać do operatora strony, użyj strony Kontakt lub adresu privacy@epicsevensteam.com. Nie wysyłaj haseł.",
       "off_h2": "Oficjalne miejsca"
     }
   },
   "/contact/": {
-    "en": {
-      "title": "Contact",
-      "meta": "Contact the independent Epic Seven Steam guide at privacy@epicsevensteam.com. Not Smilegate, STOVE, or Steam.",
-      "h1": "Contact",
-      "lead": "Epic Seven Steam Guide on epicsevensteam.com is an independent player information site. It is not operated by Smilegate, STOVE, Valve, or Steam.",
-      "scope_h2": "What to write about",
-      "scope": [
-        "Feedback about this site.",
-        "Corrections to steps, dates, or citations published here.",
-        "Privacy questions about epicsevensteam.com."
-      ],
-      "limits_h2": "What not to send",
-      "limits": [
-        "Do not send passwords or payment details.",
-        "We do not buy or sell accounts, codes, or in-game items.",
-        "We cannot recover Smilegate, STOVE, or Steam accounts, and we do not process game payments."
-      ],
-      "contact_h2": "Email",
-      "contact": "Messages reach the site operator through Cloudflare Email Routing. Write only about this site.",
-      "about_link": "About",
-      "privacy_link": "Privacy"
+      "en": {
+        "title": "Contact",
+        "meta": "Contact the independent unofficial Epic Seven Steam Guide at privacy@epicsevensteam.com. Not official Smilegate, STOVE, or Steam support.",
+        "h1": "Contact",
+        "lead": "Epic Seven Steam Guide on epicsevensteam.com is a free, independent, unofficial player guide for Epic Seven on Steam. It is not operated by Smilegate, STOVE, Valve, or Steam, and it cannot act as official customer service.",
+        "lead2": "The only public address for this site is privacy@epicsevensteam.com. Mail is forwarded to the site operator through Cloudflare Email Routing. There is no phone number, chat, postal address, or second public inbox.",
+        "scope_h2": "What to write about",
+        "scope": [
+          "Feedback on this unofficial guide, including unclear wording or a broken layout.",
+          "Corrections to steps, dates, citations, or translations published here. Include the page URL, what looks wrong, and a link to the official STOVE or Steam source if you have one.",
+          "Questions about how this site's own tools are written — the Steam transfer walkthrough, the Foundry calendar, or Case Files — not official tickets about your game account.",
+          "Privacy questions about epicsevensteam.com, including advertising cookies described on the Privacy policy."
+        ],
+        "how_h2": "How to write",
+        "how": [
+          "Use privacy@epicsevensteam.com only. Do not send passwords, payment details, login QR codes, or copies of invoices for us to process.",
+          "Write in a language used on this site if you can. Describe the page and the official source clearly so the operator can check the public notice.",
+          "We may not be able to answer every message, and we do not promise a response time. Off-topic mail, account-recovery requests, and sales offers may be ignored."
+        ],
+        "limits_h2": "What not to send",
+        "limits": [
+          "Do not send passwords, payment details, or other credentials.",
+          "We do not buy or sell accounts, codes, or in-game currency, and we will not broker those deals.",
+          "We cannot recover, unbind, or transfer Smilegate, STOVE, or Steam accounts, and we do not process game payments or refunds."
+        ],
+        "official_h2": "Official support — not this site",
+        "official": [
+          "For account recovery, payments, refunds, bans, or in-game bugs, contact official STOVE customer service or Steam support. This site cannot open, escalate, or decide those requests.",
+          "Official store and FAQ links are listed below and also appear in the site footer."
+        ],
+        "off_cs": "Official STOVE customer service",
+        "off_faq": "Official STOVE Steam FAQ",
+        "off_store": "Official Steam store",
+        "contact_h2": "Email",
+        "contact": "Messages reach the site operator through Cloudflare Email Routing. Write only about this site. See also the About page, Privacy policy, and Terms of use."
+      },
+      "ko": {
+        "title": "연락",
+        "meta": "독립 비공식 Epic Seven Steam 가이드 연락처는 privacy@epicsevensteam.com 입니다. 공식 Smilegate, STOVE, Steam 고객센터가 아닙니다.",
+        "h1": "연락",
+        "lead": "epicsevensteam.com의 Epic Seven Steam Guide는 Steam용 에픽세븐을 위한 무료 독립 비공식 플레이어 가이드입니다. Smilegate, STOVE, Valve, Steam이 운영하지 않으며 공식 고객센터 역할을 할 수 없습니다.",
+        "lead2": "이 사이트의 공개 주소는 privacy@epicsevensteam.com뿐입니다. 메일은 Cloudflare Email Routing으로 운영자에게 전달됩니다. 전화번호, 채팅, 우편 주소, 두 번째 공개 받은편지함은 없습니다.",
+        "scope_h2": "문의 범위",
+        "scope": [
+          "이 비공식 가이드에 대한 의견, 분명하지 않은 문장이나 깨진 레이아웃을 포함합니다.",
+          "여기에 게시된 절차, 날짜, 인용, 번역의 수정. 페이지 URL, 잘못된 점, 가능하면 공식 STOVE 또는 Steam 출처 링크를 함께 적어 주세요.",
+          "이 사이트 자체 도구(Steam 이전 안내, 파운드리 캘린더, 케이스 파일)가 어떻게 작성되었는지에 관한 질문. 게임 계정에 대한 공식 티켓은 해당되지 않습니다.",
+          "epicsevensteam.com의 개인정보 문의, 개인정보 페이지에 설명된 광고 쿠키를 포함합니다."
+        ],
+        "how_h2": "작성 방법",
+        "how": [
+          "privacy@epicsevensteam.com만 사용하세요. 비밀번호, 결제 정보, 로그인 QR 코드, 우리가 처리할 청구서 사본을 보내지 마세요.",
+          "가능하면 이 사이트에서 쓰는 언어로 작성하세요. 운영자가 공개 공지를 확인할 수 있도록 페이지와 공식 출처를 분명히 적어 주세요.",
+          "모든 메일에 답할 수 없을 수 있으며 응답 기한을 약속하지 않습니다. 주제와 무관한 메일, 계정 복구 요청, 판매 제의는 무시될 수 있습니다."
+        ],
+        "limits_h2": "보내지 말 것",
+        "limits": [
+          "비밀번호, 결제 정보 또는 기타 자격 증명을 보내지 마세요.",
+          "계정, 코드, 게임 재화를 사거나 팔지 않으며 그런 거래를 중개하지 않습니다.",
+          "Smilegate, STOVE, Steam 계정을 복구·해제·이전할 수 없고, 게임 결제나 환불을 처리하지 않습니다."
+        ],
+        "official_h2": "공식 지원 — 이 사이트가 아님",
+        "official": [
+          "계정 복구, 결제, 환불, 제재, 게임 내 오류는 공식 STOVE 고객센터 또는 Steam 지원에 문의하세요. 이 사이트는 그런 요청을 접수하거나 결정하거나 에스컬레이션할 수 없습니다.",
+          "공식 스토어와 FAQ 링크는 아래에 있으며 사이트 푸터에도 있습니다."
+        ],
+        "off_cs": "공식 STOVE 고객센터",
+        "off_faq": "공식 STOVE Steam FAQ",
+        "off_store": "공식 Steam 스토어",
+        "contact_h2": "이메일",
+        "contact": "메일은 Cloudflare Email Routing으로 사이트 운영자에게 전달됩니다. 이 사이트에 관한 내용만 보내 주세요. 소개, 개인정보, 이용약관 페이지도 참고하세요."
+      },
+      "ja": {
+        "title": "お問い合わせ",
+        "meta": "独立した非公式 Epic Seven Steam ガイドへの連絡先は privacy@epicsevensteam.com です。公式の Smilegate、STOVE、Steam サポートではありません。",
+        "h1": "お問い合わせ",
+        "lead": "epicsevensteam.com の Epic Seven Steam Guide は、Steam版エピックセブン向けの無料・独立・非公式プレイヤーガイドです。Smilegate、STOVE、Valve、Steamが運営するものではなく、公式カスタマーサービスとしては動けません。",
+        "lead2": "本サイトの公開アドレスは privacy@epicsevensteam.com のみです。メールは Cloudflare Email Routing で運営者に転送されます。電話番号、チャット、郵便住所、第二の公開受信箱はありません。",
+        "scope_h2": "受け付ける内容",
+        "scope": [
+          "この非公式ガイドへの意見。わかりにくい文章や崩れたレイアウトを含みます。",
+          "ここに掲載した手順、日付、引用、翻訳の訂正。ページのURL、何が違うか、可能なら公式のSTOVEまたはSteam出典のリンクを添えてください。",
+          "本サイト独自のツール（Steam引き継ぎ案内、ファウンドリカレンダー、ケースファイル）の書き方に関する質問。ゲームアカウントの公式チケットではありません。",
+          "epicsevensteam.com のプライバシーに関する質問。プライバシーページに書いた広告Cookieを含みます。"
+        ],
+        "how_h2": "書き方",
+        "how": [
+          "privacy@epicsevensteam.com のみを使ってください。パスワード、支払い情報、ログイン用QR、当方が処理する請求書の写しは送らないでください。",
+          "できるなら本サイトで使っている言語で書いてください。運営者が公開告知を確認できるよう、ページと公式出典をはっきり書いてください。",
+          "すべてのメッセージに返信できるとは限らず、返信期限も約束しません。本筋と関係ないメール、アカウント復旧の依頼、売買の申し出は無視されることがあります。"
+        ],
+        "limits_h2": "送らないでください",
+        "limits": [
+          "パスワード、支払い情報、その他の認証情報を送らないでください。",
+          "アカウント、コード、ゲーム内通貨の売買は行わず、それらの仲介もしません。",
+          "Smilegate、STOVE、Steamアカウントの復旧、紐付け解除、移管はできず、ゲームの支払いや返金も処理しません。"
+        ],
+        "official_h2": "公式サポート — 本サイトではありません",
+        "official": [
+          "アカウント復旧、支払い、返金、BAN、ゲーム内の不具合は、公式のSTOVEカスタマーサービスまたはSteamサポートへ連絡してください。本サイトはそれらの依頼を受け付け、判断し、上位へ上げることはできません。",
+          "公式ストアとFAQのリンクは以下にあり、フッターにもあります。"
+        ],
+        "off_cs": "公式 STOVE カスタマーサービス",
+        "off_faq": "公式 STOVE Steam FAQ",
+        "off_store": "公式 Steam ストア",
+        "contact_h2": "メール",
+        "contact": "メールは Cloudflare Email Routing でサイト運営者に届きます。このサイトに関する内容だけをお送りください。このサイト、プライバシー、利用規約のページもご覧ください。"
+      },
+      "zh-tw": {
+        "title": "聯絡",
+        "meta": "聯絡獨立非官方 Epic Seven Steam 指南：privacy@epicsevensteam.com。非官方 Smilegate、STOVE 或 Steam 客服。",
+        "h1": "聯絡",
+        "lead": "epicsevensteam.com 上的 Epic Seven Steam Guide 是面向 Steam 版第七史詩的免費、獨立、非官方玩家指南。並非由 Smilegate、STOVE、Valve 或 Steam 營運，也不能充當官方客服。",
+        "lead2": "本站唯一的公開信箱是 privacy@epicsevensteam.com。來信經 Cloudflare Email Routing 轉給站長。沒有電話、即時聊天、郵寄地址或第二個公開收件匣。",
+        "scope_h2": "可以寫什麼",
+        "scope": [
+          "對本非官方指南的意見，包括不清楚的文字或版面問題。",
+          "對本站步驟、日期、引用或翻譯的更正。請附上頁面網址、哪裡有誤，以及若有的話，官方 STOVE 或 Steam 來源連結。",
+          "關於本站自身工具（Steam 轉移說明、Foundry 日曆、案例檔案）如何撰寫的問題，不是你遊戲帳號的官方工單。",
+          "關於 epicsevensteam.com 的隱私問題，包括隱私權頁所述的廣告 Cookie。"
+        ],
+        "how_h2": "如何撰寫",
+        "how": [
+          "只使用 privacy@epicsevensteam.com。請勿寄密碼、付款資料、登入 QR 碼，或要我們代為處理的帳單副本。",
+          "若可以，請用本站使用的語言撰寫。請清楚說明頁面與官方來源，方便站長核對公開公告。",
+          "我們未必能回覆每封信，也不承諾回覆時間。離題來信、帳號復原請求與買賣要約可能被忽略。"
+        ],
+        "limits_h2": "請勿寄送",
+        "limits": [
+          "請勿寄密碼、付款資料或其他憑證。",
+          "我們不買賣帳號、代碼或遊戲內貨幣，也不仲介這類交易。",
+          "我們無法復原、解除綁定或轉移 Smilegate、STOVE 或 Steam 帳號，也不處理遊戲付款或退款。"
+        ],
+        "official_h2": "官方支援 — 不是本站",
+        "official": [
+          "帳號復原、付款、退款、停權或遊戲內錯誤，請聯絡官方 STOVE 客服或 Steam 支援。本站無法受理、升級或決定這些請求。",
+          "官方商店與 FAQ 連結列於下方，也出現在網站頁尾。"
+        ],
+        "off_cs": "官方 STOVE 客服",
+        "off_faq": "官方 STOVE Steam FAQ",
+        "off_store": "官方 Steam 商店",
+        "contact_h2": "電子郵件",
+        "contact": "來信經 Cloudflare Email Routing 轉到站長。請只寫與本站有關的內容。亦可參閱關於、隱私權與使用條款頁面。"
+      },
+      "th": {
+        "title": "ติดต่อ",
+        "meta": "ติดต่อไกด์ Epic Seven บน Steam อย่างอิสระและไม่เป็นทางการได้ที่ privacy@epicsevensteam.com ไม่ใช่ฝ่ายสนับสนุนทางการของ Smilegate, STOVE หรือ Steam",
+        "h1": "ติดต่อ",
+        "lead": "Epic Seven Steam Guide บน epicsevensteam.com เป็นไกด์ผู้เล่นฟรี อิสระ และไม่เป็นทางการสำหรับ Epic Seven บน Steam ไม่ได้ดำเนินการโดย Smilegate, STOVE, Valve หรือ Steam และทำหน้าที่เป็นฝ่ายบริการลูกค้าทางการไม่ได้",
+        "lead2": "ที่อยู่สาธารณะเพียงแห่งเดียวของเว็บนี้คือ privacy@epicsevensteam.com จดหมายถูกส่งต่อถึงผู้ดูแลผ่าน Cloudflare Email Routing ไม่มีเบอร์โทร แชท ที่อยู่ไปรษณีย์ หรือกล่องจดหมายสาธารณะที่สอง",
+        "scope_h2": "เรื่องที่เขียนมาได้",
+        "scope": [
+          "ความเห็นเกี่ยวกับไกด์อย่างไม่เป็นทางการนี้ รวมถึงข้อความที่ไม่ชัดหรือเลย์เอาต์ที่เสีย",
+          "การแก้ไขขั้นตอน วัน เวลา การอ้างอิง หรือคำแปลที่เผยแพร่ที่นี่ โปรดใส่ URL ของหน้า สิ่งที่ดูผิด และลิงก์แหล่ง STOVE หรือ Steam ทางการถ้ามี",
+          "คำถามเกี่ยวกับวิธีที่เครื่องมือของเว็บนี้เขียนไว้ — ขั้นตอนการย้ายไป Steam ปฏิทิน Foundry หรือแฟ้มคดี — ไม่ใช่ตั๋วทางการเกี่ยวกับบัญชีเกมของคุณ",
+          "คำถามความเป็นส่วนตัวเกี่ยวกับ epicsevensteam.com รวมถึงคุกกี้โฆษณาที่อธิบายในหน้าความเป็นส่วนตัว"
+        ],
+        "how_h2": "วิธีเขียน",
+        "how": [
+          "ใช้เฉพาะ privacy@epicsevensteam.com อย่าส่งรหัสผ่าน ข้อมูลการชำระเงิน QR เข้าสู่ระบบ หรือสำเนาใบแจ้งหนี้ให้เราดำเนินการ",
+          "ถ้าได้ ให้เขียนเป็นภาษาที่ใช้บนเว็บนี้ อธิบายหน้าและแหล่งทางการให้ชัด เพื่อให้ผู้ดูแลตรวจประกาศสาธารณะได้",
+          "เราอาจตอบได้ไม่ทุกข้อความ และไม่สัญญาเวลาตอบกลับ จดหมายนอกเรื่อง คำขอกู้บัญชี และข้อเสนอซื้อขายอาจถูกละเว้น"
+        ],
+        "limits_h2": "เรื่องที่ไม่ควรส่งมา",
+        "limits": [
+          "อย่าส่งรหัสผ่าน ข้อมูลการชำระเงิน หรือข้อมูลรับรองอื่น",
+          "เราไม่ซื้อหรือขายบัญชี โค้ด หรือสกุลเงินในเกม และจะไม่เป็นคนกลางในข้อตกลงเหล่านั้น",
+          "เราไม่สามารถกู้ ปลดการผูก หรือย้ายบัญชี Smilegate, STOVE หรือ Steam และไม่ประมวลผลการชำระเงินหรือการคืนเงินในเกม"
+        ],
+        "official_h2": "ฝ่ายสนับสนุนทางการ — ไม่ใช่เว็บนี้",
+        "official": [
+          "การกู้บัญชี การชำระเงิน การคืนเงิน การแบน หรือบั๊กในเกม ให้ติดต่อฝ่ายบริการลูกค้า STOVE ทางการหรือฝ่ายสนับสนุน Steam เว็บนี้เปิด ยกระดับ หรือตัดสินคำขอเหล่านั้นไม่ได้",
+          "ลิงก์ร้านค้าและ FAQ ทางการอยู่ด้านล่าง และอยู่ในส่วนท้ายเว็บด้วย"
+        ],
+        "off_cs": "ฝ่ายบริการลูกค้า STOVE ทางการ",
+        "off_faq": "STOVE Steam FAQ ทางการ",
+        "off_store": "ร้านค้า Steam ทางการ",
+        "contact_h2": "อีเมล",
+        "contact": "ข้อความจะถึงผู้ดูแลเว็บไซต์ผ่าน Cloudflare Email Routing เขียนมาเฉพาะเรื่องเว็บไซต์นี้ ดูเพิ่มที่หน้าเกี่ยวกับ ความเป็นส่วนตัว และข้อกำหนดการใช้งาน"
+      },
+      "es": {
+        "title": "Contacto",
+        "meta": "Contacta con la guía independiente no oficial de Epic Seven en Steam en privacy@epicsevensteam.com. No es el soporte oficial de Smilegate, STOVE o Steam.",
+        "h1": "Contacto",
+        "lead": "Epic Seven Steam Guide en epicsevensteam.com es una guía gratuita, independiente y no oficial para jugadores de Epic Seven en Steam. No la operan Smilegate, STOVE, Valve ni Steam, y no puede actuar como servicio de atención oficial.",
+        "lead2": "La única dirección pública de este sitio es privacy@epicsevensteam.com. El correo se reenvía al operador del sitio mediante Cloudflare Email Routing. No hay teléfono, chat, dirección postal ni una segunda bandeja pública.",
+        "scope_h2": "Sobre qué escribir",
+        "scope": [
+          "Comentarios sobre esta guía no oficial, incluida una redacción poco clara o un diseño roto.",
+          "Correcciones a pasos, fechas, citas o traducciones publicadas aquí. Incluye la URL de la página, qué parece incorrecto y un enlace a la fuente oficial de STOVE o Steam si la tienes.",
+          "Preguntas sobre cómo está escrita esta guía — la transferencia a Steam, el calendario de Foundry o Case Files — no tickets oficiales sobre tu cuenta del juego.",
+          "Preguntas de privacidad sobre epicsevensteam.com, incluidas las cookies publicitarias descritas en la política de privacidad."
+        ],
+        "how_h2": "Cómo escribir",
+        "how": [
+          "Usa solo privacy@epicsevensteam.com. No envíes contraseñas, datos de pago, códigos QR de inicio de sesión ni copias de facturas para que las tramitemos.",
+          "Escribe en un idioma usado en este sitio si puedes. Describe la página y la fuente oficial con claridad para que el operador pueda comprobar el aviso público.",
+          "Puede que no podamos responder a todos los mensajes, y no prometemos un plazo de respuesta. El correo fuera de tema, las solicitudes de recuperación de cuenta y las ofertas de venta pueden ignorarse."
+        ],
+        "limits_h2": "Qué no enviar",
+        "limits": [
+          "No envíes contraseñas, datos de pago ni otras credenciales.",
+          "No compramos ni vendemos cuentas, códigos ni moneda del juego, y no intermediamos esos tratos.",
+          "No podemos recuperar, desvincular o transferir cuentas de Smilegate, STOVE o Steam, y no tramitamos pagos ni reembolsos del juego."
+        ],
+        "official_h2": "Soporte oficial — no este sitio",
+        "official": [
+          "Para recuperación de cuenta, pagos, reembolsos, sanciones o errores del juego, contacta con el servicio oficial de STOVE o con el soporte de Steam. Este sitio no puede abrir, escalar ni decidir esas solicitudes.",
+          "Los enlaces oficiales de tienda y FAQ aparecen abajo y también en el pie del sitio."
+        ],
+        "off_cs": "Servicio de atención oficial de STOVE",
+        "off_faq": "FAQ oficial de STOVE para Steam",
+        "off_store": "Tienda oficial de Steam",
+        "contact_h2": "Correo electrónico",
+        "contact": "Los mensajes llegan al operador del sitio mediante Cloudflare Email Routing. Escribe solo sobre este sitio. Consulta también Acerca de, Privacidad y Términos de uso."
+      },
+      "pt": {
+        "title": "Contato",
+        "meta": "Fale com o guia independente e não oficial de Epic Seven no Steam em privacy@epicsevensteam.com. Não é o suporte oficial da Smilegate, STOVE ou Steam.",
+        "h1": "Contato",
+        "lead": "O Epic Seven Steam Guide em epicsevensteam.com é um guia gratuito, independente e não oficial para jogadores de Epic Seven no Steam. Não é operado pela Smilegate, STOVE, Valve ou Steam e não pode atuar como atendimento oficial.",
+        "lead2": "O único endereço público deste site é privacy@epicsevensteam.com. O correio é encaminhado ao operador do site por Cloudflare Email Routing. Não há telefone, chat, endereço postal nem uma segunda caixa de entrada pública.",
+        "scope_h2": "Sobre o que escrever",
+        "scope": [
+          "Comentários sobre este guia não oficial, inclusive texto pouco claro ou um layout quebrado.",
+          "Correções de passos, datas, citações ou traduções publicadas aqui. Inclua a URL da página, o que parece errado e um link para a fonte oficial da STOVE ou da Steam, se tiver.",
+          "Perguntas sobre como as ferramentas deste site estão escritas — a transferência para a Steam, o calendário do Foundry ou os Case Files — não tickets oficiais sobre a sua conta do jogo.",
+          "Perguntas de privacidade sobre o epicsevensteam.com, inclusive cookies de publicidade descritos na política de privacidade."
+        ],
+        "how_h2": "Como escrever",
+        "how": [
+          "Use apenas privacy@epicsevensteam.com. Não envie senhas, dados de pagamento, QR de login nem cópias de faturas para processarmos.",
+          "Escreva em um idioma usado neste site, se puder. Descreva a página e a fonte oficial com clareza para que o operador possa conferir o aviso público.",
+          "Pode ser que não consigamos responder a todas as mensagens, e não prometemos prazo de resposta. Correio fora do assunto, pedidos de recuperação de conta e ofertas de venda podem ser ignorados."
+        ],
+        "limits_h2": "O que não enviar",
+        "limits": [
+          "Não envie senhas, dados de pagamento nem outras credenciais.",
+          "Não compramos nem vendemos contas, códigos ou moeda do jogo, e não intermediamos esses negócios.",
+          "Não podemos recuperar, desvincular ou transferir contas da Smilegate, STOVE ou Steam, e não processamos pagamentos ou reembolsos do jogo."
+        ],
+        "official_h2": "Suporte oficial — não este site",
+        "official": [
+          "Para recuperação de conta, pagamentos, reembolsos, banimentos ou bugs no jogo, contacte o atendimento oficial da STOVE ou o suporte da Steam. Este site não pode abrir, escalar ou decidir esses pedidos.",
+          "Os links oficiais da loja e do FAQ estão abaixo e também aparecem no rodapé do site."
+        ],
+        "off_cs": "Atendimento oficial da STOVE",
+        "off_faq": "FAQ oficial da STOVE sobre a Steam",
+        "off_store": "Loja oficial da Steam",
+        "contact_h2": "E-mail",
+        "contact": "As mensagens chegam ao operador do site via Cloudflare Email Routing. Escreva apenas sobre este site. Veja também Sobre, Privacidade e Termos de uso."
+      },
+      "de": {
+        "title": "Kontakt",
+        "meta": "Kontakt zum unabhängigen, inoffiziellen Epic Seven Steam Guide unter privacy@epicsevensteam.com. Kein offizieller Smilegate-, STOVE- oder Steam-Support.",
+        "h1": "Kontakt",
+        "lead": "Der Epic Seven Steam Guide auf epicsevensteam.com ist ein kostenloser, unabhängiger, inoffizieller Spielerguide für Epic Seven auf Steam. Er wird nicht von Smilegate, STOVE, Valve oder Steam betrieben und kann nicht als offizieller Kundendienst auftreten.",
+        "lead2": "Die einzige öffentliche Adresse dieser Seite ist privacy@epicsevensteam.com. Post wird über Cloudflare Email Routing an den Seitenbetreiber weitergeleitet. Es gibt keine Telefonnummer, keinen Chat, keine Postanschrift und kein zweites öffentliches Postfach.",
+        "scope_h2": "Wofür du schreiben kannst",
+        "scope": [
+          "Rückmeldungen zu diesem inoffiziellen Guide, einschließlich unklarer Formulierungen oder eines kaputten Layouts.",
+          "Korrekturen zu Schritten, Daten, Quellenangaben oder Übersetzungen, die hier stehen. Nenne die Seiten-URL, was falsch wirkt und wenn möglich einen Link zur offiziellen STOVE- oder Steam-Quelle.",
+          "Fragen dazu, wie die eigenen Werkzeuge dieser Seite geschrieben sind — die Steam-Transfer-Anleitung, der Foundry-Kalender oder Case Files — keine offiziellen Tickets zu deinem Spielkonto.",
+          "Datenschutzfragen zu epicsevensteam.com, einschließlich der in der Datenschutzerklärung beschriebenen Werbe-Cookies."
+        ],
+        "how_h2": "Wie du schreiben solltest",
+        "how": [
+          "Verwende nur privacy@epicsevensteam.com. Sende keine Passwörter, Zahlungsdaten, Login-QR-Codes oder Rechnungskopien, die wir bearbeiten sollen.",
+          "Schreibe nach Möglichkeit in einer Sprache, die auf dieser Seite verwendet wird. Beschreibe die Seite und die offizielle Quelle klar, damit der Betreiber den öffentlichen Hinweis prüfen kann.",
+          "Wir können nicht jede Nachricht beantworten und versprechen keine Antwortzeit. Themenfremde Post, Konto-Wiederherstellungsanfragen und Verkaufsangebote können ignoriert werden."
+        ],
+        "limits_h2": "Was du nicht senden solltest",
+        "limits": [
+          "Sende keine Passwörter, Zahlungsdaten oder andere Zugangsdaten.",
+          "Wir kaufen oder verkaufen keine Konten, Codes oder Spielwährung und vermitteln solche Geschäfte nicht.",
+          "Wir können Smilegate-, STOVE- oder Steam-Konten nicht wiederherstellen, entbinden oder übertragen und verarbeiten keine Spielzahlungen oder Erstattungen."
+        ],
+        "official_h2": "Offizieller Support — nicht diese Seite",
+        "official": [
+          "Für Kontowiederherstellung, Zahlungen, Erstattungen, Sperren oder Fehler im Spiel wende dich an den offiziellen STOVE-Kundendienst oder den Steam-Support. Diese Seite kann solche Anfragen nicht eröffnen, eskalieren oder entscheiden.",
+          "Offizielle Store- und FAQ-Links stehen unten und auch in der Fußzeile."
+        ],
+        "off_cs": "Offizieller STOVE-Kundendienst",
+        "off_faq": "Offizielle STOVE-Steam-FAQ",
+        "off_store": "Offizieller Steam-Store",
+        "contact_h2": "E-Mail",
+        "contact": "Nachrichten erreichen den Seitenbetreiber über Cloudflare Email Routing. Schreib bitte nur zu dieser Seite. Siehe auch Über uns, Datenschutz und Nutzungsbedingungen."
+      },
+      "fr": {
+        "title": "Contact",
+        "meta": "Contactez le guide indépendant et non officiel d'Epic Seven sur Steam à l'adresse privacy@epicsevensteam.com. Ce n'est pas le support officiel Smilegate, STOVE ou Steam.",
+        "h1": "Contact",
+        "lead": "Epic Seven Steam Guide, sur epicsevensteam.com, est un guide gratuit, indépendant et non officiel pour les joueurs d'Epic Seven sur Steam. Il n'est pas exploité par Smilegate, STOVE, Valve ou Steam, et ne peut pas tenir lieu de service client officiel.",
+        "lead2": "La seule adresse publique de ce site est privacy@epicsevensteam.com. Le courrier est transmis à l'opérateur du site via Cloudflare Email Routing. Il n'y a ni téléphone, ni discussion instantanée, ni adresse postale, ni seconde boîte publique.",
+        "scope_h2": "Sujets de vos messages",
+        "scope": [
+          "Des retours sur ce guide non officiel, y compris une formulation peu claire ou une mise en page cassée.",
+          "Des corrections concernant des étapes, des dates, des citations ou des traductions publiées ici. Indiquez l'URL de la page, ce qui semble inexact, et un lien vers la source officielle STOVE ou Steam si vous en avez une.",
+          "Des questions sur la façon dont les outils de ce site sont rédigés — le parcours de transfert Steam, le calendrier Foundry ou les Case Files — et non des tickets officiels sur votre compte de jeu.",
+          "Des questions de confidentialité sur epicsevensteam.com, y compris les cookies publicitaires décrits dans la page de confidentialité."
+        ],
+        "how_h2": "Comment écrire",
+        "how": [
+          "Utilisez uniquement privacy@epicsevensteam.com. N'envoyez pas de mots de passe, d'informations de paiement, de QR de connexion ni de copies de factures à traiter.",
+          "Écrivez dans une langue utilisée sur ce site si vous le pouvez. Décrivez clairement la page et la source officielle afin que l'opérateur puisse vérifier l'avis public.",
+          "Nous ne pourrons peut-être pas répondre à chaque message, et nous ne promettons aucun délai de réponse. Les courriers hors sujet, les demandes de récupération de compte et les offres de vente peuvent être ignorés."
+        ],
+        "limits_h2": "Ce qu'il ne faut pas envoyer",
+        "limits": [
+          "N'envoyez pas de mots de passe, d'informations de paiement ni d'autres identifiants.",
+          "Nous n'achetons ni ne vendons de comptes, de codes ou de monnaie en jeu, et nous n'intermédions pas ces transactions.",
+          "Nous ne pouvons pas récupérer, détacher ou transférer des comptes Smilegate, STOVE ou Steam, et nous ne traitons pas les paiements ou remboursements du jeu."
+        ],
+        "official_h2": "Support officiel — pas ce site",
+        "official": [
+          "Pour la récupération de compte, les paiements, les remboursements, les sanctions ou les bugs en jeu, contactez le service client officiel STOVE ou le support Steam. Ce site ne peut pas ouvrir, faire remonter ni trancher ces demandes.",
+          "Les liens officiels de la boutique et de la FAQ figurent ci-dessous et aussi dans le pied de page."
+        ],
+        "off_cs": "Service client officiel STOVE",
+        "off_faq": "FAQ officielle STOVE pour Steam",
+        "off_store": "Boutique Steam officielle",
+        "contact_h2": "E-mail",
+        "contact": "Les messages parviennent à l'opérateur du site via Cloudflare Email Routing. Écrivez uniquement au sujet de ce site. Voir aussi À propos, Confidentialité et Conditions d'utilisation."
+      },
+      "pl": {
+        "title": "Kontakt",
+        "meta": "Kontakt z niezależnym, nieoficjalnym poradnikiem Epic Seven na Steam: privacy@epicsevensteam.com. To nie oficjalne wsparcie Smilegate, STOVE ani Steam.",
+        "h1": "Kontakt",
+        "lead": "Epic Seven Steam Guide na epicsevensteam.com to bezpłatny, niezależny, nieoficjalny poradnik dla graczy Epic Seven na Steam. Nie prowadzą go Smilegate, STOVE, Valve ani Steam i nie może pełnić roli oficjalnej obsługi klienta.",
+        "lead2": "Jedyny publiczny adres tej strony to privacy@epicsevensteam.com. Poczta jest przekazywana operatorowi strony przez Cloudflare Email Routing. Nie ma telefonu, czatu, adresu korespondencyjnego ani drugiej publicznej skrzynki.",
+        "scope_h2": "O czym pisać",
+        "scope": [
+          "Opinie o tym nieoficjalnym poradniku, w tym niejasne sformułowania lub popsuty układ strony.",
+          "Korekty kroków, dat, cytowań lub tłumaczeń opublikowanych tutaj. Podaj URL strony, co wydaje się błędne, oraz link do oficjalnego źródła STOVE lub Steam, jeśli go masz.",
+          "Pytania o to, jak napisane są własne narzędzia tej strony — przewodnik po transferze na Steam, kalendarz Foundry lub Case Files — nie oficjalne zgłoszenia dotyczące Twojego konta w grze.",
+          "Pytania o prywatność epicsevensteam.com, w tym o reklamowe pliki cookie opisane na stronie prywatności."
+        ],
+        "how_h2": "Jak pisać",
+        "how": [
+          "Używaj wyłącznie privacy@epicsevensteam.com. Nie wysyłaj haseł, danych płatniczych, kodów QR logowania ani kopii faktur do obsługi.",
+          "Jeśli możesz, pisz w języku używanym na tej stronie. Jasno opisz stronę i oficjalne źródło, aby operator mógł sprawdzić publiczny komunikat.",
+          "Możemy nie być w stanie odpowiedzieć na każdą wiadomość i nie obiecujemy czasu odpowiedzi. Poczta nie na temat, prośby o odzyskanie konta i oferty sprzedaży mogą zostać zignorowane."
+        ],
+        "limits_h2": "Czego nie wysyłać",
+        "limits": [
+          "Nie wysyłaj haseł, danych płatniczych ani innych danych uwierzytelniających.",
+          "Nie kupujemy ani nie sprzedajemy kont, kodów ani waluty w grze i nie pośredniczymy w takich transakcjach.",
+          "Nie możemy odzyskać, odwiązać ani przenieść kont Smilegate, STOVE ani Steam i nie obsługujemy płatności ani zwrotów z gry."
+        ],
+        "official_h2": "Oficjalne wsparcie — nie ta strona",
+        "official": [
+          "W sprawie odzyskania konta, płatności, zwrotów, blokad lub błędów w grze skontaktuj się z oficjalnym wsparciem STOVE albo ze wsparciem Steam. Ta strona nie może otworzyć, eskalować ani rozstrzygnąć takich próśb.",
+          "Oficjalne odnośniki do sklepu i FAQ są poniżej, a także w stopce strony."
+        ],
+        "off_cs": "Oficjalne wsparcie STOVE",
+        "off_faq": "Oficjalne FAQ STOVE o Steam",
+        "off_store": "Oficjalny sklep Steam",
+        "contact_h2": "E-mail",
+        "contact": "Wiadomości docierają do operatora strony przez Cloudflare Email Routing. Pisz tylko o tej stronie. Zobacz też O nas, Prywatność i Regulamin."
+      }
     },
-    "ko": {
-      "title": "연락",
-      "meta": "비공식 Epic Seven Steam 가이드 연락처는 privacy@epicsevensteam.com 입니다. Smilegate, STOVE, Steam이 아닙니다.",
-      "h1": "연락",
-      "lead": "epicsevensteam.com의 Epic Seven Steam Guide는 독립된 플레이어 정보 사이트입니다. Smilegate, STOVE, Valve, Steam이 운영하지 않습니다.",
-      "scope_h2": "문의 범위",
-      "scope": [
-        "이 사이트에 대한 의견.",
-        "여기 실린 절차, 날짜, 인용의 정정.",
-        "epicsevensteam.com 개인정보 관련 질문."
-      ],
-      "limits_h2": "보내지 말 것",
-      "limits": [
-        "비밀번호나 결제 정보를 보내지 마세요.",
-        "계정, 코드, 인게임 아이템을 사거나 팔지 않습니다.",
-        "Smilegate, STOVE, Steam 계정 복구와 게임 결제는 처리하지 않습니다."
-      ],
-      "contact_h2": "이메일",
-      "contact": "메일은 Cloudflare Email Routing으로 사이트 운영자에게 전달됩니다. 이 사이트에 관한 내용만 보내 주세요.",
-      "about_link": "소개",
-      "privacy_link": "개인정보"
-    },
-    "ja": {
-      "title": "お問い合わせ",
-      "meta": "非公式 Epic Seven Steam ガイドへの連絡先は privacy@epicsevensteam.com です。Smilegate、STOVE、Steamではありません。",
-      "h1": "お問い合わせ",
-      "lead": "epicsevensteam.com の Epic Seven Steam Guide は独立したプレイヤー向け情報サイトです。Smilegate、STOVE、Valve、Steamが運営するものではありません。",
-      "scope_h2": "受け付ける内容",
-      "scope": [
-        "このサイトへの感想。",
-        "掲載した手順、日付、出典の訂正。",
-        "epicsevensteam.com のプライバシーに関する質問。"
-      ],
-      "limits_h2": "送らないでください",
-      "limits": [
-        "パスワードや決済情報は送らないでください。",
-        "アカウント、コード、ゲーム内アイテムの売買は行いません。",
-        "Smilegate、STOVE、Steam のアカウント復旧やゲーム決済は扱えません。"
-      ],
-      "contact_h2": "メール",
-      "contact": "メールは Cloudflare Email Routing でサイト運営者に届きます。このサイトに関する内容だけをお送りください。",
-      "about_link": "このサイト",
-      "privacy_link": "プライバシー"
-    },
-    "zh-tw": {
-      "title": "聯絡",
-      "meta": "聯絡非官方 Epic Seven Steam 指南：privacy@epicsevensteam.com。非 Smilegate、STOVE、Steam。",
-      "h1": "聯絡",
-      "lead": "epicsevensteam.com 上的 Epic Seven Steam Guide 是獨立玩家資訊站，並非由 Smilegate、STOVE、Valve 或 Steam 營運。",
-      "scope_h2": "可以寫什麼",
-      "scope": [
-        "對本站的意見。",
-        "本站步驟、日期或出處的勘誤。",
-        "關於 epicsevensteam.com 的隱私問題。"
-      ],
-      "limits_h2": "請勿寄送",
-      "limits": [
-        "請勿寄送密碼或付款資料。",
-        "我們不收購也不出售帳號、序號或遊戲內物品。",
-        "我們無法代辦 Smilegate、STOVE 或 Steam 的帳號復原與遊戲付款。"
-      ],
-      "contact_h2": "電子郵件",
-      "contact": "來信經 Cloudflare Email Routing 轉到站長。請只寫與本站有關的內容。",
-      "about_link": "關於",
-      "privacy_link": "隱私權"
-    },
-    "th": {
-      "title": "ติดต่อ",
-      "meta": "ติดต่อไกด์ Epic Seven Steam ฉบับอิสระได้ที่ privacy@epicsevensteam.com ไม่ใช่ Smilegate, STOVE หรือ Steam",
-      "h1": "ติดต่อ",
-      "lead": "Epic Seven Steam Guide บน epicsevensteam.com เป็นเว็บข้อมูลผู้เล่นที่ดำเนินการโดยอิสระ ไม่ได้ดำเนินการโดย Smilegate, STOVE, Valve หรือ Steam",
-      "scope_h2": "เรื่องที่เขียนมาได้",
-      "scope": [
-        "ข้อเสนอแนะเกี่ยวกับเว็บไซต์นี้",
-        "การแก้ไขขั้นตอน วันที่ หรือแหล่งอ้างอิงที่เผยแพร่ที่นี่",
-        "คำถามด้านความเป็นส่วนตัวเกี่ยวกับ epicsevensteam.com"
-      ],
-      "limits_h2": "เรื่องที่ไม่ควรส่งมา",
-      "limits": [
-        "อย่าส่งรหัสผ่านหรือข้อมูลการชำระเงิน",
-        "เราไม่รับซื้อหรือขายบัญชี โค้ด หรือไอเทมในเกม",
-        "เราไม่สามารถกู้คืนบัญชี Smilegate, STOVE หรือ Steam และเราไม่ดำเนินการชำระเงินในเกม"
-      ],
-      "contact_h2": "อีเมล",
-      "contact": "ข้อความจะถึงผู้ดูแลเว็บไซต์ผ่าน Cloudflare Email Routing เขียนมาเฉพาะเรื่องเว็บไซต์นี้เท่านั้น",
-      "about_link": "เกี่ยวกับ",
-      "privacy_link": "ความเป็นส่วนตัว"
-    },
-    "es": {
-      "title": "Contacto",
-      "meta": "Contacta con la guía independiente de Epic Seven en Steam en privacy@epicsevensteam.com. No es Smilegate, STOVE ni Steam.",
-      "h1": "Contacto",
-      "lead": "Epic Seven Steam Guide en epicsevensteam.com es un sitio de información independiente para jugadores. No lo gestionan Smilegate, STOVE, Valve ni Steam.",
-      "scope_h2": "Sobre qué escribir",
-      "scope": [
-        "Comentarios sobre este sitio.",
-        "Correcciones de pasos, fechas o citas publicadas aquí.",
-        "Preguntas sobre privacidad relacionadas con epicsevensteam.com."
-      ],
-      "limits_h2": "Qué no enviar",
-      "limits": [
-        "No envíes contraseñas ni datos de pago.",
-        "No compramos ni vendemos cuentas, códigos ni objetos del juego.",
-        "No podemos recuperar cuentas de Smilegate, STOVE o Steam, y no procesamos pagos del juego."
-      ],
-      "contact_h2": "Correo electrónico",
-      "contact": "Los mensajes llegan al operador del sitio mediante Cloudflare Email Routing. Escribe solo sobre este sitio.",
-      "about_link": "Acerca de",
-      "privacy_link": "Privacidad"
-    },
-    "pt": {
-      "title": "Contato",
-      "meta": "Fale com o guia independente de Epic Seven no Steam pelo e-mail privacy@epicsevensteam.com. Não é Smilegate, STOVE ou Steam.",
-      "h1": "Contato",
-      "lead": "O Epic Seven Steam Guide em epicsevensteam.com é um site independente de informações para jogadores. Não é operado pela Smilegate, STOVE, Valve ou Steam.",
-      "scope_h2": "Sobre o que escrever",
-      "scope": [
-        "Feedback sobre este site.",
-        "Correções de passos, datas ou citações publicados aqui.",
-        "Dúvidas sobre privacidade relacionadas a epicsevensteam.com."
-      ],
-      "limits_h2": "O que não enviar",
-      "limits": [
-        "Não envie senhas nem dados de pagamento.",
-        "Não compramos nem vendemos contas, códigos ou itens do jogo.",
-        "Não conseguimos recuperar contas da Smilegate, STOVE ou Steam, e não processamos pagamentos do jogo."
-      ],
-      "contact_h2": "E-mail",
-      "contact": "As mensagens chegam ao operador do site via Cloudflare Email Routing. Escreva apenas sobre este site.",
-      "about_link": "Sobre",
-      "privacy_link": "Privacidade"
-    },
-    "de": {
-      "title": "Kontakt",
-      "meta": "Kontakt zum unabhängigen Epic Seven Steam Guide unter privacy@epicsevensteam.com. Nicht Smilegate, STOVE oder Steam.",
-      "h1": "Kontakt",
-      "lead": "Der Epic Seven Steam Guide auf epicsevensteam.com ist eine unabhängige Spieler-Infoseite. Sie wird nicht von Smilegate, STOVE, Valve oder Steam betrieben.",
-      "scope_h2": "Wofür du schreiben kannst",
-      "scope": [
-        "Feedback zu dieser Seite.",
-        "Korrekturen zu hier veröffentlichten Schritten, Terminen oder Quellenangaben.",
-        "Datenschutzfragen zu epicsevensteam.com."
-      ],
-      "limits_h2": "Was du nicht senden solltest",
-      "limits": [
-        "Sende keine Passwörter oder Zahlungsdaten.",
-        "Wir kaufen und verkaufen keine Accounts, Codes oder Ingame-Items.",
-        "Wir können keine Smilegate-, STOVE- oder Steam-Accounts wiederherstellen und wickeln keine Spielzahlungen ab."
-      ],
-      "contact_h2": "E-Mail",
-      "contact": "Nachrichten erreichen den Seitenbetreiber über Cloudflare Email Routing. Schreib bitte nur zu dieser Seite.",
-      "about_link": "Über uns",
-      "privacy_link": "Datenschutz"
-    },
-    "fr": {
-      "title": "Contact",
-      "meta": "Contactez le guide indépendant Epic Seven Steam à l'adresse privacy@epicsevensteam.com. Pas Smilegate, STOVE ou Steam.",
-      "h1": "Contact",
-      "lead": "Epic Seven Steam Guide, sur epicsevensteam.com, est un site d'information indépendant pour les joueurs. Il n'est pas exploité par Smilegate, STOVE, Valve ou Steam.",
-      "scope_h2": "Sujets de vos messages",
-      "scope": [
-        "Vos retours sur ce site.",
-        "Des corrections aux étapes, dates ou sources publiées ici.",
-        "Des questions de confidentialité concernant epicsevensteam.com."
-      ],
-      "limits_h2": "Ce qu'il ne faut pas envoyer",
-      "limits": [
-        "N'envoyez pas de mots de passe ni de données de paiement.",
-        "Nous n'achetons ni ne vendons de comptes, de codes ou d'objets en jeu.",
-        "Nous ne pouvons pas récupérer de comptes Smilegate, STOVE ou Steam et nous ne traitons aucun paiement lié au jeu."
-      ],
-      "contact_h2": "E-mail",
-      "contact": "Les messages parviennent à l'opérateur du site via Cloudflare Email Routing. Écrivez uniquement au sujet de ce site.",
-      "about_link": "À propos",
-      "privacy_link": "Confidentialité"
-    },
-    "pl": {
-      "title": "Kontakt",
-      "meta": "Kontakt z niezależnym poradnikiem Epic Seven na Steam: privacy@epicsevensteam.com. Nie Smilegate, STOVE ani Steam.",
-      "h1": "Kontakt",
-      "lead": "Epic Seven Steam Guide na epicsevensteam.com to niezależna strona informacyjna dla graczy. Nie prowadzą jej Smilegate, STOVE, Valve ani Steam.",
-      "scope_h2": "O czym pisać",
-      "scope": [
-        "Opinie o tej stronie.",
-        "Poprawki do publikowanych tu kroków, dat lub cytowań.",
-        "Pytania o prywatność dotyczące epicsevensteam.com."
-      ],
-      "limits_h2": "Czego nie wysyłać",
-      "limits": [
-        "Nie wysyłaj haseł ani danych płatności.",
-        "Nie kupujemy ani nie sprzedajemy kont, kodów ani przedmiotów w grze.",
-        "Nie możemy odzyskać kont Smilegate, STOVE ani Steam i nie obsługujemy płatności w grze."
-      ],
-      "contact_h2": "E-mail",
-      "contact": "Wiadomości docierają do operatora strony przez Cloudflare Email Routing. Pisz tylko o tej stronie.",
-      "about_link": "O nas",
-      "privacy_link": "Prywatność"
-    }
-  },
+
   "/privacy/": {
     "en": {
       "title": "Privacy",
@@ -14216,7 +14437,9 @@ export const CONTENT = {
       "out_h2": "Outbound links",
       "out": "Links to store.steampowered.com and page.onstove.com are third parties with their own policies.",
       "contact_h2": "Contact",
-      "contact": "privacy@epicsevensteam.com receives mail via Cloudflare Email Routing to the site operator. Do not send passwords or payment info."
+      "contact": "privacy@epicsevensteam.com receives mail via Cloudflare Email Routing to the site operator. Do not send passwords or payment info.",
+      "changes_h2": "Changes to this disclosure",
+      "changes": "This privacy disclosure may be updated. The date at the top of the page is the last update. The advertising section remains the accurate description of Google AdSense Auto ads and the in-page Adsterra units used on this site."
     },
     "ko": {
       "title": "개인정보",
@@ -14241,7 +14464,9 @@ export const CONTENT = {
       "out_h2": "외부 링크",
       "out": "Steam 스토어·STOVE는 각사 정책을 따릅니다.",
       "contact_h2": "연락",
-      "contact": "privacy@epicsevensteam.com 는 Cloudflare Email Routing으로 운영자에게 전달됩니다. 비밀번호·결제정보 금지."
+      "contact": "privacy@epicsevensteam.com 는 Cloudflare Email Routing으로 운영자에게 전달됩니다. 비밀번호·결제정보 금지.",
+      "changes_h2": "이 안내의 변경",
+      "changes": "이 개인정보 안내는 갱신될 수 있습니다. 페이지 상단의 날짜가 마지막 업데이트입니다. 광고 절은 본 사이트에서 사용하는 Google AdSense Auto ads와 페이지 내 Adsterra 유닛에 대한 정확한 설명입니다."
     },
     "ja": {
       "title": "プライバシー",
@@ -14266,7 +14491,9 @@ export const CONTENT = {
       "out_h2": "外部リンク",
       "out": "Steamストア・STOVEは各社ポリシーに従います。",
       "contact_h2": "連絡",
-      "contact": "privacy@epicsevensteam.com は Cloudflare Email Routing で運営へ転送されます。パスワードや決済情報は送らないでください。"
+      "contact": "privacy@epicsevensteam.com は Cloudflare Email Routing で運営へ転送されます。パスワードや決済情報は送らないでください。",
+      "changes_h2": "この説明の変更",
+      "changes": "このプライバシーの説明は更新されることがあります。ページ上部の日付が最終更新日です。広告の節は、本サイトで使用している Google AdSense Auto ads とページ内 Adsterra ユニットの正確な説明です。"
     },
     "zh-tw": {
       "title": "隱私權",
@@ -14291,7 +14518,9 @@ export const CONTENT = {
       "out_h2": "外連",
       "out": "Steam 商店與 STOVE 為第三方，適用其各自政策。",
       "contact_h2": "聯絡",
-      "contact": "privacy@epicsevensteam.com 經 Cloudflare Email Routing 轉寄至站長。請勿寄密碼或付款資訊。"
+      "contact": "privacy@epicsevensteam.com 經 Cloudflare Email Routing 轉寄至站長。請勿寄密碼或付款資訊。",
+      "changes_h2": "本說明的變更",
+      "changes": "本隱私說明可能更新。頁面頂端日期為最後更新。廣告一節仍是本站所使用 Google AdSense Auto ads 與頁內 Adsterra 單元的正確說明。"
     },
     "th": {
       "title": "ความเป็นส่วนตัว",
@@ -14316,7 +14545,9 @@ export const CONTENT = {
       "out_h2": "ลิงก์ออกภายนอก",
       "out": "ลิงก์ไปยัง store.steampowered.com และ page.onstove.com เป็นบุคคลที่สามที่มีนโยบายของตนเอง",
       "contact_h2": "ติดต่อ",
-      "contact": "privacy@epicsevensteam.com รับจดหมายผ่าน Cloudflare Email Routing ส่งถึงผู้ดูแลเว็บไซต์ อย่าส่งรหัสผ่านหรือข้อมูลการชำระเงิน"
+      "contact": "privacy@epicsevensteam.com รับจดหมายผ่าน Cloudflare Email Routing ส่งถึงผู้ดูแลเว็บไซต์ อย่าส่งรหัสผ่านหรือข้อมูลการชำระเงิน",
+      "changes_h2": "การเปลี่ยนแปลงคำชี้แจงนี้",
+      "changes": "คำชี้แจงความเป็นส่วนตัวนี้อาจถูกอัปเดต วันที่ด้านบนของหน้าคือการอัปเดตล่าสุด ส่วนโฆษณายังคงเป็นคำอธิบายที่ถูกต้องของ Google AdSense Auto ads และหน่วย Adsterra ในหน้าที่ใช้บนเว็บนี้"
     },
     "es": {
       "title": "Privacidad",
@@ -14341,7 +14572,9 @@ export const CONTENT = {
       "out_h2": "Enlaces externos",
       "out": "Los enlaces a store.steampowered.com y page.onstove.com son de terceros con sus propias políticas.",
       "contact_h2": "Contacto",
-      "contact": "privacy@epicsevensteam.com recibe correo mediante Cloudflare Email Routing para el operador del sitio. No envíes contraseñas ni información de pago."
+      "contact": "privacy@epicsevensteam.com recibe correo mediante Cloudflare Email Routing para el operador del sitio. No envíes contraseñas ni información de pago.",
+      "changes_h2": "Cambios en esta divulgación",
+      "changes": "Esta divulgación de privacidad puede actualizarse. La fecha de la parte superior de la página es la última actualización. La sección de publicidad sigue siendo la descripción precisa de los anuncios automáticos de Google AdSense y de las unidades Adsterra en la página usadas en este sitio."
     },
     "pt": {
       "title": "Privacidade",
@@ -14366,7 +14599,9 @@ export const CONTENT = {
       "out_h2": "Links externos",
       "out": "Links para store.steampowered.com e page.onstove.com são de terceiros e têm suas próprias políticas.",
       "contact_h2": "Contato",
-      "contact": "privacy@epicsevensteam.com recebe e-mails via Cloudflare Email Routing para o operador do site. Não envie senhas nem informações de pagamento."
+      "contact": "privacy@epicsevensteam.com recebe e-mails via Cloudflare Email Routing para o operador do site. Não envie senhas nem informações de pagamento.",
+      "changes_h2": "Alterações nesta divulgação",
+      "changes": "Esta divulgação de privacidade pode ser atualizada. A data no topo da página é a última atualização. A seção de publicidade permanece a descrição precisa dos anúncios automáticos do Google AdSense e das unidades Adsterra na página usadas neste site."
     },
     "de": {
       "title": "Datenschutz",
@@ -14391,7 +14626,9 @@ export const CONTENT = {
       "out_h2": "Externe Links",
       "out": "Links zu store.steampowered.com und page.onstove.com führen zu Dritten mit eigenen Richtlinien.",
       "contact_h2": "Kontakt",
-      "contact": "privacy@epicsevensteam.com erhält Mails über Cloudflare Email Routing an den Seitenbetreiber. Sende keine Passwörter oder Zahlungsinformationen."
+      "contact": "privacy@epicsevensteam.com erhält Mails über Cloudflare Email Routing an den Seitenbetreiber. Sende keine Passwörter oder Zahlungsinformationen.",
+      "changes_h2": "Änderungen dieser Erklärung",
+      "changes": "Diese Datenschutzerklärung kann aktualisiert werden. Das Datum oben auf der Seite ist die letzte Aktualisierung. Der Abschnitt zur Werbung bleibt die zutreffende Beschreibung der automatischen Google-AdSense-Anzeigen und der seiteninternen Adsterra-Einheiten auf dieser Seite."
     },
     "fr": {
       "title": "Confidentialité",
@@ -14416,7 +14653,9 @@ export const CONTENT = {
       "out_h2": "Liens sortants",
       "out": "Les liens vers store.steampowered.com et page.onstove.com renvoient à des tiers ayant leurs propres politiques.",
       "contact_h2": "Contact",
-      "contact": "privacy@epicsevensteam.com reçoit les messages via Cloudflare Email Routing, transmis à l'opérateur du site. N'envoyez pas de mots de passe ni d'informations de paiement."
+      "contact": "privacy@epicsevensteam.com reçoit les messages via Cloudflare Email Routing, transmis à l'opérateur du site. N'envoyez pas de mots de passe ni d'informations de paiement.",
+      "changes_h2": "Modifications de cette information",
+      "changes": "Cette information de confidentialité peut être mise à jour. La date en haut de la page est celle de la dernière mise à jour. La section publicité reste la description exacte des annonces automatiques Google AdSense et des unités Adsterra dans la page utilisées sur ce site."
     },
     "pl": {
       "title": "Prywatność",
@@ -14441,9 +14680,543 @@ export const CONTENT = {
       "out_h2": "Linki zewnętrzne",
       "out": "Linki do store.steampowered.com i page.onstove.com to strony trzecie z własnymi politykami.",
       "contact_h2": "Kontakt",
-      "contact": "privacy@epicsevensteam.com otrzymuje pocztę przez Cloudflare Email Routing do operatora strony. Nie wysyłaj haseł ani danych płatności."
+      "contact": "privacy@epicsevensteam.com otrzymuje pocztę przez Cloudflare Email Routing do operatora strony. Nie wysyłaj haseł ani danych płatności.",
+      "changes_h2": "Zmiany tej informacji",
+      "changes": "Ta informacja o prywatności może być aktualizowana. Data na górze strony to ostatnia aktualizacja. Sekcja reklam pozostaje dokładnym opisem automatycznych reklam Google AdSense i jednostek Adsterra w treści używanych na tej stronie."
     }
   },
+  "/terms/": {
+      "en": {
+        "title": "Terms of use",
+        "meta": "Terms of use for the independent unofficial Epic Seven Steam Guide at epicsevensteam.com. Not Smilegate, STOVE, Valve, or Steam.",
+        "h1": "Terms of use",
+        "updated": "Last updated 2026-12-04",
+        "lead": "These terms of use govern how you may use epicsevensteam.com (the “site”). The site is a free, independent, unofficial player guide for Epic Seven on Steam. By using the site, you agree to these terms.",
+        "who_h2": "Who operates this site",
+        "who": [
+          "Epic Seven Steam Guide is an independent unofficial information site. It is not operated by Smilegate, STOVE, Valve, or Steam, and it is not official support.",
+          "The site operator can be reached only at privacy@epicsevensteam.com, which is delivered through Cloudflare Email Routing. There is no other published email, phone number, or registered company name for this site.",
+          "Official destinations remain the Steam store, STOVE notices, and official Smilegate or STOVE customer service."
+        ],
+        "purpose_h2": "What the site provides",
+        "purpose": [
+          "The site publishes free player-facing guides and living logs, including a STOVE↔Steam transfer walkthrough, a Foundry calendar, Case Files for Secret Rabbit♥Hole, and pages for updates, maintenance, banners, and events.",
+          "Pages summarize and link official STOVE notices and Steam information so readers can keep progress and check schedules. They are unofficial summaries, not a replacement for the live client or official posts.",
+          "When a date, rate, rule, or account step on this site differs from the official client or an official notice, follow the official source."
+        ],
+        "not_h2": "What the site does not do",
+        "nots": [
+          "We do not sell accounts, bookmark codes, gray codes, or in-game currency, and we do not operate a marketplace for those things.",
+          "We cannot recover, reset, unbind, or transfer Smilegate, STOVE, or Steam accounts on your behalf, and we do not process game payments or refunds.",
+          "We do not provide official game support, official compensation, or official patch promises. For those, use official STOVE or Steam channels."
+        ],
+        "ip_h2": "Trademarks and site content",
+        "ip": [
+          "Epic Seven, Smilegate, STOVE, Steam, Valve, and related names and marks belong to their respective owners. Their appearance on this site does not imply endorsement or affiliation.",
+          "Original text, diagrams, and organization on epicsevensteam.com are provided so players can use this unofficial guide. Do not present copies of this site as official Smilegate, STOVE, or Steam material.",
+          "Official artwork, notices, and store pages remain the property of their owners. This site does not publish official splash art and is not a substitute for official publications."
+        ],
+        "use_h2": "Acceptable use",
+        "use": [
+          "Use the site for lawful, personal, informational purposes. Do not attempt to disrupt, overload, or break the site, or to bypass security or access controls.",
+          "Do not use this site to advertise or negotiate the sale of accounts, codes, or in-game currency, or to impersonate Smilegate, STOVE, Valve, Steam, or the site operator.",
+          "Do not send malware, spam, or messages that contain passwords, payment details, or other credentials. Abuse may lead to ignored mail or, where necessary, reports to the relevant platform."
+        ],
+        "ads_h2": "Advertising",
+        "ads": [
+          "The site is free to read and may display advertising, described in the Privacy policy.",
+          "Google AdSense Auto ads (publisher ca-pub-3175943774981621) may place ads on pages. The site also shows in-page Adsterra units: a 468×60 banner after the first useful content on selected pages, and a native unit in the page footer.",
+          "This site does not use Adsterra popunder or Social Bar. Ads do not change editorial content or the unofficial disclaimer. The authorized Google seller record is published at /ads.txt."
+        ],
+        "warranty_h2": "No warranty",
+        "warranty": [
+          "The site is provided as is, as a free unofficial guide. We do not warrant that every summary is complete, current, or error-free, or that the site will always be available.",
+          "Event windows, banner rules, and account procedures can change in official notices or in the client. Confirm costs, rates, pity, and account steps on STOVE and in the game before you spend resources or change a login.",
+          "To the extent permitted by applicable law, the site operator is not liable for lost progress, summons, purchases, or account problems that arise from relying on unofficial summaries, or from third-party sites reached through outbound links."
+        ],
+        "changes_h2": "Changes to these terms",
+        "changes": "These terms may change. The date at the top of this page is the last update. If we revise the terms, we will update that date. Continued use of the site after a revision means you accept the updated terms.",
+        "contact_h2": "Contact",
+        "contact": "Questions about these terms, or about the site itself, can be sent to privacy@epicsevensteam.com. Do not send passwords or payment information."
+      },
+      "ko": {
+        "title": "이용약관",
+        "meta": "epicsevensteam.com 독립 비공식 Epic Seven Steam 가이드 이용약관. Smilegate, STOVE, Valve, Steam이 아닙니다.",
+        "h1": "이용약관",
+        "updated": "최종 업데이트 2026-12-04",
+        "lead": "이 이용약관은 epicsevensteam.com(이하 “사이트”)의 이용 방법을 정합니다. 본 사이트는 Steam용 에픽세븐을 위한 무료 독립 비공식 플레이어 가이드입니다. 사이트를 이용하면 이 약관에 동의하는 것입니다.",
+        "who_h2": "이 사이트의 운영 주체",
+        "who": [
+          "Epic Seven Steam Guide는 독립 비공식 정보 사이트입니다. Smilegate, STOVE, Valve, Steam이 운영하지 않으며 공식 고객센터가 아닙니다.",
+          "사이트 운영자에게는 privacy@epicsevensteam.com으로만 연락할 수 있으며, 메일은 Cloudflare Email Routing으로 전달됩니다. 본 사이트에 공개된 다른 이메일, 전화번호, 등록 법인명은 없습니다.",
+          "공식 목적지는 Steam 스토어, STOVE 공지, 공식 Smilegate 또는 STOVE 고객센터입니다."
+        ],
+        "purpose_h2": "사이트가 제공하는 것",
+        "purpose": [
+          "본 사이트는 STOVE↔Steam 이전 안내, 파운드리 캘린더, Secret Rabbit♥Hole의 케이스 파일, 업데이트·점검·배너·이벤트 활페이지 등 무료 플레이어 가이드와 활페이지 로그를 제공합니다.",
+          "페이지는 공식 STOVE 공지와 Steam 정보를 요약하고 링크하여 진행 상황과 일정을 확인하도록 돕습니다. 이는 비공식 요약이며, 게임 클라이언트나 공식 공지를 대체하지 않습니다.",
+          "날짜, 확률, 규칙, 계정 절차가 공식 클라이언트나 공식 공지와 다르면 공식 출처를 따르세요."
+        ],
+        "not_h2": "사이트가 하지 않는 것",
+        "nots": [
+          "계정, 북마크 코드, 그레이 코드, 게임 재화를 판매하지 않으며, 그러한 거래 시장을 운영하지 않습니다.",
+          "Smilegate, STOVE, Steam 계정을 대신 복구·초기화·해제·이전할 수 없고, 게임 결제나 환불을 처리하지 않습니다.",
+          "공식 게임 지원, 공식 보상, 공식 패치 약속을 제공하지 않습니다. 그런 일은 공식 STOVE 또는 Steam 경로를 이용하세요."
+        ],
+        "ip_h2": "상표와 사이트 콘텐츠",
+        "ip": [
+          "Epic Seven, Smilegate, STOVE, Steam, Valve 및 관련 명칭과 상표는 각 권리자에게 있습니다. 본 사이트에 등장한다고 해서 공식 인정이나 제휴를 뜻하지 않습니다.",
+          "epicsevensteam.com의 원문, 도해, 구성은 이 비공식 가이드를 이용하도록 제공됩니다. 본 사이트의 복사본을 공식 Smilegate, STOVE, Steam 자료인 것처럼 제시하지 마세요.",
+          "공식 아트워크, 공지, 스토어 페이지는 각 권리자의 자산입니다. 본 사이트는 공식 스플래시 아트를 게시하지 않으며 공식 발행물을 대체하지 않습니다."
+        ],
+        "use_h2": "허용되는 이용",
+        "use": [
+          "합법적이고 개인적인 정보 확인 목적으로만 이용하세요. 사이트를 방해·과부하·훼손하거나 보안 또는 접근 통제를 우회하려고 하지 마세요.",
+          "본 사이트를 이용해 계정·코드·게임 재화 판매를 광고하거나 협상하거나, Smilegate, STOVE, Valve, Steam 또는 사이트 운영자를 사칭하지 마세요.",
+          "멀웨어, 스팸, 비밀번호나 결제 정보 등 자격 증명이 포함된 메시지를 보내지 마세요. 남용 시 메일을 무시하거나, 필요한 경우 해당 플랫폼에 신고할 수 있습니다."
+        ],
+        "ads_h2": "광고",
+        "ads": [
+          "본 사이트는 무료로 읽을 수 있으며, 광고가 표시될 수 있습니다. 자세한 내용은 개인정보 페이지를 보세요.",
+          "Google AdSense Auto ads(게시자 ca-pub-3175943774981621)가 페이지에 광고를 배치할 수 있습니다. 본 사이트는 페이지 내 Adsterra 유닛도 표시합니다. 일부 페이지에서 첫 유용한 본문 뒤에 468×60 배너를, 페이지 하단 푸터에 네이티브 유닛을 둡니다.",
+          "본 사이트는 Adsterra popunder나 Social Bar를 사용하지 않습니다. 광고는 편집 내용과 비공식 고지를 바꾸지 않습니다. 승인된 Google 판매자 기록은 /ads.txt에 게시되어 있습니다."
+        ],
+        "warranty_h2": "보증 없음",
+        "warranty": [
+          "본 사이트는 무료 비공식 가이드로서 있는 그대로 제공됩니다. 모든 요약이 완전하거나 최신이거나 오류가 없다고, 또는 사이트가 항상 이용 가능하다고 보증하지 않습니다.",
+          "이벤트 기간, 배너 규칙, 계정 절차는 공식 공지나 클라이언트에서 바뀔 수 있습니다. 재화를 쓰거나 로그인을 바꾸기 전에 비용, 확률, 천장, 계정 절차를 STOVE와 게임에서 확인하세요.",
+          "관련 법령이 허용하는 범위에서, 사이트 운영자는 비공식 요약을 신뢰하거나 외부 링크의 제3자 사이트를 이용해 발생한 진행 손실, 소환, 구매, 계정 문제에 대해 책임지지 않습니다."
+        ],
+        "changes_h2": "약관 변경",
+        "changes": "이 약관은 변경될 수 있습니다. 이 페이지 상단의 날짜가 마지막 업데이트입니다. 약관을 수정하면 그 날짜를 갱신합니다. 개정 후에도 사이트를 계속 이용하면 변경된 약관에 동의한 것입니다.",
+        "contact_h2": "연락",
+        "contact": "이 약관이나 사이트 자체에 관한 질문은 privacy@epicsevensteam.com으로 보낼 수 있습니다. 비밀번호나 결제 정보는 보내지 마세요."
+      },
+      "ja": {
+        "title": "利用規約",
+        "meta": "epicsevensteam.com の独立した非公式 Epic Seven Steam ガイドの利用規約。Smilegate、STOVE、Valve、Steamではありません。",
+        "h1": "利用規約",
+        "updated": "最終更新 2026-12-04",
+        "lead": "本利用規約は、epicsevensteam.com（以下「本サイト」）の利用方法を定めます。本サイトは、Steam版エピックセブン向けの無料・独立・非公式のプレイヤーガイドです。本サイトを利用することで、本規約に同意したものとします。",
+        "who_h2": "本サイトの運営",
+        "who": [
+          "Epic Seven Steam Guideは独立した非公式の情報サイトです。Smilegate、STOVE、Valve、Steamが運営するものではなく、公式サポートでもありません。",
+          "サイト運営者への連絡先は privacy@epicsevensteam.com のみで、メールは Cloudflare Email Routing で転送されます。本サイトに公開された他のメールアドレス、電話番号、登録法人名はありません。",
+          "公式の行き先は、Steamストア、STOVE告知、公式の Smilegate または STOVE カスタマーサービスです。"
+        ],
+        "purpose_h2": "本サイトが提供するもの",
+        "purpose": [
+          "本サイトは、STOVE↔Steamの引き継ぎ手順、ファウンドリカレンダー、Secret Rabbit♥Hole のケースファイル、更新・メンテナンス・バナー・イベントのliving logなど、無料のプレイヤー向けガイドを公開しています。",
+          "各ページは公式のSTOVE告知とSteam情報を要約し、リンクします。進行状況の維持や日程の確認に役立てるための非公式な要約であり、公式クライアントや公式告知の代わりではありません。",
+          "日付、確率、規則、アカウント手順が公式クライアントや公式告知と異なる場合は、公式の情報に従ってください。"
+        ],
+        "not_h2": "本サイトが行わないこと",
+        "nots": [
+          "アカウント、ブックマークコード、不正コード、ゲーム内通貨の販売は行わず、それらの取引所も運営しません。",
+          "Smilegate、STOVE、Steamアカウントの復旧、リセット、紐付け解除、移管を代行できず、ゲームの支払いや返金も処理しません。",
+          "公式のゲームサポート、公式補償、公式パッチの約束は提供しません。それらには公式のSTOVEまたはSteamの窓口を使ってください。"
+        ],
+        "ip_h2": "商標とサイトの内容",
+        "ip": [
+          "Epic Seven、Smilegate、STOVE、Steam、Valve および関連する名称・商標は、それぞれの権利者に帰属します。本サイトに表示されていても、公式の後援や提携を意味しません。",
+          "epicsevensteam.com の原文、図、構成は、この非公式ガイドを利用できるように提供しています。本サイトの複製を公式の Smilegate、STOVE、Steam 資料であるかのように提示しないでください。",
+          "公式アートワーク、告知、ストアページは権利者の資産です。本サイトは公式スプラッシュアートを掲載せず、公式刊行物の代わりにもなりません。"
+        ],
+        "use_h2": "利用上のきまり",
+        "use": [
+          "適法で個人的な情報収集の目的で利用してください。本サイトを妨害、過負荷、破壊したり、セキュリティやアクセス制限を回避しようとしないでください。",
+          "本サイトを使ってアカウント、コード、ゲーム内通貨の販売を宣伝または交渉したり、Smilegate、STOVE、Valve、Steam、またはサイト運営者を装ったりしないでください。",
+          "マルウェア、スパム、パスワードや支払い情報などの認証情報を含むメッセージを送らないでください。悪用があった場合、メールを無視したり、必要に応じて関係プラットフォームへ報告したりすることがあります。"
+        ],
+        "ads_h2": "広告",
+        "ads": [
+          "本サイトは無料で閲覧でき、広告が表示される場合があります。詳細はプライバシーのページを参照してください。",
+          "Google AdSense の Auto ads（パブリッシャー ca-pub-3175943774981621）がページに広告を配置する場合があります。本サイトではページ内の Adsterra ユニットも表示します。一部ページでは最初の有用な本文の後に 468×60 バナーを、フッターにネイティブユニットを置いています。",
+          "本サイトは Adsterra の popunder や Social Bar を使用しません。広告は編集内容や非公式の注意書きを変えません。承認済みの Google 販売者記録は /ads.txt に公開しています。"
+        ],
+        "warranty_h2": "保証なし",
+        "warranty": [
+          "本サイトは無料の非公式ガイドとして、現状のまま提供されます。すべての要約が完全、最新、誤りがないこと、または本サイトが常に利用可能であることを保証しません。",
+          "イベント期間、バナー規則、アカウント手続きは、公式告知やクライアントで変わることがあります。資源を使ったりログインを変えたりする前に、費用、確率、天井、手順を STOVE とゲーム内で確認してください。",
+          "適用法が認める範囲で、サイト運営者は、非公式の要約を信頼したこと、または外部リンク先の第三者サイトを利用したことによって生じた進行の損失、召喚、購入、アカウント上の問題について責任を負いません。"
+        ],
+        "changes_h2": "本規約の変更",
+        "changes": "本規約は変更されることがあります。このページ上部の日付が最終更新日です。改訂した場合はその日付を更新します。改訂後も本サイトを利用し続ける場合、更新後の規約に同意したものとします。",
+        "contact_h2": "連絡",
+        "contact": "本規約または本サイトに関する質問は privacy@epicsevensteam.com に送れます。パスワードや支払い情報は送らないでください。"
+      },
+      "zh-tw": {
+        "title": "使用條款",
+        "meta": "epicsevensteam.com 獨立非官方 Epic Seven Steam 指南的使用條款。非 Smilegate、STOVE、Valve 或 Steam。",
+        "h1": "使用條款",
+        "updated": "最後更新 2026-12-04",
+        "lead": "本使用條款規範你如何使用 epicsevensteam.com（下稱「本站」）。本站是面向 Steam 版第七史詩的免費、獨立、非官方玩家指南。使用本站即表示你同意本條款。",
+        "who_h2": "本站由誰營運",
+        "who": [
+          "Epic Seven Steam Guide 是獨立非官方資訊站，並非由 Smilegate、STOVE、Valve 或 Steam 營運，也不是官方客服。",
+          "站長僅能透過 privacy@epicsevensteam.com 聯繫，來信經 Cloudflare Email Routing 轉送。本站沒有公布其他電子郵件、電話號碼或註冊公司名稱。",
+          "官方目的地仍為 Steam 商店、STOVE 公告，以及官方 Smilegate 或 STOVE 客服。"
+        ],
+        "purpose_h2": "本站提供什麼",
+        "purpose": [
+          "本站免費提供玩家指南與活頁日誌，包括 STOVE↔Steam 轉移說明、Foundry 日曆、Secret Rabbit♥Hole 的案例檔案，以及更新、維護、卡池與活動頁。",
+          "各頁會摘要並連結官方 STOVE 公告與 Steam 資訊，協助讀者保留進度與核對時程。這是非官方摘要，不能取代遊戲客戶端或官方公告。",
+          "若本站的日期、機率、規則或帳號步驟與官方客戶端或官方公告不符，請以官方來源為準。"
+        ],
+        "not_h2": "本站不做的事",
+        "nots": [
+          "我們不販售帳號、書籤代碼、灰產序號或遊戲內貨幣，也不經營此類交易市場。",
+          "我們無法代你復原、重設、解除綁定或轉移 Smilegate、STOVE 或 Steam 帳號，也不處理遊戲付款或退款。",
+          "我們不提供官方遊戲支援、官方補償或官方版本承諾。這類事項請走官方 STOVE 或 Steam 管道。"
+        ],
+        "ip_h2": "商標與網站內容",
+        "ip": [
+          "Epic Seven、Smilegate、STOVE、Steam、Valve 及相關名稱與商標歸各權利人所有。出現在本站並不代表背書或合作。",
+          "epicsevensteam.com 上的原文、圖示與編排是為了讓玩家使用本非官方指南。請勿把本站複製品說成官方 Smilegate、STOVE 或 Steam 資料。",
+          "官方美術、公告與商店頁面仍屬各權利人所有。本站不刊登官方宣傳圖，也不能取代官方出版物。"
+        ],
+        "use_h2": "可接受的使用",
+        "use": [
+          "請以合法、個人、查詢資訊為目的使用本站。請勿企圖干擾、超載或破壞本站，或規避安全與存取管制。",
+          "請勿利用本站宣傳或洽談帳號、代碼或遊戲內貨幣的買賣，或冒充 Smilegate、STOVE、Valve、Steam 或本站站長。",
+          "請勿寄送惡意程式、垃圾訊息，或含有密碼、付款資料或其他憑證的郵件。濫用可能導致來信不被回覆，必要時也會向相關平台舉報。"
+        ],
+        "ads_h2": "廣告",
+        "ads": [
+          "本站可免費閱讀，並可能顯示廣告，細節見隱私權頁面。",
+          "Google AdSense Auto ads（發布商 ca-pub-3175943774981621）可能在頁面放置廣告。本站也會顯示頁內 Adsterra 單元：部分頁面在第一段有用內容之後放置 468×60 橫幅，並在頁尾放置原生廣告單元。",
+          "本站不使用 Adsterra popunder 或 Social Bar。廣告不會改變編輯內容或非官方聲明。授權的 Google 賣方記錄公布於 /ads.txt。"
+        ],
+        "warranty_h2": "不提供保證",
+        "warranty": [
+          "本站是免費非官方指南，依現況提供。我們不保證每則摘要都完整、最新或沒有錯誤，也不保證本站隨時可用。",
+          "活動時段、卡池規則與帳號流程可能隨官方公告或客戶端改變。在花費資源或變更登入之前，請在 STOVE 與遊戲內確認費用、機率、保底與帳號步驟。",
+          "在適用法律允許的範圍內，站長不對因信賴非官方摘要，或經外部連結前往第三方網站而產生的進度損失、召喚、購買或帳號問題負責。"
+        ],
+        "changes_h2": "條款變更",
+        "changes": "本條款可能變更。本頁頂端日期為最後更新日期。若我們修改條款，會更新該日期。修訂後若你繼續使用本站，即表示接受更新後的條款。",
+        "contact_h2": "聯絡",
+        "contact": "關於本條款或本站本身的問題，可寄至 privacy@epicsevensteam.com。請勿寄密碼或付款資料。"
+      },
+      "th": {
+        "title": "ข้อกำหนดการใช้งาน",
+        "meta": "ข้อกำหนดการใช้งานของไกด์ Epic Seven บน Steam อย่างอิสระและไม่เป็นทางการที่ epicsevensteam.com ไม่ใช่ Smilegate, STOVE, Valve หรือ Steam",
+        "h1": "ข้อกำหนดการใช้งาน",
+        "updated": "อัปเดตล่าสุด 2026-12-04",
+        "lead": "ข้อกำหนดการใช้งานนี้กำหนดวิธีที่คุณใช้ epicsevensteam.com (เรียกว่า “เว็บไซต์”) เว็บนี้เป็นไกด์ผู้เล่นฟรี อิสระ และไม่เป็นทางการสำหรับ Epic Seven บน Steam การใช้เว็บไซต์ถือว่าคุณยอมรับข้อกำหนดนี้",
+        "who_h2": "ใครเป็นผู้ดูแลเว็บไซต์นี้",
+        "who": [
+          "Epic Seven Steam Guide เป็นเว็บข้อมูลอิสระอย่างไม่เป็นทางการ ไม่ได้ดำเนินการโดย Smilegate, STOVE, Valve หรือ Steam และไม่ใช่ฝ่ายสนับสนุนทางการ",
+          "ติดต่อผู้ดูแลเว็บได้ที่ privacy@epicsevensteam.com เท่านั้น จดหมายถูกส่งต่อผ่าน Cloudflare Email Routing ไม่มีอีเมล เบอร์โทร หรือชื่อนิติบุคคลจดทะเบียนอื่นที่เผยแพร่สำหรับเว็บนี้",
+          "ปลายทางทางการยังคงเป็นหน้าร้าน Steam ประกาศ STOVE และฝ่ายบริการลูกค้าทางการของ Smilegate หรือ STOVE"
+        ],
+        "purpose_h2": "สิ่งที่เว็บไซต์จัดให้",
+        "purpose": [
+          "เว็บนี้เผยแพร่ไกด์ผู้เล่นและบันทึกหน้าที่มีชีวิตโดยไม่มีค่าใช้จ่าย รวมถึงขั้นตอนการย้าย STOVE↔Steam ปฏิทิน Foundry แฟ้มคดีใน Secret Rabbit♥Hole และหน้าอัปเดต บำรุงรักษา แบนเนอร์ และอีเวนต์",
+          "แต่ละหน้าสรุปและลิงก์ประกาศ STOVE ทางการกับข้อมูล Steam เพื่อให้ผู้อ่านเก็บความคืบหน้าและตรวจตาราง เป็นบทสรุปอย่างไม่เป็นทางการ ไม่ใช่สิ่งทดแทนไคลเอนต์หรือประกาศทางการ",
+          "หากวัน เวลา อัตรา กฎ หรือขั้นตอนบัญชีในเว็บนี้ต่างจากไคลเอนต์ทางการหรือประกาศทางการ ให้ยึดแหล่งทางการ"
+        ],
+        "not_h2": "สิ่งที่เว็บไซต์ไม่ทำ",
+        "nots": [
+          "เราไม่ขายบัญชี โค้ดบุ๊กมาร์ก โค้ดเทา หรือสกุลเงินในเกม และไม่ดำเนินตลาดซื้อขายสิ่งเหล่านี้",
+          "เราไม่สามารถกู้ คืนค่า ปลดการผูก หรือย้ายบัญชี Smilegate, STOVE หรือ Steam ให้คุณได้ และไม่ประมวลผลการชำระเงินหรือการคืนเงินในเกม",
+          "เราไม่ให้การสนับสนุนเกมทางการ ค่าชดเชยทางการ หรือคำสัญญาแพตช์ทางการ เรื่องเหล่านั้นให้ใช้ช่องทาง STOVE หรือ Steam ทางการ"
+        ],
+        "ip_h2": "เครื่องหมายการค้าและเนื้อหาของเว็บ",
+        "ip": [
+          "Epic Seven, Smilegate, STOVE, Steam, Valve และชื่อกับเครื่องหมายที่เกี่ยวข้องเป็นของเจ้าของแต่ละราย การปรากฏบนเว็บนี้ไม่ได้หมายถึงการรับรองหรือความเกี่ยวข้อง",
+          "ข้อความต้นฉบับ แผนภาพ และการจัดหน้าใน epicsevensteam.com มีไว้ให้ผู้เล่นใช้ไกด์อย่างไม่เป็นทางการนี้ อย่านำสำเนาเว็บนี้ไปเสนอเสมือนเอกสารทางการของ Smilegate, STOVE หรือ Steam",
+          "งานศิลป์ทางการ ประกาศ และหน้าร้านค้าเป็นทรัพย์สินของเจ้าของ เว็บนี้ไม่เผยแพร่ภาพโปรโมตทางการ ทางการ และไม่ใช่สิ่งทดแทนสิ่งพิมพ์ทางการ"
+        ],
+        "use_h2": "การใช้ที่ยอมรับได้",
+        "use": [
+          "ใช้เว็บเพื่อวัตถุประสงค์ที่ถูกกฎหมาย เป็นเรื่องส่วนตัว และเพื่อข้อมูล อย่าพยายามรบกวน โหลดเกิน หรือทำลายเว็บ หรือเลี่ยงการรักษาความปลอดภัยและการควบคุมการเข้าถึง",
+          "อย่าใช้เว็บนี้โฆษณาหรือเจรจาการขายบัญชี โค้ด หรือสกุลเงินในเกม และอย่าแอบอ้างเป็น Smilegate, STOVE, Valve, Steam หรือผู้ดูแลเว็บ",
+          "อย่าส่งมัลแวร์ สแปม หรือข้อความที่มีรหัสผ่าน ข้อมูลการชำระเงิน หรือข้อมูลรับรองอื่น การใช้ในทางที่ผิดอาจทำให้จดหมายถูกละเว้น หรือหากจำเป็นจะมีการรายงานไปยังแพลตฟอร์มที่เกี่ยวข้อง"
+        ],
+        "ads_h2": "โฆษณา",
+        "ads": [
+          "เว็บนี้อ่านได้ฟรีและอาจแสดงโฆษณา รายละเอียดอยู่ในหน้าความเป็นส่วนตัว",
+          "โฆษณาอัตโนมัติ Google AdSense (publisher ca-pub-3175943774981621) อาจวางโฆษณาในหน้า เว็บนี้ยังแสดงหน่วย Adsterra ในหน้า: แบนเนอร์ 468×60 หลังเนื้อหาที่มีประโยชน์แรกในบางหน้า และหน่วยเนทีฟที่ส่วนท้ายหน้า",
+          "เว็บนี้ไม่ใช้ Adsterra popunder หรือ Social Bar โฆษณาไม่เปลี่ยนเนื้อหาบทบรรณาธิการหรือข้อความว่าไม่เป็นทางการ บันทึกผู้ขาย Google ที่ได้รับอนุญาตเผยแพร่ที่ /ads.txt"
+        ],
+        "warranty_h2": "ไม่มีการรับประกัน",
+        "warranty": [
+          "เว็บนี้ให้บริการตามสภาพในฐานะไกด์ฟรีอย่างไม่เป็นทางการ เราไม่รับประกันว่าทุกบทสรุปจะครบ ถ้วน ล่าสุด หรือปราศจากข้อผิดพลาด หรือว่าเว็บจะพร้อมใช้เสมอ",
+          "ช่วงอีเวนต์ กฎแบนเนอร์ และขั้นตอนบัญชีอาจเปลี่ยนในประกาศทางการหรือในไคลเอนต์ ตรวจต้นทุน อัตรา pity และขั้นตอนบัญชีบน STOVE และในเกมก่อนใช้ทรัพยากรหรือเปลี่ยนการเข้าสู่ระบบ",
+          "ในขอบเขตที่กฎหมายที่ใช้บังคับอนุญาต ผู้ดูแลเว็บไม่รับผิดต่อความคืบหน้าที่เสียไป การซัมมอน การซื้อ หรือปัญหาบัญชีที่เกิดจากการพึ่งบทสรุปอย่างไม่เป็นทางการ หรือจากเว็บบุคคลที่สามที่เข้าถึงผ่านลิงก์ภายนอก"
+        ],
+        "changes_h2": "การเปลี่ยนแปลงข้อกำหนด",
+        "changes": "ข้อกำหนดนี้อาจเปลี่ยน วันที่ด้านบนของหน้านี้คือการอัปเดตล่าสุด หากเราแก้ไขข้อกำหนด เราจะอัปเดตวันนั้น การใช้เว็บต่อไปหลังการแก้ไขหมายความว่าคุณยอมรับข้อกำหนดที่อัปเดตแล้ว",
+        "contact_h2": "ติดต่อ",
+        "contact": "คำถามเกี่ยวกับข้อกำหนดนี้หรือเกี่ยวกับเว็บไซต์เอง ส่งได้ที่ privacy@epicsevensteam.com อย่าส่งรหัสผ่านหรือข้อมูลการชำระเงิน"
+      },
+      "es": {
+        "title": "Términos de uso",
+        "meta": "Términos de uso de la guía independiente no oficial de Epic Seven en Steam en epicsevensteam.com. No es Smilegate, STOVE, Valve ni Steam.",
+        "h1": "Términos de uso",
+        "updated": "Última actualización: 2026-12-04",
+        "lead": "Estos términos de uso rigen cómo puedes usar epicsevensteam.com (el “sitio”). El sitio es una guía gratuita, independiente y no oficial para jugadores de Epic Seven en Steam. Al usar el sitio, aceptas estos términos.",
+        "who_h2": "Quién opera este sitio",
+        "who": [
+          "Epic Seven Steam Guide es un sitio de información independiente no oficial. No lo operan Smilegate, STOVE, Valve ni Steam, y no es soporte oficial.",
+          "Al operador del sitio solo se le puede contactar en privacy@epicsevensteam.com, que se entrega mediante Cloudflare Email Routing. No hay otro correo, teléfono ni nombre de sociedad registrada publicado para este sitio.",
+          "Los destinos oficiales siguen siendo la tienda de Steam, los avisos de STOVE y el servicio de atención oficial de Smilegate o STOVE."
+        ],
+        "purpose_h2": "Qué ofrece el sitio",
+        "purpose": [
+          "El sitio publica de forma gratuita guías para jugadores y registros vivos, incluida una guía de transferencia STOVE↔Steam, un calendario de Foundry, Case Files de Secret Rabbit♥Hole y páginas de actualizaciones, mantenimiento, banners y eventos.",
+          "Las páginas resumen y enlazan avisos oficiales de STOVE e información de Steam para que puedas conservar el progreso y comprobar horarios. Son resúmenes no oficiales, no un sustituto del cliente ni de los avisos oficiales.",
+          "Si una fecha, una tasa, una regla o un paso de cuenta de este sitio difiere del cliente oficial o de un aviso oficial, sigue la fuente oficial."
+        ],
+        "not_h2": "Lo que el sitio no hace",
+        "nots": [
+          "No vendemos cuentas, códigos de marcadores, códigos de mercado gris ni moneda del juego, y no operamos un mercado para esas cosas.",
+          "No podemos recuperar, restablecer, desvincular o transferir cuentas de Smilegate, STOVE o Steam en tu nombre, y no tramitamos pagos ni reembolsos del juego.",
+          "No damos soporte oficial del juego, compensación oficial ni promesas oficiales de parche. Para eso, usa los canales oficiales de STOVE o Steam."
+        ],
+        "ip_h2": "Marcas y contenido del sitio",
+        "ip": [
+          "Epic Seven, Smilegate, STOVE, Steam, Valve y los nombres y marcas relacionados pertenecen a sus respectivos propietarios. Su aparición en este sitio no implica respaldo ni afiliación.",
+          "El texto original, los diagramas y la organización de epicsevensteam.com se ofrecen para que los jugadores usen esta guía no oficial. No presentes copias de este sitio como material oficial de Smilegate, STOVE o Steam.",
+          "El arte oficial, los avisos y las páginas de tienda siguen siendo propiedad de sus dueños. Este sitio no publica arte promocional oficial y no sustituye las publicaciones oficiales."
+        ],
+        "use_h2": "Uso aceptable",
+        "use": [
+          "Usa el sitio con fines lícitos, personales e informativos. No intentes interrumpir, sobrecargar o romper el sitio, ni eludir la seguridad o los controles de acceso.",
+          "No uses este sitio para anunciar o negociar la venta de cuentas, códigos o moneda del juego, ni para hacerte pasar por Smilegate, STOVE, Valve, Steam o el operador del sitio.",
+          "No envíes malware, correo no deseado ni mensajes que contengan contraseñas, datos de pago u otras credenciales. El abuso puede hacer que el correo se ignore o, si es necesario, que se denuncie a la plataforma correspondiente."
+        ],
+        "ads_h2": "Publicidad",
+        "ads": [
+          "El sitio se puede leer gratis y puede mostrar publicidad, descrita en la política de privacidad.",
+          "Los anuncios automáticos de Google AdSense (editor ca-pub-3175943774981621) pueden colocar anuncios en las páginas. Este sitio también muestra unidades Adsterra en la página: un banner de 468×60 después del primer contenido útil en páginas seleccionadas, y una unidad nativa en el pie de página.",
+          "Este sitio no usa popunder ni Social Bar de Adsterra. Los anuncios no cambian el contenido editorial ni el aviso de no oficialidad. El registro de vendedor autorizado de Google se publica en /ads.txt."
+        ],
+        "warranty_h2": "Sin garantía",
+        "warranty": [
+          "El sitio se ofrece tal cual, como una guía no oficial gratuita. No garantizamos que cada resumen sea completo, actual o exento de errores, ni que el sitio esté siempre disponible.",
+          "Las ventanas de eventos, las reglas de banners y los procedimientos de cuenta pueden cambiar en avisos oficiales o en el cliente. Confirma costes, tasas, pity y pasos de cuenta en STOVE y en el juego antes de gastar recursos o cambiar un inicio de sesión.",
+          "En la medida en que lo permita la ley aplicable, el operador del sitio no responde por progreso perdido, invocaciones, compras o problemas de cuenta que surjan de confiar en resúmenes no oficiales, o de sitios de terceros alcanzados por enlaces salientes."
+        ],
+        "changes_h2": "Cambios en estos términos",
+        "changes": "Estos términos pueden cambiar. La fecha de la parte superior de esta página es la última actualización. Si revisamos los términos, actualizaremos esa fecha. Seguir usando el sitio después de una revisión significa que aceptas los términos actualizados.",
+        "contact_h2": "Contacto",
+        "contact": "Las preguntas sobre estos términos, o sobre el sitio en sí, pueden enviarse a privacy@epicsevensteam.com. No envíes contraseñas ni información de pago."
+      },
+      "pt": {
+        "title": "Termos de uso",
+        "meta": "Termos de uso do guia independente e não oficial de Epic Seven no Steam em epicsevensteam.com. Não é Smilegate, STOVE, Valve ou Steam.",
+        "h1": "Termos de uso",
+        "updated": "Última atualização: 2026-12-04",
+        "lead": "Estes termos de uso regem como você pode usar o epicsevensteam.com (o “site”). O site é um guia gratuito, independente e não oficial para jogadores de Epic Seven no Steam. Ao usar o site, você concorda com estes termos.",
+        "who_h2": "Quem opera este site",
+        "who": [
+          "O Epic Seven Steam Guide é um site de informações independente e não oficial. Não é operado pela Smilegate, STOVE, Valve ou Steam, e não é suporte oficial.",
+          "O operador do site só pode ser contatado em privacy@epicsevensteam.com, entregue por Cloudflare Email Routing. Não há outro e-mail, telefone ou nome de empresa registrada publicado para este site.",
+          "Os destinos oficiais continuam sendo a loja da Steam, os avisos da STOVE e o atendimento oficial da Smilegate ou da STOVE."
+        ],
+        "purpose_h2": "O que o site oferece",
+        "purpose": [
+          "O site publica gratuitamente guias para jogadores e registros vivos, incluindo um passo a passo de transferência STOVE↔Steam, um calendário do Foundry, Case Files de Secret Rabbit♥Hole e páginas de atualizações, manutenção, banners e eventos.",
+          "As páginas resumem e vinculam avisos oficiais da STOVE e informações da Steam para que você conserve o progresso e confira prazos. São resumos não oficiais, não um substituto do cliente ou dos avisos oficiais.",
+          "Quando uma data, taxa, regra ou etapa de conta neste site diferir do cliente oficial ou de um aviso oficial, siga a fonte oficial."
+        ],
+        "not_h2": "O que o site não faz",
+        "nots": [
+          "Não vendemos contas, códigos de bookmark, códigos cinza ou moeda do jogo, e não operamos um mercado para essas coisas.",
+          "Não podemos recuperar, redefinir, desvincular ou transferir contas da Smilegate, STOVE ou Steam em seu nome, e não processamos pagamentos ou reembolsos do jogo.",
+          "Não prestamos suporte oficial do jogo, compensação oficial nem promessas oficiais de patch. Para isso, use os canais oficiais da STOVE ou da Steam."
+        ],
+        "ip_h2": "Marcas e conteúdo do site",
+        "ip": [
+          "Epic Seven, Smilegate, STOVE, Steam, Valve e nomes e marcas relacionados pertencem aos respectivos proprietários. Sua aparição neste site não implica endosso ou afiliação.",
+          "O texto original, os diagramas e a organização em epicsevensteam.com são oferecidos para que os jogadores usem este guia não oficial. Não apresente cópias deste site como material oficial da Smilegate, STOVE ou Steam.",
+          "A arte oficial, os avisos e as páginas da loja continuam sendo propriedade de seus donos. Este site não publica arte oficial de divulgação e não substitui publicações oficiais."
+        ],
+        "use_h2": "Uso aceitável",
+        "use": [
+          "Use o site para fins lícitos, pessoais e informativos. Não tente interromper, sobrecarregar ou quebrar o site, nem contornar a segurança ou os controles de acesso.",
+          "Não use este site para anunciar ou negociar a venda de contas, códigos ou moeda do jogo, nem para se passar pela Smilegate, STOVE, Valve, Steam ou pelo operador do site.",
+          "Não envie malware, spam ou mensagens que contenham senhas, dados de pagamento ou outras credenciais. Abuso pode levar a e-mails ignorados ou, se necessário, a denúncias à plataforma pertinente."
+        ],
+        "ads_h2": "Publicidade",
+        "ads": [
+          "O site pode ser lido de graça e pode exibir publicidade, descrita na política de privacidade.",
+          "Os anúncios automáticos do Google AdSense (publicador ca-pub-3175943774981621) podem colocar anúncios nas páginas. Este site também exibe unidades Adsterra na página: um banner 468×60 depois do primeiro conteúdo útil em páginas selecionadas, e uma unidade nativa no rodapé.",
+          "Este site não usa popunder nem Social Bar da Adsterra. Os anúncios não alteram o conteúdo editorial nem o aviso de que o site não é oficial. O registro de vendedor autorizado do Google é publicado em /ads.txt."
+        ],
+        "warranty_h2": "Sem garantia",
+        "warranty": [
+          "O site é fornecido no estado em que se encontra, como um guia não oficial gratuito. Não garantimos que cada resumo seja completo, atual ou isento de erros, nem que o site esteja sempre disponível.",
+          "Janelas de eventos, regras de banners e procedimentos de conta podem mudar em avisos oficiais ou no cliente. Confirme custos, taxas, pity e etapas de conta na STOVE e no jogo antes de gastar recursos ou alterar um login.",
+          "Na medida permitida pela lei aplicável, o operador do site não se responsabiliza por progresso perdido, invocações, compras ou problemas de conta decorrentes de confiar em resumos não oficiais, ou de sites de terceiros alcançados por links de saída."
+        ],
+        "changes_h2": "Alterações nestes termos",
+        "changes": "Estes termos podem mudar. A data no topo desta página é a última atualização. Se revisarmos os termos, atualizaremos essa data. Continuar a usar o site após uma revisão significa que você aceita os termos atualizados.",
+        "contact_h2": "Contato",
+        "contact": "Perguntas sobre estes termos, ou sobre o próprio site, podem ser enviadas para privacy@epicsevensteam.com. Não envie senhas nem informações de pagamento."
+      },
+      "de": {
+        "title": "Nutzungsbedingungen",
+        "meta": "Nutzungsbedingungen für den unabhängigen, inoffiziellen Epic Seven Steam Guide unter epicsevensteam.com. Kein Smilegate, STOVE, Valve oder Steam.",
+        "h1": "Nutzungsbedingungen",
+        "updated": "Zuletzt aktualisiert 2026-12-04",
+        "lead": "Diese Nutzungsbedingungen regeln, wie du epicsevensteam.com (die „Seite“) nutzen darfst. Die Seite ist ein kostenloser, unabhängiger, inoffizieller Spielerguide für Epic Seven auf Steam. Mit der Nutzung der Seite stimmst du diesen Bedingungen zu.",
+        "who_h2": "Wer diese Seite betreibt",
+        "who": [
+          "Epic Seven Steam Guide ist eine unabhängige, inoffizielle Informationsseite. Sie wird nicht von Smilegate, STOVE, Valve oder Steam betrieben und ist kein offizieller Support.",
+          "Der Seitenbetreiber ist nur unter privacy@epicsevensteam.com erreichbar; die Post wird über Cloudflare Email Routing zugestellt. Für diese Seite ist keine weitere E-Mail, Telefonnummer oder eingetragene Firma veröffentlicht.",
+          "Offizielle Ziele bleiben der Steam-Store, STOVE-Hinweise und der offizielle Kundendienst von Smilegate oder STOVE."
+        ],
+        "purpose_h2": "Was die Seite bietet",
+        "purpose": [
+          "Die Seite veröffentlicht kostenlose Spielerleitfäden und lebende Protokolle, darunter eine STOVE↔Steam-Transferanleitung, einen Foundry-Kalender, Case Files zu Secret Rabbit♥Hole sowie Seiten zu Updates, Wartung, Bannern und Events.",
+          "Die Seiten fassen offizielle STOVE-Hinweise und Steam-Informationen zusammen und verlinken sie, damit Leser den Fortschritt behalten und Zeitpläne prüfen können. Es sind inoffizielle Zusammenfassungen, kein Ersatz für den Client oder offizielle Hinweise.",
+          "Weicht ein Datum, eine Rate, eine Regel oder ein Kontoschritt auf dieser Seite vom offiziellen Client oder einem offiziellen Hinweis ab, folge der offiziellen Quelle."
+        ],
+        "not_h2": "Was die Seite nicht tut",
+        "nots": [
+          "Wir verkaufen keine Konten, Bookmark-Codes, Gray Codes oder Spielwährung und betreiben keinen Marktplatz dafür.",
+          "Wir können Smilegate-, STOVE- oder Steam-Konten nicht in deinem Auftrag wiederherstellen, zurücksetzen, entbinden oder übertragen und verarbeiten keine Spielzahlungen oder Erstattungen.",
+          "Wir leisten keinen offiziellen Spielsupport, keine offizielle Entschädigung und keine offiziellen Patch-Zusagen. Dafür nutze die offiziellen STOVE- oder Steam-Kanäle."
+        ],
+        "ip_h2": "Marken und Seiteninhalt",
+        "ip": [
+          "Epic Seven, Smilegate, STOVE, Steam, Valve sowie verwandte Namen und Marken gehören ihren jeweiligen Inhabern. Ihr Erscheinen auf dieser Seite bedeutet keine Billigung oder Verbindung.",
+          "Originaltext, Diagramme und Gliederung auf epicsevensteam.com werden bereitgestellt, damit Spieler diesen inoffiziellen Guide nutzen können. Stelle Kopien dieser Seite nicht als offizielles Material von Smilegate, STOVE oder Steam dar.",
+          "Offizielle Grafiken, Hinweise und Store-Seiten bleiben Eigentum ihrer Inhaber. Diese Seite veröffentlicht keine offizielle Splash-Art und ersetzt keine offiziellen Veröffentlichungen."
+        ],
+        "use_h2": "Zulässige Nutzung",
+        "use": [
+          "Nutze die Seite für rechtmäßige, persönliche, informative Zwecke. Versuche nicht, die Seite zu stören, zu überlasten oder zu beschädigen oder Sicherheits- oder Zugangskontrollen zu umgehen.",
+          "Nutze diese Seite nicht, um den Verkauf von Konten, Codes oder Spielwährung zu bewerben oder auszuhandeln, und gib dich nicht als Smilegate, STOVE, Valve, Steam oder als Seitenbetreiber aus.",
+          "Sende kein Schadprogramm, keinen Spam und keine Nachrichten mit Passwörtern, Zahlungsdaten oder anderen Zugangsdaten. Missbrauch kann dazu führen, dass Post ignoriert oder, falls nötig, an die betreffende Plattform gemeldet wird."
+        ],
+        "ads_h2": "Werbung",
+        "ads": [
+          "Die Seite ist kostenlos lesbar und kann Werbung anzeigen, beschrieben in der Datenschutzerklärung.",
+          "Automatische Google-AdSense-Anzeigen (Publisher ca-pub-3175943774981621) können Anzeigen auf Seiten platzieren. Diese Seite zeigt außerdem seiteninterne Adsterra-Einheiten: ein 468×60-Banner nach dem ersten nützlichen Inhalt auf ausgewählten Seiten sowie eine Native-Unit in der Fußzeile.",
+          "Diese Seite verwendet kein Adsterra-Popunder und keine Social Bar. Anzeigen ändern nichts an redaktionellen Inhalten oder am Hinweis, dass dies eine inoffizielle Seite ist. Der Eintrag zum autorisierten Google-Verkäufer ist unter /ads.txt veröffentlicht."
+        ],
+        "warranty_h2": "Keine Gewähr",
+        "warranty": [
+          "Die Seite wird als kostenloser inoffizieller Guide unverändert bereitgestellt. Wir gewährleisten nicht, dass jede Zusammenfassung vollständig, aktuell oder fehlerfrei ist oder dass die Seite stets verfügbar ist.",
+          "Eventfenster, Bannerregeln und Kontovorgänge können sich in offiziellen Hinweisen oder im Client ändern. Prüfe Kosten, Raten, Pity und Kontoschritte auf STOVE und im Spiel, bevor du Ressourcen ausgibst oder eine Anmeldung änderst.",
+          "Soweit geltendes Recht es zulässt, haftet der Seitenbetreiber nicht für verlorenen Fortschritt, Beschwörungen, Käufe oder Kontoprobleme, die daraus entstehen, dass inoffiziellen Zusammenfassungen vertraut wird oder dass über ausgehende Links Drittseiten aufgerufen werden."
+        ],
+        "changes_h2": "Änderungen dieser Bedingungen",
+        "changes": "Diese Bedingungen können sich ändern. Das Datum oben auf dieser Seite ist die letzte Aktualisierung. Wenn wir die Bedingungen überarbeiten, aktualisieren wir dieses Datum. Die weitere Nutzung der Seite nach einer Überarbeitung bedeutet, dass du die aktualisierten Bedingungen akzeptierst.",
+        "contact_h2": "Kontakt",
+        "contact": "Fragen zu diesen Bedingungen oder zur Seite selbst kannst du an privacy@epicsevensteam.com senden. Sende keine Passwörter oder Zahlungsinformationen."
+      },
+      "fr": {
+        "title": "Conditions d'utilisation",
+        "meta": "Conditions d'utilisation du guide indépendant et non officiel d'Epic Seven sur Steam, epicsevensteam.com. Pas Smilegate, STOVE, Valve ou Steam.",
+        "h1": "Conditions d'utilisation",
+        "updated": "Dernière mise à jour : 2026-12-04",
+        "lead": "Ces conditions d'utilisation régissent l'usage que vous pouvez faire d'epicsevensteam.com (le « site »). Le site est un guide gratuit, indépendant et non officiel pour les joueurs d'Epic Seven sur Steam. En utilisant le site, vous acceptez ces conditions.",
+        "who_h2": "Qui exploite ce site",
+        "who": [
+          "Epic Seven Steam Guide est un site d'information indépendant et non officiel. Il n'est pas exploité par Smilegate, STOVE, Valve ou Steam, et ce n'est pas un support officiel.",
+          "L'opérateur du site peut être joint uniquement à l'adresse privacy@epicsevensteam.com, acheminée via Cloudflare Email Routing. Aucun autre e-mail, numéro de téléphone ou nom de société immatriculée n'est publié pour ce site.",
+          "Les destinations officielles restent la boutique Steam, les avis STOVE et le service client officiel de Smilegate ou de STOVE."
+        ],
+        "purpose_h2": "Ce que le site propose",
+        "purpose": [
+          "Le site publie gratuitement des guides pour les joueurs et des journaux vivants, notamment un parcours de transfert STOVE↔Steam, un calendrier Foundry, les Case Files de Secret Rabbit♥Hole, ainsi que des pages sur les mises à jour, la maintenance, les bannières et les événements.",
+          "Les pages résument et relient les avis officiels STOVE et les informations Steam afin que vous puissiez conserver votre progression et vérifier les calendriers. Ce sont des résumés non officiels, pas un substitut du client ou des avis officiels.",
+          "Si une date, un taux, une règle ou une étape de compte sur ce site diffère du client officiel ou d'un avis officiel, suivez la source officielle."
+        ],
+        "not_h2": "Ce que le site ne fait pas",
+        "nots": [
+          "Nous ne vendons ni comptes, ni codes de signets, ni codes gris, ni monnaie en jeu, et nous n'exploitons pas de place de marché pour ces éléments.",
+          "Nous ne pouvons pas récupérer, réinitialiser, détacher ou transférer des comptes Smilegate, STOVE ou Steam à votre place, et nous ne traitons pas les paiements ou remboursements du jeu.",
+          "Nous n'offrons pas de support de jeu officiel, d'indemnisation officielle ni de promesses de correctif officielles. Pour cela, utilisez les canaux officiels STOVE ou Steam."
+        ],
+        "ip_h2": "Marques et contenu du site",
+        "ip": [
+          "Epic Seven, Smilegate, STOVE, Steam, Valve et les noms et marques associés appartiennent à leurs propriétaires respectifs. Leur apparition sur ce site n'implique ni endorsement ni affiliation.",
+          "Le texte original, les schémas et l'organisation d'epicsevensteam.com sont fournis pour que les joueurs puissent utiliser ce guide non officiel. Ne présentez pas des copies de ce site comme du matériel officiel Smilegate, STOVE ou Steam.",
+          "Les illustrations officielles, les avis et les pages de boutique restent la propriété de leurs titulaires. Ce site ne publie pas d'art promotionnel officiel et ne remplace pas les publications officielles."
+        ],
+        "use_h2": "Utilisation acceptable",
+        "use": [
+          "Utilisez le site à des fins licites, personnelles et d'information. N'essayez pas de perturber, de surcharger ou de casser le site, ni de contourner la sécurité ou les contrôles d'accès.",
+          "N'utilisez pas ce site pour annoncer ou négocier la vente de comptes, de codes ou de monnaie en jeu, ni pour vous faire passer pour Smilegate, STOVE, Valve, Steam ou l'opérateur du site.",
+          "N'envoyez pas de logiciels malveillants, de courrier indésirable ni de messages contenant des mots de passe, des informations de paiement ou d'autres identifiants. Un abus peut conduire à l'ignorance du courrier ou, si nécessaire, à un signalement auprès de la plateforme concernée."
+        ],
+        "ads_h2": "Publicité",
+        "ads": [
+          "Le site se lit gratuitement et peut afficher de la publicité, décrite dans la page de confidentialité.",
+          "Les annonces automatiques Google AdSense (éditeur ca-pub-3175943774981621) peuvent placer des publicités sur les pages. Ce site affiche aussi des unités Adsterra dans la page : une bannière 468×60 après le premier contenu utile sur certaines pages, et une unité native dans le pied de page.",
+          "Ce site n'utilise ni popunder ni Social Bar Adsterra. Les publicités ne modifient ni le contenu éditorial ni l'avertissement de non-officialité. L'enregistrement du vendeur Google autorisé est publié sur /ads.txt."
+        ],
+        "warranty_h2": "Absence de garantie",
+        "warranty": [
+          "Le site est fourni en l'état, comme guide non officiel gratuit. Nous ne garantissons pas que chaque résumé soit complet, à jour ou exempt d'erreurs, ni que le site soit toujours disponible.",
+          "Les fenêtres d'événements, les règles de bannières et les procédures de compte peuvent changer dans les avis officiels ou dans le client. Confirmez les coûts, les taux, la pitié et les étapes de compte sur STOVE et dans le jeu avant de dépenser des ressources ou de modifier une connexion.",
+          "Dans la mesure permise par le droit applicable, l'opérateur du site n'est pas responsable des progressions perdues, invocations, achats ou problèmes de compte découlant de la confiance accordée à des résumés non officiels, ou de sites tiers atteints par des liens sortants."
+        ],
+        "changes_h2": "Modifications de ces conditions",
+        "changes": "Ces conditions peuvent changer. La date en haut de cette page est celle de la dernière mise à jour. Si nous révisons les conditions, nous mettrons à jour cette date. Continuer à utiliser le site après une révision signifie que vous acceptez les conditions mises à jour.",
+        "contact_h2": "Contact",
+        "contact": "Les questions sur ces conditions, ou sur le site lui-même, peuvent être envoyées à privacy@epicsevensteam.com. N'envoyez pas de mots de passe ni d'informations de paiement."
+      },
+      "pl": {
+        "title": "Regulamin",
+        "meta": "Regulamin niezależnego, nieoficjalnego poradnika Epic Seven na Steam na epicsevensteam.com. Nie Smilegate, STOVE, Valve ani Steam.",
+        "h1": "Regulamin",
+        "updated": "Ostatnia aktualizacja 2026-12-04",
+        "lead": "Niniejszy regulamin określa, jak wolno korzystać z epicsevensteam.com (dalej „strona”). Strona jest bezpłatnym, niezależnym, nieoficjalnym poradnikiem dla graczy Epic Seven na Steam. Korzystając ze strony, akceptujesz ten regulamin.",
+        "who_h2": "Kto prowadzi tę stronę",
+        "who": [
+          "Epic Seven Steam Guide to niezależny, nieoficjalny serwis informacyjny. Nie prowadzą go Smilegate, STOVE, Valve ani Steam i nie jest to oficjalne wsparcie.",
+          "Z operatorem strony można się kontaktować wyłącznie pod adresem privacy@epicsevensteam.com, obsługiwanym przez Cloudflare Email Routing. Dla tej strony nie opublikowano innego adresu e-mail, telefonu ani zarejestrowanej nazwy firmy.",
+          "Oficjalnymi miejscami pozostają sklep Steam, komunikaty STOVE oraz oficjalne wsparcie Smilegate lub STOVE."
+        ],
+        "purpose_h2": "Co strona zapewnia",
+        "purpose": [
+          "Strona publikuje bezpłatne poradniki i żywe dzienniki, w tym przewodnik po transferze STOVE↔Steam, kalendarz Foundry, Case Files z Secret Rabbit♥Hole oraz strony aktualizacji, konserwacji, bannerów i wydarzeń.",
+          "Strony streszczają i linkują oficjalne komunikaty STOVE oraz informacje Steam, aby można było zachować postępy i sprawdzać harmonogramy. To nieoficjalne streszczenia, a nie substytut klienta ani oficjalnych komunikatów.",
+          "Jeśli data, szansa, zasada lub krok dotyczący konta na tej stronie różni się od oficjalnego klienta albo oficjalnego komunikatu, stosuj się do źródła oficjalnego."
+        ],
+        "not_h2": "Czego strona nie robi",
+        "nots": [
+          "Nie sprzedajemy kont, kodów zakładek, szarych kodów ani waluty w grze i nie prowadzimy rynku takich rzeczy.",
+          "Nie możemy w Twoim imieniu odzyskać, zresetować, odwiązać ani przenieść kont Smilegate, STOVE ani Steam i nie obsługujemy płatności ani zwrotów z gry.",
+          "Nie zapewniamy oficjalnego wsparcia do gry, oficjalnego odszkodowania ani oficjalnych obietnic poprawek. W takich sprawach korzystaj z oficjalnych kanałów STOVE lub Steam."
+        ],
+        "ip_h2": "Znaki towarowe i treść strony",
+        "ip": [
+          "Epic Seven, Smilegate, STOVE, Steam, Valve oraz powiązane nazwy i znaki należą do ich właścicieli. Ich pojawienie się na tej stronie nie oznacza poparcia ani powiązania.",
+          "Oryginalny tekst, schematy i układ na epicsevensteam.com są udostępniane, aby gracze mogli korzystać z tego nieoficjalnego poradnika. Nie przedstawiaj kopii tej strony jako oficjalnych materiałów Smilegate, STOVE lub Steam.",
+          "Oficjalne grafiki, komunikaty i strony sklepu pozostają własnością ich właścicieli. Ta strona nie publikuje oficjalnego splash artu i nie zastępuje oficjalnych publikacji."
+        ],
+        "use_h2": "Dopuszczalne korzystanie",
+        "use": [
+          "Korzystaj ze strony w celach zgodnych z prawem, osobistych i informacyjnych. Nie próbuj zakłócać, przeciążać ani psuć strony ani omijać zabezpieczeń lub kontroli dostępu.",
+          "Nie używaj tej strony do reklamowania lub negocjowania sprzedaży kont, kodów albo waluty w grze ani do podszywania się pod Smilegate, STOVE, Valve, Steam lub operatora strony.",
+          "Nie wysyłaj złośliwego oprogramowania, spamu ani wiadomości zawierających hasła, dane płatnicze lub inne dane uwierzytelniające. Nadużycie może skutkować zignorowaniem poczty albo, w razie potrzeby, zgłoszeniem do właściwej platformy."
+        ],
+        "ads_h2": "Reklamy",
+        "ads": [
+          "Strona jest bezpłatna do czytania i może wyświetlać reklamy, opisane na stronie prywatności.",
+          "Automatyczne reklamy Google AdSense (wydawca ca-pub-3175943774981621) mogą umieszczać reklamy na stronach. Ta strona pokazuje także jednostki Adsterra w treści: baner 468×60 po pierwszej przydatnej treści na wybranych stronach oraz jednostkę natywną w stopce.",
+          "Ta strona nie używa popundera ani Social Bar Adsterra. Reklamy nie zmieniają treści redakcyjnych ani zastrzeżenia o nieoficjalności. Zapis autoryzowanego sprzedawcy Google jest publikowany w /ads.txt."
+        ],
+        "warranty_h2": "Brak gwarancji",
+        "warranty": [
+          "Strona jest udostępniana w stanie, w jakim jest, jako bezpłatny nieoficjalny poradnik. Nie gwarantujemy, że każde streszczenie jest kompletne, aktualne i wolne od błędów, ani że strona będzie zawsze dostępna.",
+          "Okna wydarzeń, zasady bannerów i procedury konta mogą się zmieniać w oficjalnych komunikatach lub w kliencie. Przed wydaniem zasobów lub zmianą logowania potwierdź koszty, szanse, pity i kroki dotyczące konta na STOVE i w grze.",
+          "W zakresie dozwolonym przez obowiązujące prawo operator strony nie ponosi odpowiedzialności za utracone postępy, przywołania, zakupy lub problemy z kontem wynikające z polegania na nieoficjalnych streszczeniach albo ze stron trzecich otwartych przez odnośniki wychodzące."
+        ],
+        "changes_h2": "Zmiany tego regulaminu",
+        "changes": "Ten regulamin może ulec zmianie. Data na górze tej strony to ostatnia aktualizacja. Jeśli zmienimy regulamin, zaktualizujemy tę datę. Dalsze korzystanie ze strony po zmianie oznacza, że akceptujesz zaktualizowany regulamin.",
+        "contact_h2": "Kontakt",
+        "contact": "Pytania o ten regulamin lub o samą stronę można wysyłać na privacy@epicsevensteam.com. Nie wysyłaj haseł ani danych płatniczych."
+      }
+    },
   "/heroes/": {
     "en": {
       "title": "Epic Seven heroes — beginner picks",

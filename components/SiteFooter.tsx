@@ -12,9 +12,11 @@ export function SiteFooter({ locale = 'en' }: { locale?: Locale }) {
       <p className="footer-links">
         <Link href={localizedPath(locale, '/privacy/')}>{t.privacy}</Link>
         {' · '}
-        <Link href={localizedPath(locale, '/about/')}>{t.about}</Link>
+        <Link href={localizedPath(locale, '/terms/')}>{t.terms}</Link>
         {' · '}
         <Link href={localizedPath(locale, '/contact/')}>{t.contact}</Link>
+        {' · '}
+        <Link href={localizedPath(locale, '/about/')}>{t.about}</Link>
         {locale === 'en' ? (
           <>
             {' · '}

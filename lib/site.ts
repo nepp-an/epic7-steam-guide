@@ -231,6 +231,7 @@ export const CORE_PATHS = [
   '/about/',
   '/contact/',
   '/privacy/',
+  '/terms/',
 ] as const;
 
 export const OFFICIAL = {

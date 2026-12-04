@@ -33,6 +33,7 @@ const PATHS = [
   '/about/',
   '/contact/',
   '/privacy/',
+  '/terms/',
 ];
 /**
  * Case Files is a full page in English, Korean, Traditional Chinese, and Thai.
@@ -75,6 +76,14 @@ for (const loc of ['ko', 'ja', 'zh-tw', 'th', 'es', 'pt', 'de', 'fr', 'pl']) {
   LASTMOD_OVERRIDES[`${ORIGIN}/${loc}/secret-rabbit-hole/`] = TODAY;
   LASTMOD_OVERRIDES[`${ORIGIN}/${loc}/updates/`] = TODAY;
   LASTMOD_OVERRIDES[`${ORIGIN}/${loc}/banners/`] = TODAY;
+}
+const LEGAL_CHANGED = '2026-12-04';
+const LEGAL_PATHS = ['/about/', '/contact/', '/privacy/', '/terms/'];
+for (const path of LEGAL_PATHS) {
+  LASTMOD_OVERRIDES[`${ORIGIN}${path}`] = LEGAL_CHANGED;
+  for (const loc of ['ko', 'ja', 'zh-tw', 'th', 'es', 'pt', 'de', 'fr', 'pl']) {
+    LASTMOD_OVERRIDES[`${ORIGIN}/${loc}${path}`] = LEGAL_CHANGED;
+  }
 }
 
 /** English Steam page ↔ the nine old locale Steam guides (not the resource page). */

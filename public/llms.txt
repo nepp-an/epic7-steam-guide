@@ -19,3 +19,10 @@ Independent, unofficial player guide to Epic Seven on Steam. Not affiliated with
 - Steam beginner path — confirm identity and transfer first; official FAQ on carried progress, same-account login, and new or existing worlds: https://epicsevensteam.com/steam-beginner/ (official source: https://page.onstove.com/epicseven/global/view/14378309)
 - Steam vs mobile — official FAQ questions 4–5 on cross-play, prices, matching STOVE PC requirements, and separate new-world schedules: https://epicsevensteam.com/steam-vs-mobile/ (official source: https://page.onstove.com/epicseven/global/view/14378309)
 - Summon calculator — unofficial featured-hero pity calculator for the current official Bunny Girl Maid Cecilia pickup (11/26 03:00–12/17 02:59 UTC); expires after that window: https://epicsevensteam.com/summon-calculator/ (official source: https://page.onstove.com/epicseven/global/view/14638143)
+
+## Site policy pages
+- About — who operates this unofficial player guide, what tools it offers, and what it is not: https://epicsevensteam.com/about/
+- Privacy — what the site collects, Google AdSense Auto ads, in-page Adsterra 468×60 and footer native units (no popunder or Social Bar), and contact: https://epicsevensteam.com/privacy/
+- Terms of use — independent unofficial terms, trademarks, acceptable use, advertising, and no official account recovery or sales: https://epicsevensteam.com/terms/
+- Contact — how to reach privacy@epicsevensteam.com, what the site can and cannot help with, and official STOVE/Steam support links: https://epicsevensteam.com/contact/
+These four pages also exist in /ko/, /ja/, /zh-tw/, /th/, /es/, /pt/, /de/, /fr/, and /pl/.

@@ -15,6 +15,7 @@ import { IndepNotice } from '@/components/IndepNotice';
 import { PageShell } from '@/components/PageShell';
 import { isCaseFilesLocale } from '@/components/pages/CaseFilesView';
 import { CONTENT } from '@/lib/i18n/content';
+import { FOOTER } from '@/lib/i18n/ui';
 import { CHECKLIST_COPY } from '@/lib/i18n/checklists';
 import { CORE_DEEPEN, type DeepenBlock } from '@/lib/i18n/coreDeepen';
 import {
@@ -2151,6 +2152,39 @@ export function MaintenanceView({ locale }: { locale: Locale }) {
   );
 }
 
+
+function LegalLinks({
+  locale,
+  current,
+}: {
+  locale: Locale;
+  current: 'privacy' | 'terms' | 'contact' | 'about';
+}) {
+  const labels = FOOTER[locale];
+  const items = [
+    ['/privacy/', 'privacy', labels.privacy],
+    ['/terms/', 'terms', labels.terms],
+    ['/contact/', 'contact', labels.contact],
+    ['/about/', 'about', labels.about],
+  ] as const;
+  return (
+    <p>
+      {items.map(([href, key, label], i) => (
+        <span key={href}>
+          {i > 0 ? ' · ' : null}
+          {current === key ? (
+            label
+          ) : (
+            <L locale={locale} href={href}>
+              {label}
+            </L>
+          )}
+        </span>
+      ))}
+    </p>
+  );
+}
+
 export function AboutView({ locale }: { locale: Locale }) {
   const c = CONTENT['/about/'][locale];
   return (
@@ -2170,6 +2204,12 @@ export function AboutView({ locale }: { locale: Locale }) {
           <li key={s}>{s}</li>
         ))}
       </ul>
+      <h2>{c.how_h2}</h2>
+      <ul>
+        {c.how.map((s) => (
+          <li key={s}>{s}</li>
+        ))}
+      </ul>
       <h2>{c.dom_h2}</h2>
       <p>{c.dom}</p>
       <h2>{c.contact_h2}</h2>
@@ -2184,12 +2224,10 @@ export function AboutView({ locale }: { locale: Locale }) {
         <li>
           <ExternalLink href={OFFICIAL.stoveHome}>STOVE</ExternalLink>
         </li>
-        <li>
-          <L locale={locale} href="/privacy/">
-            Privacy
-          </L>
-        </li>
       </ul>
+      <h2>{c.legal_h2}</h2>
+      <p>{c.legal}</p>
+      <LegalLinks locale={locale} current="about" />
     </PageShell>
   );
 }
@@ -2201,9 +2239,16 @@ export function ContactView({ locale }: { locale: Locale }) {
       <h1>{c.h1}</h1>
       <IndepNotice locale={locale} />
       <p>{c.lead}</p>
+      <p>{c.lead2}</p>
       <h2>{c.scope_h2}</h2>
       <ul>
         {c.scope.map((s) => (
+          <li key={s}>{s}</li>
+        ))}
+      </ul>
+      <h2>{c.how_h2}</h2>
+      <ul>
+        {c.how.map((s) => (
           <li key={s}>{s}</li>
         ))}
       </ul>
@@ -2213,19 +2258,28 @@ export function ContactView({ locale }: { locale: Locale }) {
           <li key={s}>{s}</li>
         ))}
       </ul>
+      <h2>{c.official_h2}</h2>
+      <ul>
+        {c.official.map((s) => (
+          <li key={s}>{s}</li>
+        ))}
+      </ul>
+      <ul>
+        <li>
+          <ExternalLink href={OFFICIAL.stoveCustomerService}>{c.off_cs}</ExternalLink>
+        </li>
+        <li>
+          <ExternalLink href={OFFICIAL.stoveSteamFaq}>{c.off_faq}</ExternalLink>
+        </li>
+        <li>
+          <ExternalLink href={OFFICIAL.steamStore}>{c.off_store}</ExternalLink>
+        </li>
+      </ul>
       <h2>{c.contact_h2}</h2>
       <p>
         <a href={`mailto:${CONTACT_PRIVACY}`}>{CONTACT_PRIVACY}</a> — {c.contact}
       </p>
-      <p>
-        <L locale={locale} href="/about/">
-          {c.about_link}
-        </L>
-        {' · '}
-        <L locale={locale} href="/privacy/">
-          {c.privacy_link}
-        </L>
-      </p>
+      <LegalLinks locale={locale} current="contact" />
     </PageShell>
   );
 }
@@ -2258,6 +2312,72 @@ export function PrivacyView({ locale }: { locale: Locale }) {
       <p>
         <a href={`mailto:${CONTACT_PRIVACY}`}>{CONTACT_PRIVACY}</a> — {c.contact}
       </p>
+      <h2>{c.changes_h2}</h2>
+      <p>{c.changes}</p>
+      <LegalLinks locale={locale} current="privacy" />
+    </PageShell>
+  );
+}
+
+export function TermsView({ locale }: { locale: Locale }) {
+  const c = CONTENT['/terms/'][locale];
+  return (
+    <PageShell locale={locale} path="/terms/">
+      <h1>{c.h1}</h1>
+      <p className="muted">
+        <time dateTime="2026-12-04">{c.updated}</time>
+      </p>
+      <IndepNotice locale={locale} compact />
+      <p>{c.lead}</p>
+      <h2>{c.who_h2}</h2>
+      <ul>
+        {c.who.map((s) => (
+          <li key={s}>{s}</li>
+        ))}
+      </ul>
+      <h2>{c.purpose_h2}</h2>
+      <ul>
+        {c.purpose.map((s) => (
+          <li key={s}>{s}</li>
+        ))}
+      </ul>
+      <h2>{c.not_h2}</h2>
+      <ul>
+        {c.nots.map((s) => (
+          <li key={s}>{s}</li>
+        ))}
+      </ul>
+      <h2>{c.ip_h2}</h2>
+      <ul>
+        {c.ip.map((s) => (
+          <li key={s}>{s}</li>
+        ))}
+      </ul>
+      <h2>{c.use_h2}</h2>
+      <ul>
+        {c.use.map((s) => (
+          <li key={s}>{s}</li>
+        ))}
+      </ul>
+      <h2>{c.ads_h2}</h2>
+      <ul>
+        {c.ads.map((s) => (
+          <li key={s}>{s}</li>
+        ))}
+      </ul>
+      <h2>{c.warranty_h2}</h2>
+      <ul>
+        {c.warranty.map((s) => (
+          <li key={s}>{s}</li>
+        ))}
+      </ul>
+      <h2>{c.changes_h2}</h2>
+      <p>{c.changes}</p>
+      <h2>{c.contact_h2}</h2>
+      <p>
+        <a href={`mailto:${CONTACT_PRIVACY}`}>{CONTACT_PRIVACY}</a> — {c.contact}
+      </p>
+      <LegalLinks locale={locale} current="terms" />
     </PageShell>
   );
 }

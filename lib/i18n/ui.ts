@@ -15,7 +15,10 @@ export type NavKey =
   | 'steamNotes'
   | 'faq'
   | 'demo'
-  | 'about';
+  | 'about'
+  | 'privacy'
+  | 'terms'
+  | 'contact';
 
 export const NAV_ITEMS: { key: NavKey; path: string }[] = [
   { key: 'home', path: '/' },
@@ -33,6 +36,9 @@ export const NAV_ITEMS: { key: NavKey; path: string }[] = [
   { key: 'faq', path: '/faq/' },
   { key: 'demo', path: '/demo-delete-warning/' },
   { key: 'about', path: '/about/' },
+  { key: 'privacy', path: '/privacy/' },
+  { key: 'terms', path: '/terms/' },
+  { key: 'contact', path: '/contact/' },
 ];
 
 export const NAV_LABELS: Record<Locale, Record<NavKey, string>> = {
@@ -51,7 +57,10 @@ export const NAV_LABELS: Record<Locale, Record<NavKey, string>> = {
     "steamNotes": "Steam notes",
     "faq": "FAQ",
     "demo": "Demo warning",
-    "about": "About"
+    "about": "About",
+    "privacy": "Privacy",
+    "terms": "Terms",
+    "contact": "Contact"
   },
   "ko": {
     "home": "홈",
@@ -68,7 +77,10 @@ export const NAV_LABELS: Record<Locale, Record<NavKey, string>> = {
     "steamNotes": "Steam 안내",
     "faq": "FAQ",
     "demo": "데모 주의",
-    "about": "소개"
+    "about": "소개",
+    "privacy": "개인정보",
+    "terms": "이용약관",
+    "contact": "연락"
   },
   "ja": {
     "home": "ホーム",
@@ -85,7 +97,10 @@ export const NAV_LABELS: Record<Locale, Record<NavKey, string>> = {
     "steamNotes": "Steamメモ",
     "faq": "FAQ",
     "demo": "デモ注意",
-    "about": "このサイト"
+    "about": "このサイト",
+    "privacy": "プライバシー",
+    "terms": "利用規約",
+    "contact": "お問い合わせ"
   },
   "zh-tw": {
     "home": "首頁",
@@ -102,7 +117,10 @@ export const NAV_LABELS: Record<Locale, Record<NavKey, string>> = {
     "steamNotes": "Steam 說明",
     "faq": "FAQ",
     "demo": "試玩警告",
-    "about": "關於"
+    "about": "關於",
+    "privacy": "隱私權",
+    "terms": "使用條款",
+    "contact": "聯絡"
   },
   "th": {
     "home": "หน้าแรก",
@@ -119,7 +137,10 @@ export const NAV_LABELS: Record<Locale, Record<NavKey, string>> = {
     "steamNotes": "ข่าว Steam",
     "faq": "FAQ",
     "demo": "คำเตือนเดโม",
-    "about": "เกี่ยวกับ"
+    "about": "เกี่ยวกับ",
+    "privacy": "ความเป็นส่วนตัว",
+    "terms": "ข้อกำหนด",
+    "contact": "ติดต่อ"
   },
   "es": {
     "home": "Inicio",
@@ -136,7 +157,10 @@ export const NAV_LABELS: Record<Locale, Record<NavKey, string>> = {
     "steamNotes": "Notas de Steam",
     "faq": "FAQ",
     "demo": "Aviso de demo",
-    "about": "Acerca de"
+    "about": "Acerca de",
+    "privacy": "Privacidad",
+    "terms": "Términos",
+    "contact": "Contacto"
   },
   "pt": {
     "home": "Início",
@@ -153,7 +177,10 @@ export const NAV_LABELS: Record<Locale, Record<NavKey, string>> = {
     "steamNotes": "Notas da Steam",
     "faq": "FAQ",
     "demo": "Aviso sobre a demo",
-    "about": "Sobre"
+    "about": "Sobre",
+    "privacy": "Privacidade",
+    "terms": "Termos",
+    "contact": "Contato"
   },
   "de": {
     "home": "Start",
@@ -170,7 +197,10 @@ export const NAV_LABELS: Record<Locale, Record<NavKey, string>> = {
     "steamNotes": "Steam-Hinweise",
     "faq": "FAQ",
     "demo": "Demo-Warnung",
-    "about": "Über"
+    "about": "Über",
+    "privacy": "Datenschutz",
+    "terms": "Nutzungsbedingungen",
+    "contact": "Kontakt"
   },
   "fr": {
     "home": "Accueil",
@@ -187,7 +217,10 @@ export const NAV_LABELS: Record<Locale, Record<NavKey, string>> = {
     "steamNotes": "Notes Steam",
     "faq": "FAQ",
     "demo": "Avertissement démo",
-    "about": "À propos"
+    "about": "À propos",
+    "privacy": "Confidentialité",
+    "terms": "Conditions",
+    "contact": "Contact"
   },
   "pl": {
     "home": "Dom",
@@ -204,7 +237,10 @@ export const NAV_LABELS: Record<Locale, Record<NavKey, string>> = {
     "steamNotes": "Informacje o Steam",
     "faq": "FAQ",
     "demo": "Ostrzeżenie o demie",
-    "about": "O nas"
+    "about": "O nas",
+    "privacy": "Prywatność",
+    "terms": "Regulamin",
+    "contact": "Kontakt"
   }
 };
 
@@ -213,6 +249,7 @@ export const FOOTER: Record<
   {
     blurb: string;
     privacy: string;
+    terms: string;
     about: string;
     contact: string;
     steam: string;
@@ -223,6 +260,7 @@ export const FOOTER: Record<
   "en": {
     "blurb": "— independent player information. Not affiliated with Smilegate, STOVE, Valve, or Steam.",
     "privacy": "Privacy",
+    "terms": "Terms",
     "about": "About",
     "contact": "Contact",
     "steam": "Official Steam store",
@@ -232,6 +270,7 @@ export const FOOTER: Record<
   "ko": {
     "blurb": "— 비공식 플레이어 정보. Smilegate, STOVE, Valve, Steam과 무관합니다.",
     "privacy": "개인정보",
+    "terms": "이용약관",
     "about": "소개",
     "contact": "연락",
     "steam": "공식 Steam 스토어",
@@ -241,6 +280,7 @@ export const FOOTER: Record<
   "ja": {
     "blurb": "— 非公式プレイヤー情報。Smilegate / STOVE / Valve / Steamとは無関係です。",
     "privacy": "プライバシー",
+    "terms": "利用規約",
     "about": "このサイト",
     "contact": "お問い合わせ",
     "steam": "公式Steamストア",
@@ -250,6 +290,7 @@ export const FOOTER: Record<
   "zh-tw": {
     "blurb": "— 非官方玩家資訊。與 Smilegate、STOVE、Valve、Steam 無關。",
     "privacy": "隱私權",
+    "terms": "使用條款",
     "about": "關於",
     "contact": "聯絡",
     "steam": "官方 Steam 商店",
@@ -259,6 +300,7 @@ export const FOOTER: Record<
   "th": {
     "blurb": "— ข้อมูลจากผู้เล่นอิสระ ไม่มีความเกี่ยวข้องกับ Smilegate, STOVE, Valve หรือ Steam",
     "privacy": "ความเป็นส่วนตัว",
+    "terms": "ข้อกำหนดการใช้งาน",
     "about": "เกี่ยวกับ",
     "contact": "ติดต่อ",
     "steam": "ร้านค้า Steam ทางการ",
@@ -268,6 +310,7 @@ export const FOOTER: Record<
   "es": {
     "blurb": "— información independiente para jugadores. No estamos afiliados a Smilegate, STOVE, Valve ni Steam.",
     "privacy": "Privacidad",
+    "terms": "Términos",
     "about": "Acerca de",
     "contact": "Contacto",
     "steam": "Tienda oficial de Steam",
@@ -277,6 +320,7 @@ export const FOOTER: Record<
   "pt": {
     "blurb": "— informações independentes de jogador. Não afiliado à Smilegate, STOVE, Valve ou Steam.",
     "privacy": "Privacidade",
+    "terms": "Termos",
     "about": "Sobre",
     "contact": "Contato",
     "steam": "Loja oficial da Steam",
@@ -286,6 +330,7 @@ export const FOOTER: Record<
   "de": {
     "blurb": "— unabhängige Spielerinformationen. Nicht mit Smilegate, STOVE, Valve oder Steam verbunden.",
     "privacy": "Datenschutz",
+    "terms": "Nutzungsbedingungen",
     "about": "Über",
     "contact": "Kontakt",
     "steam": "Offizieller Steam-Store",
@@ -295,6 +340,7 @@ export const FOOTER: Record<
   "fr": {
     "blurb": "— informations indépendantes d’un joueur. Non affilié à Smilegate, STOVE, Valve ou Steam.",
     "privacy": "Confidentialité",
+    "terms": "Conditions d'utilisation",
     "about": "À propos",
     "contact": "Contact",
     "steam": "Boutique Steam officielle",
@@ -304,6 +350,7 @@ export const FOOTER: Record<
   "pl": {
     "blurb": "— niezależne informacje dla graczy. Niepowiązane ze Smilegate, STOVE, Valve ani Steam.",
     "privacy": "Prywatność",
+    "terms": "Regulamin",
     "about": "O nas",
     "contact": "Kontakt",
     "steam": "Oficjalny sklep Steam",
