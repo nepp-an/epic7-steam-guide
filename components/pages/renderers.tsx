@@ -2158,6 +2158,12 @@ export function AboutView({ locale }: { locale: Locale }) {
       <h1>{c.h1}</h1>
       <IndepNotice locale={locale} />
       <p>{c.p1}</p>
+      <h2>{c.tools_h2}</h2>
+      <ul>
+        {c.tools.map((s) => (
+          <li key={s}>{s}</li>
+        ))}
+      </ul>
       <h2>{c.not_h2}</h2>
       <ul>
         {c.nots.map((s) => (
@@ -2230,7 +2236,7 @@ export function PrivacyView({ locale }: { locale: Locale }) {
     <PageShell locale={locale} path="/privacy/">
       <h1>{c.h1}</h1>
       <p className="muted">
-        <time dateTime="2026-11-03">{c.updated}</time>
+        <time dateTime="2026-12-04">{c.updated}</time>
       </p>
       <IndepNotice locale={locale} compact />
       <p>{c.p1}</p>

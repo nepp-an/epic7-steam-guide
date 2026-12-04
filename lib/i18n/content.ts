@@ -10642,7 +10642,7 @@ export const CONTENT = {
       "title": "배너·신규 영웅 — Steam 윈도우",
       "meta": "Steam·파운드리용 배너/신규 로그. STOVE 인용 비공식 요약.",
       "h1": "배너·신규 영웅",
-      "lead": "공식 공지는 UTC를 사용합니다. Asia/Shanghai는 UTC+8입니다. 현재: 버니 걸 메이드 세실리아 & Covert Service, 11/26 03:00–12/17 02:59 UTC. 예정: Psyche는 공식 본문대로 Mystic Summon으로 12월 10일부터이며, 지금은 소환할 수 없고 현재 계약 픽업이 아닙니다. 종료: 버니 걸 마피아 유핀, 11/5 03:00–11/26 02:59 UTC. 공식 11/19 공지는 세실리아의 확정 소환과 1% 픽업 확률 규칙을 공개합니다. 종료되었거나 다른 배너(미공개의 Psyche 창 포함)의 비용·확률·천장은 게임 내 배너에서 확인하세요. 그다음 파운드리 런칭 기준선입니다. 북마크·그레이 코드 판매 없음.",
+      "lead": "공식 공지는 UTC를 사용합니다. Asia/Shanghai는 UTC+8입니다. 현재 픽업은 버니 걸 메이드 세실리아와 Covert Service이며, 2026년 12월 17일 02:59 UTC까지 열려 있습니다. 예정: 공식 본문은 Psyche를 12월 10일부터 Mystic Summon으로 만날 수 있다고 적습니다. 지금은 소환할 수 없으며 현재 계약 픽업이 아닙니다. 유핀 픽업은 2026년 11월 26일에 종료되었습니다. 공식 11/19 공지는 세실리아의 확정 소환과 1% 픽업 확률 규칙을 공개합니다. 종료되었거나 다른 배너(미공개의 Psyche 창 포함)의 비용·확률·천장은 게임 내 배너에서 확인하세요. 북마크·그레이 코드 판매 없음.",
       "pickup_kicker": "종료된 픽업 · 2026년 11월 26일 02:59 UTC 마감",
       "pickup_h2": "버니 걸 마피아 유핀",
       "pickup_artifact": "5★ 아티팩트 A Boss's Dignity",
@@ -10680,19 +10680,32 @@ export const CONTENT = {
       ],
       "also": "업데이트·점검 페이지도 보세요.",
       "img_alt": "Epic Seven Steam 스크린샷 — Steam CDN",
-      "answer": "현재 픽업은 버니 걸 메이드 세실리아 & Covert Service 계약 드롭률 업, 11/26 03:00 – 12/17 02:59 UTC이며 지금 열려 있습니다. 예정: 공식 본문은 Psyche를 Mystic Summon으로 12월 10일부터라고 적습니다. 지금은 소환할 수 없으며 현재 계약 픽업이 아닙니다. 종료: 버니 걸 마피아 유핀 + 5★ 아티팩트 A Boss's Dignity(2026-11-05 03:00 → 11-26 02:59 UTC, 2026년 11월 26일 02:59 UTC에 종료). 파운드리 런칭 보상인 랭크70 루나와 일일 무료 계약은 ~2026-12-31까지입니다. 공식 세실리아 확정/1% 규칙은 현재 카드에만 적용됩니다. 뽑기 전에 STOVE를 확인하세요. 병행 미스틱: 버니 걸 그레이트 디텍티브 모로는 2026-11-19 02:59 UTC에 종료되었습니다(계약 픽업 아님)."
+      "answer": "현재 픽업은 버니 걸 메이드 세실리아와 Covert Service이며, 2026년 12월 17일 02:59 UTC까지 열려 있습니다. 예정: 공식 본문은 Psyche를 12월 10일부터 Mystic Summon으로 만날 수 있다고 적습니다. 지금은 소환할 수 없으며 현재 계약 픽업이 아닙니다. 이전 유핀 픽업은 2026년 11월 26일에 종료되었습니다. 파운드리 런칭 보상인 랭크 70 루나와 일일 무료 계약은 2026년 12월 31일까지입니다. 공식 세실리아 확정/1% 규칙은 현재 카드에만 적용됩니다. 뽑기 전에 STOVE를 확인하세요. 병행 미스틱: 버니 걸 그레이트 디텍티브 모로는 2026년 11월 19일 02:59 UTC에 종료되었습니다(계약 픽업 아님)."
     },
     "ja": {
       "title": "バナー・新英雄 — Steam窓",
       "meta": "Steam＆ファウンドリ向けバナー/新英雄ログ。STOVE引用の非公式要約。",
       "h1": "バナー・新英雄",
-      "lead": "公式告知の時刻はUTCです。Asia/ShanghaiはUTC+8です。現在のピックアップはバニーガール・メイド・セシリア & Covert Service（11/26 03:00–12/17 02:59 UTC）。終了：バニーガール・マフィア・ユフィン（11/5 03:00–11/26 02:59 UTC）。ブックマークや不正コードは扱いません — 天井/確率は公式クライアントのみです。",
+      "lead": "公式告知の時刻はUTCです。Asia/ShanghaiはUTC+8です。現在のピックアップはバニーガール・メイド・セシリアと Covert Service で、2026年12月17日 02:59 UTCまで開催中です。予定：公式本文は「Players will be able to meet Psyche through the Mystic Summon starting December 10」と記しています。Psycheは現在召喚できず、この契約ピックアップではありません。ユフィンのピックアップは2026年11月26日に終了しました。公式11/19告知はセシリアの確定召喚とピックアップ1%確率の規則を公開しています。終了したバナーや他のバナー（未公開のPsyche期間を含む）の費用・確率・天井はゲーム内バナーで確認してください。ブックマークや不正コードは扱いません。",
       "pickup_kicker": "終了したピックアップ · 11/26 02:59 UTC に終了",
       "pickup_h2": "バニーガール・マフィア・ユフィン",
       "pickup_artifact": "5★アーティファクト A Boss's Dignity",
       "pickup_window": "2026年11月26日に終了（開催は 11月5–26日）。",
       "pickup_body": "この限定ピックアップ枠は終了しました。召喚コスト・天井・対象キャラはゲーム内バナーが基準で、当頁は公開日程のみを整理します。消費前に[[ファウンドリ日程|/foundry/]]、[[ファウンドリのギルド戦|/foundry/#guild-war]]、[[英雄|/heroes/]]を確認してください。",
       "pickup_note": "この枠は 11/26 02:59 UTCに終了しました。天井・確率はクライアント内のみで、ルナはこのピックアップではありません。",
+      "next_kicker": "現在のピックアップ · 開催中",
+      "next_h2": "バニーガール・メイド・セシリア & Covert Service",
+      "next_window": "2026年12月17日まで開催。",
+      "next_body": "契約レートアップ。公式11/19告知がこのバナーの規則を示しています。召喚するたびにカウンターが1減り（最大120回）、120回召喚しても対象英雄を得られない場合、次の召喚はその英雄が100%確定します。対象英雄を獲得するとカウンターはリセットされます。このバナーではピックアップ5★バニーガール・メイド・セシリアの確率は1%で、他の5★英雄は召喚されません。この規則はこのセシリアバナーにのみ適用され、ユフィンや他のバナーには当てはめないでください。個人のカウンターとアカウント状態は、引き続きクライアント内でのみ確認できます。",
+      "next_note": "2026年11月26日から開催中です。引く前にSTOVE告知とゲーム内バナーを再確認してください。",
+      "next_source": "STOVE 14638143",
+      "upcoming_kicker": "予定 · まだ召喚できません",
+      "upcoming_h2": "Psyche (Mystic Summon)",
+      "upcoming_window": "12月10日からミスティック召喚で。公式告知は時刻を公開していません。時点はSTOVEとクライアントで確認してください。",
+      "upcoming_body": "公式本文（STOVE 14660493）：“Players will be able to meet Psyche through the Mystic Summon starting December 10.” Psycheは現在召喚できず、このページの現在の契約ピックアップでもありません。現在のピックアップはバニーガール・メイド・セシリアと Covert Service で、12/17 02:59 UTCまでです。既存のミスティック編成の公式期間は 12/10 02:59 UTCまでです。このページは、その編成がすでに交代した、または Psyche がすでに加わったとは発表しません。公開済みの費用・確率・天井は現在のセシリアバナーにのみ適用し、Psyche用に作りません。",
+      "upcoming_note": "2026年12月3日 Asia/Shanghai、STOVE 14660493 を再確認しました。",
+      "upcoming_source": "STOVE 14660493",
+      "upcoming_href": "https://page.onstove.com/epicseven/global/view/14660493",
       "pickup_source": "STOVE告知",
       "launch_h2": "ファウンドリ ローンチ基準(2026-10-29+)",
       "launch": [
@@ -10711,13 +10724,13 @@ export const CONTENT = {
       ],
       "also": "更新・メンテ頁も参照。",
       "img_alt": "Epic Seven Steamスクリーンショット — Steam CDN",
-      "answer": "現在のピックアップはバニーガール・メイド・セシリア & Covert Service 契約ドロップ率アップ、11/26 03:00 – 12/17 02:59 UTCで、現在開催中です。終了：バニーガール・マフィア・ユフィン + 5★アーティファクト A Boss's Dignity（2026-11-05 03:00 → 11-26 02:59 UTC、2026年11月26日 02:59 UTCに終了）。ファウンドリのランク70ルナと毎日無料契約は〜2026-12-31。天井・確率はクライアント内のみなので、引く前にSTOVEを確認してください。 並行ミスティック：バニーガール・グレートディテクティブ・モロは2026-11-19 02:59 UTCに終了（契約ピックアップではありません）。"
+      "answer": "現在のピックアップはバニーガール・メイド・セシリアと Covert Service で、2026年12月17日 02:59 UTCまで開催中です。予定：公式本文は、12月10日からミスティック召喚で Psyche に会えると記しています。Psycheは現在召喚できず、この契約ピックアップではありません。前回のユフィンピックアップは11月26日に終了しました。ファウンドリのランク70ルナと毎日の無料契約召喚は12月31日までです。公式のセシリア確定／1%規則はこのバナーにのみ適用されます。引く前にSTOVEを確認してください。並行ミスティック：バニーガール・グレートディテクティブ・モロは11月19日 02:59 UTCに終了しました（契約ピックアップではありません）。"
     },
     "zh-tw": {
       "title": "卡池與新英雄 — Steam 窗口",
       "meta": "Steam／Foundry 卡池與新英雄日誌。引述 STOVE 之非官方摘要。",
       "h1": "卡池與新英雄",
-      "lead": "官方公告使用 UTC；Asia/Shanghai 為 UTC+8。目前：兔女郎女僕 賽西莉亞 & Covert Service，11/26 03:00–12/17 02:59 UTC。即將：Psyche，官方寫明自 12 月 10 日起經由 Mystic Summon 登場——現在不可抽，也不是目前的契約提高掉率。已結束：兔女郎黑手黨 優芬妮，11/5 03:00–11/26 02:59 UTC。官方 11/19 公告已公布賽西莉亞的保底與 1% pickup 機率規則；已結束或其他卡池（包括尚未公布規則的 Psyche 窗口）的成本、機率、保底請以遊戲內卡池為準。接著是 Foundry 上架基準。不賣書籤或灰產序號。",
+      "lead": "官方公告使用 UTC；Asia/Shanghai 為 UTC+8。目前卡池是兔女郎女僕 賽西莉亞與 Covert Service，至 2026 年 12 月 17 日 02:59 UTC。即將：官方寫明可自 12 月 10 日起經由 Mystic Summon 遇見 Psyche——現在不可抽，也不是目前的契約提高掉率。優芬妮卡池已於 11 月 26 日結束。官方 11/19 公告已公布賽西莉亞的保底與 1% pickup 機率規則；已結束或其他卡池（包括尚未公布規則的 Psyche 窗口）的成本、機率、保底請以遊戲內卡池為準。不賣書籤或灰產序號。",
       "pickup_kicker": "已結束的 Pickup · 2026年11月26日 02:59 UTC 關閉",
       "pickup_h2": "兔女郎黑手黨 優芬妮",
       "pickup_artifact": "5★ 神器 A Boss's Dignity",
@@ -10755,13 +10768,13 @@ export const CONTENT = {
       ],
       "also": "另見更新與維護頁。",
       "img_alt": "Epic Seven Steam 截圖 — Steam CDN",
-      "answer": "目前 Pickup 為兔女郎女僕 賽西莉亞 & Covert Service 契約提高掉率，11/26 03:00 – 12/17 02:59 UTC，現已開放。即將：官方正文寫 Psyche 自 12 月 10 日起經由 Mystic Summon 登場；現在不可抽，也不是目前的契約提高掉率。已結束：兔女郎黑手黨 優芬妮 + 5★ 神器 A Boss's Dignity（2026-11-05 03:00 → 11-26 02:59 UTC，已於2026年11月26日 02:59 UTC結束）。Foundry 上架獎勵 Rank 70 Luna 與每日免費契約至約 2026-12-31。官方賽西莉亞保底／1% 規則只適用於該卡池。抽之前請確認 STOVE。 並行 Mystic：兔女郎名偵探 莫羅已於 2026-11-19 02:59 UTC 結束（非 Covenant Pickup）。"
+      "answer": "目前卡池是兔女郎女僕 賽西莉亞與 Covert Service，至 2026 年 12 月 17 日 02:59 UTC。即將：官方正文寫可自 12 月 10 日起經由 Mystic Summon 遇見 Psyche；現在不可抽，也不是目前的契約提高掉率。上一檔優芬妮卡池已於 11 月 26 日結束。Foundry 上架獎勵 Rank 70 Luna 與每日免費契約至 12 月 31 日。官方賽西莉亞保底／1% 規則只適用於該卡池。抽之前請確認 STOVE。並行 Mystic：兔女郎名偵探 莫羅已於 11 月 19 日 02:59 UTC 結束（非契約提高掉率）。"
     },
     "th": {
       "title": "แบนเนอร์และฮีโร่ใหม่ Epic Seven (ช่วง Steam) | คู่มือ",
       "meta": "บันทึกแบนเนอร์ / ฮีโร่ใหม่สำหรับ Steam และ Foundry สรุปอิสระพร้อมอ้างอิง STOVE",
       "h1": "แบนเนอร์และฮีโร่ใหม่",
-      "lead": "ประกาศทางการใช้เวลา UTC (Asia/Shanghai คือ UTC+8) ปัจจุบัน: Bunny Girl Maid Cecilia & Covert Service, 11/26 03:00–12/17 02:59 UTC กำลังจะมา: Psyche ตามข้อความทางการ “through the Mystic Summon starting December 10” — ยังอัญเชิญไม่ได้ และไม่ใช่พิกอัพ Covenant นี้ จบแล้ว: Bunny Girl Mafia Yufine, 11/5 03:00–11/26 02:59 UTC ประกาศทางการ 11/19 เผยกฎการรับประกันและอัตรา featured 1% ของ Cecilia; สำหรับตู้ที่จบแล้วหรือตู้อื่น (รวมช่วง Psyche ที่ยังไม่เผยกฎ) ให้ดูต้นทุน อัตรา และ pity ในไคลเอนต์ จากนั้นเป็นพื้นฐานเปิดตัว Foundry เราไม่ขายบุ๊กมาร์กหรือ gray codes",
+      "lead": "ประกาศทางการใช้เวลา UTC (Asia/Shanghai คือ UTC+8) พิกอัพปัจจุบันคือ Bunny Girl Maid Cecilia และ Covert Service เปิดถึง 17 ธันวาคม 2026 เวลา 02:59 UTC กำลังจะมา: ข้อความทางการระบุว่าจะได้พบ Psyche ผ่าน Mystic Summon ตั้งแต่วันที่ 10 ธันวาคม — ยังอัญเชิญไม่ได้ และไม่ใช่พิกอัพ Covenant นี้ พิกอัพ Yufine จบแล้วในวันที่ 26 พฤศจิกายน ประกาศทางการ 11/19 เผยกฎการรับประกันและอัตรา featured 1% ของ Cecilia สำหรับตู้ที่จบแล้วหรือตู้อื่น (รวมช่วง Psyche ที่ยังไม่เผยกฎ) ให้ดูต้นทุน อัตรา และ pity ในไคลเอนต์ เราไม่ขายบุ๊กมาร์กหรือ gray codes",
       "pickup_kicker": "pickup ที่จบแล้ว · ปิด 26 พ.ย. 2026 02:59 UTC",
       "pickup_h2": "Bunny Girl Mafia Yufine",
       "pickup_artifact": "อาร์ติแฟกต์ 5★ A Boss's Dignity",
@@ -10799,19 +10812,32 @@ export const CONTENT = {
       ],
       "also": "ดูเพิ่มเติมที่อัปเดตและปิดปรับปรุง",
       "img_alt": "ภาพหน้าจอร้านค้า Steam ของ Epic Seven — อ้างอิงจาก Steam CDN",
-      "answer": "pickup ปัจจุบัน: Bunny Girl Maid Cecilia & Covert Service เพิ่มอัตรา Covenant, 11/26 03:00 – 12/17 02:59 UTC เปิดอยู่แล้ว กำลังจะมา: ข้อความทางการระบุว่าจะได้พบ Psyche ผ่าน Mystic Summon เริ่ม 10 ธันวาคม ยังอัญเชิญไม่ได้ และไม่ใช่พิกอัพ Covenant นี้ จบแล้ว: Bunny Girl Mafia Yufine + อาร์ติแฟกต์ 5★ A Boss's Dignity, 2026-11-05 03:00 → 11-26 02:59 UTC รางวัลเปิดตัว Foundry (Luna Rank 70, ซัมมอน Covenant ฟรีรายวัน) ถึง ~2026-12-31 กฎ Cecilia ทางการใช้เฉพาะตู้นั้น ตรวจสอบ STOVE ก่อนสุ่ม Mystic คู่ขนาน: Bunny Girl Great Detective Moro สิ้นสุดเมื่อ 2026-11-19 02:59 UTC (ไม่ใช่ pickup Covenant)"
+      "answer": "พิกอัพปัจจุบันคือ Bunny Girl Maid Cecilia และ Covert Service เปิดถึง 17 ธันวาคม 2026 เวลา 02:59 UTC กำลังจะมา: ข้อความทางการระบุว่าจะได้พบ Psyche ผ่าน Mystic Summon ตั้งแต่วันที่ 10 ธันวาคม ยังอัญเชิญไม่ได้ และไม่ใช่พิกอัพ Covenant นี้ พิกอัพ Yufine ก่อนหน้านี้จบแล้วในวันที่ 26 พฤศจิกายน รางวัลเปิดตัว Foundry รวม Luna แรงก์ 70 และซัมมอน Covenant ฟรีรายวัน ถึง 31 ธันวาคม กฎ Cecilia ทางการใช้เฉพาะตู้นั้น ตรวจสอบ STOVE ก่อนสุ่ม Mystic คู่ขนาน Bunny Girl Great Detective Moro สิ้นสุดเมื่อ 19 พฤศจิกายน 2026 เวลา 02:59 UTC (ไม่ใช่พิกอัพ Covenant)"
     },
     "es": {
       "title": "Banners y héroes nuevos de Epic Seven (Steam) | Guía",
       "meta": "Registro actualizado de banners y héroes nuevos para Steam y Foundry. Resúmenes independientes con citas de STOVE.",
       "h1": "Banners y héroes nuevos",
-      "lead": "Los avisos oficiales usan UTC; Asia/Shanghai es UTC+8. Actual: Bunny Girl Maid Cecilia & Covert Service, 11/26 03:00 – 12/17 02:59 UTC. Finalizado: Bunny Girl Mafia Yufine, 11/5 03:00 – 11/26 02:59 UTC. No vendemos marcadores ni códigos de mercado gris; la garantía y los porcentajes solo están en el cliente oficial.",
+      "lead": "Los avisos oficiales usan UTC; Asia/Shanghai es UTC+8. El pickup actual es Bunny Girl Maid Cecilia y Covert Service, abierto hasta el 17 de diciembre de 2026, 02:59 UTC. Próximo: el texto oficial dice que se podrá conocer a Psyche en el Mystic Summon a partir del 10 de diciembre; Psyche aún no se puede invocar y no es este pickup de Covenant. El pickup de Yufine terminó el 26 de noviembre. El aviso oficial del 11/19 publica las reglas de invocación garantizada y la tasa destacada del 1% de Cecilia; para banners terminados u otros, incluida la ventana inédita de Psyche, usa el banner del cliente para coste, tasas y pity. No vendemos marcadores ni códigos de mercado gris.",
       "pickup_kicker": "Pickup finalizado · cerrado el 26 nov 2026, 02:59 UTC",
       "pickup_h2": "Bunny Girl Mafia Yufine",
       "pickup_artifact": "Artefacto 5★ A Boss's Dignity",
       "pickup_window": "Terminó el 26 de noviembre de 2026 (del 5 al 26 de noviembre).",
       "pickup_body": "Esta ventana de pickup limitado ha terminado. El banner del cliente es la referencia para el coste, la garantía y los personajes elegibles; esta página solo sigue el calendario público. Consulta el [[calendario de Foundry|/foundry/]], [[Guild War en Foundry|/foundry/#guild-war]] y los [[héroes|/heroes/]] antes de gastar.",
       "pickup_note": "Esta ventana terminó el 26 nov 2026, 02:59 UTC. La garantía y los porcentajes solo están en el cliente; Luna no es este pickup.",
+      "next_kicker": "Pickup actual · abierto ahora",
+      "next_h2": "Bunny Girl Maid Cecilia & Covert Service",
+      "next_window": "Abierto hasta el 17 de diciembre de 2026.",
+      "next_body": "Subida de tasa de Covenant. El aviso oficial del 11/19 da las reglas de este banner: cada invocación reduce el contador en 1 (máximo 120); si no obtienes al héroe destacado tras 120 invocaciones, la siguiente es 100% garantizada; invocarlo reinicia el contador. En este banner, la 5★ destacada Bunny Girl Maid Cecilia tiene una tasa del 1% y no se puede invocar ningún otro héroe 5★. Estas reglas se aplican solo a este banner de Cecilia; no las apliques a Yufine ni a otros banners. Tu contador personal y el estado de la cuenta solo se ven en el cliente.",
+      "next_note": "Abierto desde el 26 de noviembre de 2026. Vuelve a comprobar el aviso de STOVE y el banner del cliente antes de tirar.",
+      "next_source": "STOVE 14638143",
+      "upcoming_kicker": "Próximo · aún no invocable",
+      "upcoming_h2": "Psyche (Mystic Summon)",
+      "upcoming_window": "A partir del 10 de diciembre, en el Mystic Summon. El aviso oficial no publica una hora; confirma el momento en STOVE y en el cliente.",
+      "upcoming_body": "Texto oficial (STOVE 14660493): “Players will be able to meet Psyche through the Mystic Summon starting December 10.” Psyche no se puede invocar ahora y no es el pickup de Covenant actual de esta página. El pickup actual sigue siendo Bunny Girl Maid Cecilia y Covert Service hasta el 12/17 02:59 UTC. La ventana oficial de la alineación Mystic existente corre hasta el 12/10 02:59 UTC; esta página no anuncia que esa alineación ya haya rotado, ni que Psyche ya se haya unido. Los costes, tasas y pity publicados se aplican solo al banner actual de Cecilia; no se inventan para Psyche.",
+      "upcoming_note": "Revisado el 3 de diciembre de 2026, Asia/Shanghai, frente a STOVE 14660493.",
+      "upcoming_source": "STOVE 14660493",
+      "upcoming_href": "https://page.onstove.com/epicseven/global/view/14660493",
       "pickup_source": "Anuncios de STOVE",
       "launch_h2": "Base del lanzamiento de Foundry (2026-10-29+)",
       "launch": [
@@ -10830,19 +10856,32 @@ export const CONTENT = {
       ],
       "also": "Consulta también las actualizaciones y el mantenimiento.",
       "img_alt": "Captura de la tienda de Steam de Epic Seven — cita del CDN de Steam",
-      "answer": "Pickup actual: Bunny Girl Maid Cecilia & Covert Service (subida de tasa Covenant), 11/26 03:00 – 12/17 02:59 UTC, ahora abierto. Finalizado: Bunny Girl Mafia Yufine + artefacto 5★ A Boss's Dignity, 2026-11-05 03:00 → 11-26 02:59 UTC. Las recompensas de lanzamiento de Foundry (Luna de rango 70, invocaciones Covenant diarias gratis) siguen hasta ~2026-12-31. La garantía y los porcentajes solo están en el cliente; verifica en STOVE antes de tirar. Mystic paralelo: Bunny Girl Great Detective Moro terminó el 2026-11-19 02:59 UTC (no es el pickup de Covenant)."
+      "answer": "El pickup actual es Bunny Girl Maid Cecilia y Covert Service, abierto hasta el 17 de diciembre de 2026, 02:59 UTC. Próximo: el texto oficial dice que se podrá conocer a Psyche en el Mystic Summon a partir del 10 de diciembre; Psyche aún no se puede invocar y no es este pickup de Covenant. El pickup anterior de Yufine terminó el 26 de noviembre. Las recompensas de lanzamiento de Foundry, incluida Luna de rango 70 y las invocaciones Covenant diarias gratis, siguen hasta el 31 de diciembre. Las reglas oficiales de Cecilia se aplican solo a este banner; verifica en STOVE antes de tirar. Mystic paralelo: Bunny Girl Great Detective Moro terminó el 19 de noviembre a las 02:59 UTC (no es el pickup de Covenant)."
     },
     "pt": {
       "title": "Banners e novos heróis de Epic Seven (janela do Steam) | Guia",
       "meta": "Registro vivo de banners / novos heróis para Steam e Foundry. Resumos independentes com citações do STOVE.",
       "h1": "Banners e novos heróis",
-      "lead": "Os avisos oficiais usam UTC; Asia/Shanghai é UTC+8. Atual: Bunny Girl Maid Cecilia & Covert Service, 11/26 03:00 – 12/17 02:59 UTC. Encerrado: Bunny Girl Mafia Yufine, 11/5 03:00 – 11/26 02:59 UTC. Não vendemos bookmarks nem códigos cinza — pity e taxas existem só no cliente oficial.",
+      "lead": "Os avisos oficiais usam UTC; Asia/Shanghai é UTC+8. O pickup atual é Bunny Girl Maid Cecilia e Covert Service, aberto até 17 de dezembro de 2026, 02:59 UTC. Em breve: o texto oficial diz que será possível encontrar Psyche no Mystic Summon a partir de 10 de dezembro; Psyche ainda não pode ser invocada e não é este pickup de Covenant. O pickup de Yufine encerrou em 26 de novembro. O aviso oficial de 11/19 publica as regras de invocação garantida e a taxa de 1% de Cecilia; para banners encerrados ou outros, inclusive a janela inédita de Psyche, use o banner do cliente para custo, taxas e pity. Não vendemos bookmarks nem códigos cinza.",
       "pickup_kicker": "Pickup encerrado · fechado em 26 nov 2026, 02:59 UTC",
       "pickup_h2": "Bunny Girl Mafia Yufine",
       "pickup_artifact": "Artefato 5★ A Boss's Dignity",
       "pickup_window": "Encerrou em 26 de novembro de 2026 (durou de 5 a 26 de novembro).",
       "pickup_body": "Esta janela de pickup limitado encerrou. O banner no cliente é a autoridade para custo, pity e personagens elegíveis; esta página só acompanha o calendário público. Confira o [[calendário do Foundry|/foundry/]], a [[Guild War no Foundry|/foundry/#guild-war]] e os [[heróis|/heroes/]] antes de gastar.",
       "pickup_note": "Esta janela encerrou em 26 nov 2026, 02:59 UTC. Pity e taxas são só no cliente; Luna não é este pickup.",
+      "next_kicker": "Pickup atual · aberto agora",
+      "next_h2": "Bunny Girl Maid Cecilia & Covert Service",
+      "next_window": "Aberto até 17 de dezembro de 2026.",
+      "next_body": "Aumento de taxa de Covenant. O aviso oficial de 11/19 traz as regras deste banner: cada invocação reduz o contador em 1 (máximo 120); se você não receber o herói em destaque após 120 invocações, a próxima é 100% garantida; invocá-lo reinicia o contador. Neste banner, a 5★ em destaque Bunny Girl Maid Cecilia tem taxa de 1%, e nenhum outro herói 5★ pode ser invocado. Essas regras valem só para este banner de Cecilia; não as aplique a Yufine nem a outros banners. Seu contador pessoal e o estado da conta só aparecem no cliente.",
+      "next_note": "Aberto desde 26 de novembro de 2026. Confira de novo o aviso da STOVE e o banner no cliente antes de puxar.",
+      "next_source": "STOVE 14638143",
+      "upcoming_kicker": "Em breve · ainda não invocável",
+      "upcoming_h2": "Psyche (Mystic Summon)",
+      "upcoming_window": "A partir de 10 de dezembro, no Mystic Summon. O aviso oficial não publica um horário; confirme o momento na STOVE e no cliente.",
+      "upcoming_body": "Texto oficial (STOVE 14660493): “Players will be able to meet Psyche through the Mystic Summon starting December 10.” Psyche não pode ser invocada agora e não é o pickup de Covenant atual desta página. O pickup atual continua sendo Bunny Girl Maid Cecilia e Covert Service até 12/17 02:59 UTC. A janela oficial da formação Mystic existente vai até 12/10 02:59 UTC; esta página não anuncia que essa formação já rodou, nem que Psyche já entrou nela. Custos, taxas e pity publicados aplicam-se só ao banner atual de Cecilia; nenhum é inventado para Psyche.",
+      "upcoming_note": "Reconferido em 3 de dezembro de 2026, Asia/Shanghai, contra STOVE 14660493.",
+      "upcoming_source": "STOVE 14660493",
+      "upcoming_href": "https://page.onstove.com/epicseven/global/view/14660493",
       "pickup_source": "Anúncios do STOVE",
       "launch_h2": "Base do lançamento do Foundry (2026-10-29+)",
       "launch": [
@@ -10861,19 +10900,32 @@ export const CONTENT = {
       ],
       "also": "Veja também atualizações e manutenção.",
       "img_alt": "Captura da loja do Steam de Epic Seven — citação do CDN do Steam",
-      "answer": "Pickup atual: Bunny Girl Maid Cecilia & Covert Service (aumento de taxa Covenant), 11/26 03:00 – 12/17 02:59 UTC, agora aberto. Encerrado: Bunny Girl Mafia Yufine + artefato 5★ A Boss's Dignity, 2026-11-05 03:00 → 11-26 02:59 UTC. As recompensas de lançamento do Foundry (Luna Rank 70, invocações diárias gratuitas de Covenant) vão até ~2026-12-31. Pity e taxas são só no cliente; confirme no STOVE antes de puxar. Mystic paralelo: Bunny Girl Great Detective Moro terminou em 2026-11-19 02:59 UTC (não é o pickup de Covenant)."
+      "answer": "O pickup atual é Bunny Girl Maid Cecilia e Covert Service, aberto até 17 de dezembro de 2026, 02:59 UTC. Em breve: o texto oficial diz que será possível encontrar Psyche no Mystic Summon a partir de 10 de dezembro; Psyche ainda não pode ser invocada e não é este pickup de Covenant. O pickup anterior de Yufine encerrou em 26 de novembro. As recompensas de lançamento do Foundry, incluindo Luna Rank 70 e invocações diárias gratuitas de Covenant, vão até 31 de dezembro. As regras oficiais de Cecilia se aplicam só a este banner; confirme no STOVE antes de puxar. Mystic paralelo: Bunny Girl Great Detective Moro terminou em 19 de novembro, 02:59 UTC (não é o pickup de Covenant)."
     },
     "de": {
       "title": "Epic Seven Banner & neue Helden (Steam-Fenster) | Guide",
       "meta": "Laufendes Banner-/Neuhelden-Log für Steam & Foundry. Unabhängige Zusammenfassungen mit STOVE-Quellen.",
       "h1": "Banner & neue Helden",
-      "lead": "Offizielle Hinweise verwenden UTC; Asia/Shanghai ist UTC+8. Aktuell: Bunny Girl Maid Cecilia & Covert Service, 11/26 03:00 – 12/17 02:59 UTC. Beendet: Bunny Girl Mafia Yufine, 11/5 03:00 – 11/26 02:59 UTC. Wir verkaufen keine Bookmarks oder Gray Codes — Pity und Raten stehen nur im offiziellen Client.",
+      "lead": "Offizielle Hinweise verwenden UTC; Asia/Shanghai ist UTC+8. Das aktuelle Pickup ist Bunny Girl Maid Cecilia und Covert Service, geöffnet bis 17. Dezember 2026, 02:59 UTC. Demnächst: Der offizielle Wortlaut sagt, dass man Psyche ab dem 10. Dezember über den Mystic Summon treffen kann; Psyche ist noch nicht beschwörbar und ist nicht dieses Covenant-Pickup. Das Yufine-Pickup endete am 26. November. Der offizielle 11/19-Hinweis veröffentlicht Cecilias Garantie- und 1%-Pickup-Regeln; für beendete oder andere Banner, einschließlich des noch unveröffentlichten Psyche-Fensters, gelten Kosten, Raten und Pity nur im Client. Wir verkaufen keine Bookmarks oder Gray Codes.",
       "pickup_kicker": "Beendetes Pickup · geschlossen am 26. Nov. 2026, 02:59 UTC",
       "pickup_h2": "Bunny Girl Mafia Yufine",
       "pickup_artifact": "5★-Artefakt A Boss's Dignity",
       "pickup_window": "Beendet am 26. November 2026 (lief vom 5. bis 26. November).",
       "pickup_body": "Dieses limitierte Pickup-Fenster ist beendet. Das Banner im Client ist maßgeblich für Kosten, Pity und berechtigte Charaktere; diese Seite verfolgt nur den öffentlichen Zeitplan. Prüfe den [[Foundry-Kalender|/foundry/]], [[Guild War auf Foundry|/foundry/#guild-war]] und die [[Helden|/heroes/]], bevor du ziehst.",
       "pickup_note": "Dieses Fenster endete am 26. Nov. 2026, 02:59 UTC. Pity und Raten gibt es nur im Client; Luna ist nicht dieses Pickup.",
+      "next_kicker": "Aktuelles Pickup · jetzt geöffnet",
+      "next_h2": "Bunny Girl Maid Cecilia & Covert Service",
+      "next_window": "Geöffnet bis 17. Dezember 2026.",
+      "next_body": "Covenant-Rate-up. Der offizielle 11/19-Hinweis nennt die Regeln für dieses Banner: Jede Beschwörung verringert den Zähler um 1 (höchstens 120); erhältst du den vorgestellten Helden nach 120 Beschwörungen nicht, ist die nächste zu 100 % garantiert; das Beschwören dieses Helden setzt den Zähler zurück. Auf diesem Banner hat die vorgestellte 5★ Bunny Girl Maid Cecilia eine Rate von 1 %, und kein anderer 5★-Held kann beschworen werden. Diese Regeln gelten nur für dieses Cecilia-Banner — wende sie nicht auf Yufine oder andere Banner an. Dein persönlicher Zähler und der Kontostand sind weiterhin nur im Client sichtbar.",
+      "next_note": "Geöffnet seit 26. November 2026. Prüfe den STOVE-Hinweis und das Banner im Client erneut, bevor du ziehst.",
+      "next_source": "STOVE 14638143",
+      "upcoming_kicker": "Demnächst · noch nicht beschwörbar",
+      "upcoming_h2": "Psyche (Mystic Summon)",
+      "upcoming_window": "Ab dem 10. Dezember über den Mystic Summon. Der offizielle Hinweis veröffentlicht keine Uhrzeit; bestätige den Zeitpunkt auf STOVE und im Client.",
+      "upcoming_body": "Offizieller Wortlaut (STOVE 14660493): “Players will be able to meet Psyche through the Mystic Summon starting December 10.” Psyche ist derzeit nicht beschwörbar und ist nicht das aktuelle Covenant-Pickup dieser Seite. Das aktuelle Pickup bleibt Bunny Girl Maid Cecilia und Covert Service bis 12/17 02:59 UTC. Das offizielle Fenster der bestehenden Mystic-Aufstellung läuft bis 12/10 02:59 UTC; diese Seite kündigt nicht an, dass diese Aufstellung bereits rotiert hat oder dass Psyche ihr bereits beigetreten ist. Veröffentlichte Kosten, Raten und Pity gelten nur für das aktuelle Cecilia-Banner; für Psyche werden keine erfunden.",
+      "upcoming_note": "Erneut geprüft am 3. Dezember 2026, Asia/Shanghai, gegen STOVE 14660493.",
+      "upcoming_source": "STOVE 14660493",
+      "upcoming_href": "https://page.onstove.com/epicseven/global/view/14660493",
       "pickup_source": "STOVE-Ankündigungen",
       "launch_h2": "Foundry-Launch-Basis (ab 2026-10-29)",
       "launch": [
@@ -10892,19 +10944,32 @@ export const CONTENT = {
       ],
       "also": "Siehe auch Updates und Wartung.",
       "img_alt": "Steam-Store-Screenshot zu Epic Seven — Steam-CDN-Quelle",
-      "answer": "Aktuelles Pickup: Bunny Girl Maid Cecilia & Covert Service (Covenant-Rate-up), 11/26 03:00 – 12/17 02:59 UTC, jetzt geöffnet. Beendet: Bunny Girl Mafia Yufine + 5★-Artefakt A Boss's Dignity, 2026-11-05 03:00 → 11-26 02:59 UTC. Die Foundry-Launch-Belohnungen (Rang-70-Luna, täglich kostenlose Covenant-Beschwörungen) laufen bis ~2026-12-31. Pity und Raten gibt es nur im Client; prüfe STOVE, bevor du ziehst. Paralleles Mystic: Bunny Girl Great Detective Moro endete am 2026-11-19 02:59 UTC (nicht das Covenant-Pickup)."
+      "answer": "Das aktuelle Pickup ist Bunny Girl Maid Cecilia und Covert Service, geöffnet bis 17. Dezember 2026, 02:59 UTC. Demnächst: Der offizielle Wortlaut sagt, dass man Psyche ab dem 10. Dezember über den Mystic Summon treffen kann; Psyche ist noch nicht beschwörbar und ist nicht dieses Covenant-Pickup. Das vorherige Yufine-Pickup endete am 26. November. Die Foundry-Launch-Belohnungen, darunter Rang-70-Luna und täglich kostenlose Covenant-Beschwörungen, laufen bis 31. Dezember. Die offiziellen Cecilia-Regeln gelten nur für dieses Banner; prüfe STOVE, bevor du ziehst. Paralleles Mystic: Bunny Girl Great Detective Moro endete am 19. November, 02:59 UTC (nicht das Covenant-Pickup)."
     },
     "fr": {
       "title": "Bannières et nouveaux héros Epic Seven (fenêtre Steam) | Guide",
       "meta": "Journal évolutif des bannières / nouveaux héros pour Steam et Foundry. Résumés indépendants avec citations STOVE.",
       "h1": "Bannières et nouveaux héros",
-      "lead": "Les annonces officielles utilisent l’UTC ; Asia/Shanghai correspond à UTC+8. Actuel : Bunny Girl Maid Cecilia & Covert Service, 11/26 03:00 – 12/17 02:59 UTC. Terminé : Bunny Girl Mafia Yufine, 11/5 03:00 – 11/26 02:59 UTC. Nous ne vendons ni signets ni codes gris — la pitié et les taux existent uniquement dans le client officiel.",
+      "lead": "Les annonces officielles utilisent l’UTC ; Asia/Shanghai correspond à UTC+8. La sélection actuelle est Bunny Girl Maid Cecilia et Covert Service, ouverte jusqu’au 17 décembre 2026, 02:59 UTC. À venir : le texte officiel indique qu’il sera possible de rencontrer Psyche via le Mystic Summon à partir du 10 décembre ; Psyche n’est pas encore invocable et n’est pas cette sélection Covenant. La sélection Yufine s’est terminée le 26 novembre. L’annonce officielle du 11/19 publie les règles de l’invocation garantie et du taux mis en avant de 1 % de Cecilia ; pour les bannières terminées ou les autres, y compris la fenêtre Psyche non publiée, le coût, les taux et la pitié se vérifient dans le client. Nous ne vendons ni signets ni codes gris.",
       "pickup_kicker": "Sélection terminée · close le 26 nov. 2026, 02:59 UTC",
       "pickup_h2": "Bunny Girl Mafia Yufine",
       "pickup_artifact": "Artefact 5★ A Boss's Dignity",
       "pickup_window": "Terminée le 26 novembre 2026 (du 5 au 26 novembre).",
       "pickup_body": "Cette fenêtre de sélection limitée est terminée. La bannière en jeu fait autorité pour le coût, la pitié et les personnages éligibles ; cette page ne suit que le calendrier public. Consultez le [[calendrier Foundry|/foundry/]], [[Guild War sur Foundry|/foundry/#guild-war]] et les [[héros|/heroes/]] avant de dépenser.",
       "pickup_note": "Cette fenêtre s'est close le 26 nov. 2026, 02:59 UTC. La pitié et les taux sont uniquement dans le client ; Luna n'est pas cette sélection.",
+      "next_kicker": "Sélection actuelle · ouverte maintenant",
+      "next_h2": "Bunny Girl Maid Cecilia & Covert Service",
+      "next_window": "Ouverte jusqu’au 17 décembre 2026.",
+      "next_body": "Augmentation de taux Covenant. L’annonce officielle du 11/19 donne les règles de cette bannière : chaque invocation réduit le compteur de 1 (maximum 120) ; si vous n’obtenez pas le héros mis en avant après 120 invocations, la suivante est garantie à 100 % ; l’obtenir réinitialise le compteur. Sur cette bannière, la 5★ mise en avant Bunny Girl Maid Cecilia a un taux de 1 %, et aucun autre héros 5★ ne peut être invoqué. Ces règles s’appliquent uniquement à cette bannière Cecilia — ne les appliquez pas à Yufine ni aux autres bannières. Votre compteur personnel et l’état du compte restent visibles uniquement dans le client.",
+      "next_note": "Ouverte depuis le 26 novembre 2026. Revérifiez l’annonce STOVE et la bannière dans le client avant d’invoquer.",
+      "next_source": "STOVE 14638143",
+      "upcoming_kicker": "À venir · pas encore invocable",
+      "upcoming_h2": "Psyche (Mystic Summon)",
+      "upcoming_window": "À partir du 10 décembre, via le Mystic Summon. L’annonce officielle ne publie pas d’heure ; confirmez le moment sur STOVE et dans le client.",
+      "upcoming_body": "Texte officiel (STOVE 14660493) : “Players will be able to meet Psyche through the Mystic Summon starting December 10.” Psyche n’est pas actuellement invocable et n’est pas la sélection Covenant actuelle de cette page. La sélection actuelle reste Bunny Girl Maid Cecilia et Covert Service jusqu’au 12/17 02:59 UTC. La fenêtre officielle de la composition Mystic existante court jusqu’au 12/10 02:59 UTC ; cette page n’annonce pas que cette composition a déjà tourné, ni que Psyche l’a déjà rejointe. Les coûts, taux et pitié publiés s’appliquent uniquement à la bannière Cecilia actuelle ; aucun n’est inventé pour Psyche.",
+      "upcoming_note": "Revérifié le 3 décembre 2026, Asia/Shanghai, d’après STOVE 14660493.",
+      "upcoming_source": "STOVE 14660493",
+      "upcoming_href": "https://page.onstove.com/epicseven/global/view/14660493",
       "pickup_source": "Annonces STOVE",
       "launch_h2": "Base de lancement Foundry (2026-10-29+)",
       "launch": [
@@ -10923,19 +10988,32 @@ export const CONTENT = {
       ],
       "also": "Voir aussi les mises à jour et la maintenance.",
       "img_alt": "Capture d'écran de la boutique Steam pour Epic Seven — citation du CDN Steam",
-      "answer": "Sélection actuelle : Bunny Girl Maid Cecilia & Covert Service (augmentation de taux Covenant), 11/26 03:00 – 12/17 02:59 UTC, désormais ouverte. Terminé : Bunny Girl Mafia Yufine + artefact 5★ A Boss's Dignity, 2026-11-05 03:00 → 11-26 02:59 UTC. Les récompenses de lancement Foundry (Luna rang 70, invocations Covenant gratuites quotidiennes) courent jusqu'au ~2026-12-31. La pitié et les taux sont uniquement dans le client ; vérifiez STOVE avant d'invoquer. Mystic parallèle : Bunny Girl Great Detective Moro s'est terminé le 2026-11-19 02:59 UTC (pas la sélection Covenant)."
+      "answer": "La sélection actuelle est Bunny Girl Maid Cecilia et Covert Service, ouverte jusqu’au 17 décembre 2026, 02:59 UTC. À venir : le texte officiel indique qu’il sera possible de rencontrer Psyche via le Mystic Summon à partir du 10 décembre ; Psyche n’est pas encore invocable et n’est pas cette sélection Covenant. La précédente sélection Yufine s’est terminée le 26 novembre. Les récompenses de lancement Foundry, dont Luna rang 70 et les invocations Covenant gratuites quotidiennes, courent jusqu’au 31 décembre. Les règles officielles de Cecilia s’appliquent uniquement à cette bannière ; vérifiez STOVE avant d’invoquer. Mystic parallèle : Bunny Girl Great Detective Moro s’est terminé le 19 novembre à 02:59 UTC (pas la sélection Covenant)."
     },
     "pl": {
       "title": "Banery Epic Seven i nowi bohaterowie (okno Steam) | Poradnik",
       "meta": "Bieżący dziennik banerów / nowych bohaterów dla Steam i Foundry. Niezależne podsumowania ze źródłem STOVE.",
       "h1": "Banery i nowi bohaterowie",
-      "lead": "Oficjalne ogłoszenia podają czas UTC; Asia/Shanghai to UTC+8. Bieżący: Bunny Girl Maid Cecilia & Covert Service, 11/26 03:00 – 12/17 02:59 UTC. Zakończony: Bunny Girl Mafia Yufine, 11/5 03:00 – 11/26 02:59 UTC. Nie sprzedajemy zakładek ani szarych kodów — pity i szanse są wyłącznie w oficjalnym kliencie.",
+      "lead": "Oficjalne ogłoszenia podają czas UTC; Asia/Shanghai to UTC+8. Bieżący pickup to Bunny Girl Maid Cecilia i Covert Service, otwarty do 17 grudnia 2026, 02:59 UTC. Nadchodzący: oficjalny tekst mówi, że Psyche będzie można spotkać w Mystic Summon od 10 grudnia; Psyche nie jest jeszcze przywoływalna i nie jest tym pickupem Przymierza. Pickup Yufine zakończył się 26 listopada. Oficjalne ogłoszenie z 11/19 publikuje zasady gwarantowanego przywołania Cecilii i featured rate 1%; dla zakończonych lub innych bannerów, w tym nieopublikowanego okna Psyche, koszt, szanse i pity są tylko w kliencie. Nie sprzedajemy zakładek ani szarych kodów.",
       "pickup_kicker": "Zakończony pickup · zamknięty 26 lis 2026, 02:59 UTC",
       "pickup_h2": "Bunny Girl Mafia Yufine",
       "pickup_artifact": "5★ artefakt A Boss's Dignity",
       "pickup_window": "Zakończone 26 listopada 2026 (trwało 5–26 listopada).",
       "pickup_body": "To limitowane okno pickupu się zakończyło. Baner w kliencie jest wyrocznią co do kosztu, pity i kwalifikujących się postaci; ta strona śledzi tylko publiczny harmonogram. Przed wydaniem sprawdź [[kalendarz Foundry|/foundry/]], [[Guild War na Foundry|/foundry/#guild-war]] i [[bohaterów|/heroes/]].",
       "pickup_note": "To okno zakończyło się 26 lis 2026, 02:59 UTC. Pity i szanse są tylko w kliencie; Luna nie jest tym pickupem.",
+      "next_kicker": "Bieżący pickup · otwarty teraz",
+      "next_h2": "Bunny Girl Maid Cecilia & Covert Service",
+      "next_window": "Otwarty do 17 grudnia 2026.",
+      "next_body": "Zwiększenie szansy Przymierza. Oficjalne ogłoszenie z 11/19 podaje zasady tego bannera: każde przywołanie zmniejsza licznik o 1 (maksimum 120); jeśli po 120 przywołaniach nie otrzymasz wyróżnionej bohaterki, następne jest gwarantowane w 100%; jej przywołanie zeruje licznik. Na tym bannerze wyróżniona 5★ Bunny Girl Maid Cecilia ma szansę 1%, a żadna inna 5★ bohaterka nie może zostać przywołana. Te zasady dotyczą tylko tego bannera Cecilii — nie stosuj ich do Yufine ani innych bannerów. Twój osobisty licznik i stan konta są nadal widoczne tylko w kliencie.",
+      "next_note": "Otwarty od 26 listopada 2026. Przed przywołaniem ponownie sprawdź ogłoszenie STOVE i banner w kliencie.",
+      "next_source": "STOVE 14638143",
+      "upcoming_kicker": "Nadchodzący · jeszcze nie do przywołania",
+      "upcoming_h2": "Psyche (Mystic Summon)",
+      "upcoming_window": "Od 10 grudnia, przez Mystic Summon. Oficjalne ogłoszenie nie podaje godziny; potwierdź moment na STOVE i w kliencie.",
+      "upcoming_body": "Oficjalny tekst (STOVE 14660493): “Players will be able to meet Psyche through the Mystic Summon starting December 10.” Psyche nie jest obecnie przywoływalna i nie jest bieżącym pickupem Przymierza na tej stronie. Bieżący pickup pozostaje Bunny Girl Maid Cecilia i Covert Service do 12/17 02:59 UTC. Oficjalne okno istniejącego składu Mystic trwa do 12/10 02:59 UTC; ta strona nie ogłasza, że ten skład już się zmienił, ani że Psyche już do niego dołączyła. Opublikowane koszty, szanse i pity dotyczą tylko bieżącego bannera Cecilii; żadne nie są wymyślane dla Psyche.",
+      "upcoming_note": "Ponownie sprawdzone 3 grudnia 2026, Asia/Shanghai, wobec STOVE 14660493.",
+      "upcoming_source": "STOVE 14660493",
+      "upcoming_href": "https://page.onstove.com/epicseven/global/view/14660493",
       "pickup_source": "Ogłoszenia STOVE",
       "launch_h2": "Baza startowa Foundry (2026-10-29+)",
       "launch": [
@@ -10954,7 +11032,7 @@ export const CONTENT = {
       ],
       "also": "Zobacz też aktualizacje i konserwację.",
       "img_alt": "Zrzut ekranu ze sklepu Steam dla Epic Seven — cytat z CDN Steam",
-      "answer": "Bieżący pickup: Bunny Girl Maid Cecilia & Covert Service (zwiększenie szansy Przymierza), 11/26 03:00 – 12/17 02:59 UTC, teraz otwarty. Zakończony: Bunny Girl Mafia Yufine + 5★ artefakt A Boss's Dignity, 2026-11-05 03:00 → 11-26 02:59 UTC. Nagrody startowe Foundry (Luna na randze 70, dzienne darmowe przywołania Przymierza) trwają do ~2026-12-31. Pity i szanse są tylko w kliencie; potwierdź na STOVE przed przywołaniem. Równoległe Mystic: Bunny Girl Great Detective Moro zakończyło się 2026-11-19 02:59 UTC (nie pickup Przymierza)."
+      "answer": "Bieżący pickup to Bunny Girl Maid Cecilia i Covert Service, otwarty do 17 grudnia 2026, 02:59 UTC. Nadchodzący: oficjalny tekst mówi, że Psyche będzie można spotkać w Mystic Summon od 10 grudnia; Psyche nie jest jeszcze przywoływalna i nie jest tym pickupem Przymierza. Poprzedni pickup Yufine zakończył się 26 listopada. Nagrody startowe Foundry, w tym Luna na randze 70 i dzienne darmowe przywołania Przymierza, trwają do 31 grudnia. Oficjalne zasady Cecilii dotyczą tylko tego bannera; potwierdź na STOVE przed przywołaniem. Równoległe Mystic: Bunny Girl Great Detective Moro zakończyło się 19 listopada o 02:59 UTC (nie pickup Przymierza)."
     }
   },
   "/updates/": {
@@ -13653,9 +13731,16 @@ export const CONTENT = {
   "/about/": {
     "en": {
       "title": "About this independent guide",
-      "meta": "Unofficial Epic Seven Steam info site for transfer, Foundry, FAQ. Not Smilegate / STOVE / Steam.",
+      "meta": "Independent unofficial Epic Seven Steam player guide: Steam transfer, Foundry calendar, and Case Files. Official STOVE and Steam remain authoritative.",
       "h1": "About",
-      "p1": "Epic Seven Steam Guide is an independent player information site published in 10 languages: English, Korean, Japanese, Traditional Chinese, Thai, Spanish, Portuguese, German, French, and Polish. It focuses on what this site can keep current in public — STOVE↔Steam transfer routes, the Foundry calendar and Guild War stages, and living logs for updates, maintenance, banners, and events. Official STOVE notices and Steam news remain the authority; this site summarizes and links them.",
+      "p1": "Epic Seven Steam Guide is an independent, unofficial player guide for Epic Seven on Steam, published in 10 languages: English, Korean, Japanese, Traditional Chinese, Thai, Spanish, Portuguese, German, French, and Polish. It is not a Smilegate, STOVE, Valve, or Steam site. The pages that are unique to this guide are the ones this site can keep current from public official posts: the STOVE↔Steam transfer walkthrough, the Foundry calendar, and Case Files, plus living logs for updates, maintenance, banners, and events.",
+      "tools_h2": "What this guide uniquely provides",
+      "tools": [
+        "Steam transfer: a step-by-step walkthrough of converting a STOVE account so you can keep progress on Steam, including common bind mistakes, with links back to the official STOVE Steam FAQ.",
+        "Foundry calendar: a living schedule of publicly posted Foundry windows, buffs, and reward dates, cited to official notices — not a substitute for the in-game calendar.",
+        "Case Files: a player guide to Trusty Sidekick Alencia's Case Files inside Secret Rabbit♥Hole, with unofficial solutions drawn from public reports.",
+        "Official STOVE notices and the Steam store remain authoritative. If a date, rate, or rule on this site differs from the client or an official post, follow the official source."
+      ],
       "not_h2": "What we are not",
       "nots": [
         "Not Smilegate, STOVE, Valve, or Steam support.",
@@ -13670,9 +13755,16 @@ export const CONTENT = {
     },
     "ko": {
       "title": "이 비공식 가이드 소개",
-      "meta": "Steam 이전·파운드리·FAQ용 비공식 정보 사이트. Smilegate/STOVE/Steam 아님.",
+      "meta": "독립 비공식 Epic Seven Steam 플레이어 가이드: Steam 이전, 파운드리 캘린더, 케이스 파일. 공식 STOVE와 Steam이 기준입니다.",
       "h1": "소개",
-      "p1": "Epic Seven Steam Guide는 영어·한국어·일본어·중국어 번체·태국어·스페인어·포르투갈어·독일어·프랑스어·폴란드어 10개 언어로 제공되는 독립 플레이어 정보 사이트입니다. STOVE↔Steam 이전 경로, 파운드리 캘린더와 길드전 단계, 업데이트·점검·배너·이벤트 활페이지 로그를 공개적으로 최신 상태로 유지하는 데 집중합니다. 공식 STOVE 공지와 Steam 소식이 기준이며, 이 사이트는 이를 요약하고 링크합니다.",
+      "p1": "Epic Seven Steam Guide는 Steam용 에픽세븐을 위한 독립 비공식 플레이어 가이드로, 영어·한국어·일본어·중국어 번체·태국어·스페인어·포르투갈어·독일어·프랑스어·폴란드어 10개 언어로 제공됩니다. Smilegate, STOVE, Valve, Steam 사이트가 아닙니다. 이 가이드만의 핵심은 공개 공식 공지를 바탕으로 최신 상태를 유지하는 Steam 이전 안내, 파운드리 캘린더, 케이스 파일, 그리고 업데이트·점검·배너·이벤트 활페이지입니다.",
+      "tools_h2": "이 가이드가 제공하는 것",
+      "tools": [
+        "Steam 이전: 진행 상황을 유지하도록 STOVE 계정을 전환하는 단계별 안내와 흔한 귀속 실수, 공식 STOVE Steam FAQ 링크.",
+        "파운드리 캘린더: 공식 공지에 인용된 공개 일정, 버프, 보상 창을 정리한 활페이지. 게임 내 캘린더를 대체하지 않습니다.",
+        "케이스 파일: Secret Rabbit♥Hole 안의 Trusty Sidekick Alencia's Case Files 플레이어 가이드. 공개 제보를 인용한 비공식 해답입니다.",
+        "공식 STOVE 공지와 Steam 스토어가 기준입니다. 날짜, 확률, 규칙이 클라이언트나 공식 공지와 다르면 공식 출처를 따르세요."
+      ],
       "not_h2": "우리가 아닌 것",
       "nots": [
         "Smilegate/STOVE/Valve/Steam 고객센터 아님.",
@@ -13687,9 +13779,16 @@ export const CONTENT = {
     },
     "ja": {
       "title": "この非公式ガイドについて",
-      "meta": "引き継ぎ・ファウンドリ・FAQ向け非公式情報サイト。Smilegate/STOVE/Steamではありません。",
+      "meta": "独立した非公式の Epic Seven Steam プレイヤーガイド。引き継ぎ、ファウンドリカレンダー、ケースファイル。公式 STOVE と Steam が基準です。",
       "h1": "このサイト",
-      "p1": "Epic Seven Steam Guideは、英語・韓国語・日本語・繁体字中国語・タイ語・スペイン語・ポルトガル語・ドイツ語・フランス語・ポーランド語の10言語で公開する独立系プレイヤー情報サイトです。STOVE↔Steamの引き継ぎ経路、ファウンドリのカレンダーとギルド戦の段階、更新・メンテナンス・バナー・イベントのliving logを、公開情報として最新に保つことに重点を置いています。公式のSTOVE告知とSteamニュースが基準で、当サイトは要約とリンクを提供します。",
+      "p1": "Epic Seven Steam Guideは、Steam版エピックセブン向けの独立した非公式プレイヤーガイドで、英語・韓国語・日本語・繁体字中国語・タイ語・スペイン語・ポルトガル語・ドイツ語・フランス語・ポーランド語の10言語で公開しています。Smilegate、STOVE、Valve、Steamの公式サイトではありません。当ガイド独自の中心は、公開されている公式告知をもとに最新を保てる引き継ぎ手順、ファウンドリカレンダー、ケースファイル、そして更新・メンテナンス・バナー・イベントのliving logです。",
+      "tools_h2": "このガイドが独自に提供するもの",
+      "tools": [
+        "Steam引き継ぎ：進行状況を残してSTOVEアカウントを変換する手順と、よくある紐付けミス、公式STOVE Steam FAQへのリンク。",
+        "ファウンドリカレンダー：公式告知を引用した公開スケジュール、バフ、報酬期間のliving page。ゲーム内カレンダーの代わりではありません。",
+        "ケースファイル：Secret Rabbit♥Hole内の Trusty Sidekick Alencia's Case Files 向けプレイヤーガイド。公開報告に基づく非公式の解答です。",
+        "公式STOVE告知とSteamストアが基準です。日付・確率・規則がクライアントや公式告知と異なる場合は、公式情報に従ってください。"
+      ],
       "not_h2": "私たちではないもの",
       "nots": [
         "Smilegate/STOVE/Valve/Steamサポートではない。",
@@ -13704,9 +13803,16 @@ export const CONTENT = {
     },
     "zh-tw": {
       "title": "關於本非官方指南",
-      "meta": "Steam 轉移、Foundry、FAQ 非官方資訊站。非 Smilegate／STOVE／Steam。",
+      "meta": "獨立非官方 Epic Seven Steam 玩家指南：Steam 轉移、Foundry 日曆與案例檔案。官方 STOVE 與 Steam 仍為準。",
       "h1": "關於",
-      "p1": "Epic Seven Steam Guide 是以英文、韓文、日文、繁體中文、泰文、西班牙文、葡萄牙文、德文、法文與波蘭文共 10 種語言發布的獨立玩家資訊站。重點放在本站能公開維持的內容：STOVE↔Steam 轉移路徑、Foundry 日曆與公會戰階段，以及 updates／maintenance／banners／events 等活頁日誌。官方 STOVE 公告與 Steam 消息仍為準；本站只做摘要與連結。",
+      "p1": "Epic Seven Steam Guide 是面向 Steam 版第七史詩的獨立非官方玩家指南，以英文、韓文、日文、繁體中文、泰文、西班牙文、葡萄牙文、德文、法文與波蘭文共 10 種語言發布。本站不是 Smilegate、STOVE、Valve 或 Steam 網站。本指南特有的核心，是能依公開官方公告維持最新的 Steam 轉移說明、Foundry 日曆、案例檔案，以及更新、維護、卡池與活動活頁。",
+      "tools_h2": "本指南特別提供的內容",
+      "tools": [
+        "Steam 轉移：逐步說明如何轉換 STOVE 帳號以在 Steam 保留進度，並整理常見綁定失誤，且連回官方 STOVE Steam FAQ。",
+        "Foundry 日曆：依官方公告整理公開時程、增益與獎勵期間的活頁，不能取代遊戲內日曆。",
+        "案例檔案：Secret Rabbit♥Hole 中 Trusty Sidekick Alencia's Case Files 的玩家指南，解法引用公開回報，屬非官方整理。",
+        "官方 STOVE 公告與 Steam 商店仍為準。若本站日期、機率或規則與客戶端或官方公告不符，請以官方來源為準。"
+      ],
       "not_h2": "我們不是",
       "nots": [
         "不是 Smilegate／STOVE／Valve／Steam 客服。",
@@ -13721,9 +13827,16 @@ export const CONTENT = {
     },
     "th": {
       "title": "เกี่ยวกับไกด์อิสระฉบับนี้",
-      "meta": "เว็บข้อมูล Epic Seven บน Steam อย่างไม่เป็นทางการ เรื่องการย้ายบัญชี Foundry และ FAQ ไม่ใช่ Smilegate / STOVE / Steam",
+      "meta": "ไกด์ผู้เล่น Epic Seven บน Steam อย่างอิสระและไม่เป็นทางการ: การย้ายไป Steam ปฏิทิน Foundry และแฟ้มคดี ทางการของ STOVE และ Steam ยังเป็นหลัก",
       "h1": "เกี่ยวกับ",
-      "p1": "Epic Seven Steam Guide เป็นเว็บข้อมูลผู้เล่นอิสระที่เผยแพร่ 10 ภาษา ได้แก่ อังกฤษ เกาหลี ญี่ปุ่น จีนตัวเต็ม ไทย สเปน โปรตุเกส เยอรมัน ฝรั่งเศส และโปแลนด์ เน้นสิ่งที่เว็บนี้ดูแลให้เป็นปัจจุบันได้จริง: เส้นทางการย้าย STOVE↔Steam ปฏิทิน Foundry กับขั้นของ Guild War และบันทึกหน้า live สำหรับ updates / maintenance / banners / events ประกาศ STOVE และข่าว Steam ทางการยังเป็นหลัก เว็บนี้สรุปและลิงก์ให้",
+      "p1": "Epic Seven Steam Guide เป็นไกด์ผู้เล่นอิสระอย่างไม่เป็นทางการสำหรับ Epic Seven บน Steam เผยแพร่ 10 ภาษา ได้แก่ อังกฤษ เกาหลี ญี่ปุ่น จีนตัวเต็ม ไทย สเปน โปรตุเกส เยอรมัน ฝรั่งเศส และโปแลนด์ ไม่ใช่เว็บของ Smilegate, STOVE, Valve หรือ Steam จุดเด่นเฉพาะของไกด์นี้คือสิ่งที่เว็บดูแลให้เป็นปัจจุบันจากประกาศทางการสาธารณะ: ขั้นตอนการย้ายไป Steam ปฏิทิน Foundry แฟ้มคดี และหน้าอัปเดต บำรุงรักษา แบนเนอร์ และอีเวนต์",
+      "tools_h2": "สิ่งที่ไกด์นี้จัดให้โดยเฉพาะ",
+      "tools": [
+        "การย้ายไป Steam: ขั้นตอนแปลงบัญชี STOVE เพื่อเก็บความคืบหน้าบน Steam รวมข้อผิดพลาดการผูกบัญชีที่พบบ่อย และลิงก์กลับไปยัง STOVE Steam FAQ ทางการ",
+        "ปฏิทิน Foundry: หน้าที่มีชีวิตซึ่งอ้างประกาศทางการเรื่องช่วงเวลา บัฟ และรางวัล ไม่ใช่ตัวแทนปฏิทินในเกม",
+        "แฟ้มคดี: ไกด์ผู้เล่นสำหรับ Trusty Sidekick Alencia's Case Files ใน Secret Rabbit♥Hole คำตอบไม่เป็นทางการอ้างจากรายงานสาธารณะ",
+        "ประกาศ STOVE และหน้าร้าน Steam ทางการยังเป็นหลัก หากวัน เวลา อัตรา หรือกฎในเว็บนี้ต่างจากไคลเอนต์หรือประกาศทางการ ให้ยึดแหล่งทางการ"
+      ],
       "not_h2": "สิ่งที่เราไม่ใช่",
       "nots": [
         "ไม่ใช่ฝ่ายสนับสนุนของ Smilegate, STOVE, Valve หรือ Steam",
@@ -13738,9 +13851,16 @@ export const CONTENT = {
     },
     "es": {
       "title": "Acerca de esta guía independiente",
-      "meta": "Sitio no oficial de información sobre Epic Seven en Steam: transferencia, Foundry y FAQ. No es Smilegate / STOVE / Steam.",
+      "meta": "Guía independiente no oficial de Epic Seven en Steam: transferencia, calendario Foundry y Case Files. STOVE y Steam oficiales siguen siendo la autoridad.",
       "h1": "Acerca de",
-      "p1": "Epic Seven Steam Guide es un sitio independiente de información para jugadores publicado en 10 idiomas: inglés, coreano, japonés, chino tradicional, tailandés, español, portugués, alemán, francés y polaco. Se centra en lo que este sitio puede mantener actualizado en público: las rutas de transferencia STOVE↔Steam, el calendario de Foundry y las etapas de Guild War, y los registros vivos de actualizaciones, mantenimiento, banners y eventos. Los avisos oficiales de STOVE y las noticias de Steam siguen siendo la autoridad; este sitio los resume y enlaza.",
+      "p1": "Epic Seven Steam Guide es una guía independiente y no oficial para jugadores de Epic Seven en Steam, publicada en 10 idiomas: inglés, coreano, japonés, chino tradicional, tailandés, español, portugués, alemán, francés y polaco. No es un sitio de Smilegate, STOVE, Valve ni Steam. Lo propio de esta guía es lo que puede mantenerse al día a partir de avisos oficiales públicos: la guía de transferencia a Steam, el calendario de Foundry y Case Files, además de los registros vivos de actualizaciones, mantenimiento, banners y eventos.",
+      "tools_h2": "Lo que esta guía aporta de forma propia",
+      "tools": [
+        "Transferencia a Steam: una guía paso a paso para convertir una cuenta STOVE y conservar el progreso en Steam, incluidos errores habituales de vinculación, con enlaces a la FAQ oficial de STOVE para Steam.",
+        "Calendario Foundry: una página viva de ventanas, mejoras y recompensas publicadas, citada a avisos oficiales; no sustituye el calendario del juego.",
+        "Case Files: una guía para Trusty Sidekick Alencia's Case Files dentro de Secret Rabbit♥Hole, con soluciones no oficiales basadas en informes públicos.",
+        "Los avisos oficiales de STOVE y la tienda de Steam siguen siendo la autoridad. Si una fecha, probabilidad o regla de este sitio difiere del cliente o de un aviso oficial, sigue la fuente oficial."
+      ],
       "not_h2": "Lo que no somos",
       "nots": [
         "No somos el soporte de Smilegate, STOVE, Valve ni Steam.",
@@ -13755,9 +13875,16 @@ export const CONTENT = {
     },
     "pt": {
       "title": "Sobre este guia independente",
-      "meta": "Site não oficial de informações sobre Epic Seven no Steam: transferência, Foundry e FAQ. Não é Smilegate / STOVE / Steam.",
+      "meta": "Guia independente e não oficial de Epic Seven no Steam: transferência, calendário Foundry e Case Files. O STOVE e a Steam oficiais continuam sendo a autoridade.",
       "h1": "Sobre",
-      "p1": "O Epic Seven Steam Guide é um site independente de informações para jogadores publicado em 10 idiomas: inglês, coreano, japonês, chinês tradicional, tailandês, espanhol, português, alemão, francês e polonês. Ele se concentra no que este site consegue manter atualizado publicamente: as rotas de transferência STOVE↔Steam, o calendário do Foundry e as etapas da Guild War, e os registros vivos de atualizações, manutenção, banners e eventos. Os avisos oficiais do STOVE e as notícias da Steam continuam sendo a autoridade; este site resume e vincula.",
+      "p1": "O Epic Seven Steam Guide é um guia independente e não oficial para jogadores de Epic Seven no Steam, publicado em 10 idiomas: inglês, coreano, japonês, chinês tradicional, tailandês, espanhol, português, alemão, francês e polonês. Não é um site da Smilegate, da STOVE, da Valve nem da Steam. O que é próprio deste guia é o que ele consegue manter atualizado a partir de avisos oficiais públicos: o passo a passo de transferência para a Steam, o calendário do Foundry e os Case Files, além dos registros vivos de atualizações, manutenção, banners e eventos.",
+      "tools_h2": "O que este guia oferece de forma própria",
+      "tools": [
+        "Transferência para a Steam: um passo a passo para converter uma conta STOVE e manter o progresso na Steam, incluindo erros comuns de vinculação, com links para o FAQ oficial da STOVE sobre a Steam.",
+        "Calendário Foundry: uma página viva de janelas, bônus e recompensas publicados, citada a avisos oficiais — não substitui o calendário do jogo.",
+        "Case Files: um guia para Trusty Sidekick Alencia's Case Files dentro de Secret Rabbit♥Hole, com soluções não oficiais baseadas em relatos públicos.",
+        "Os avisos oficiais do STOVE e a loja da Steam continuam sendo a autoridade. Se uma data, taxa ou regra neste site diferir do cliente ou de um aviso oficial, siga a fonte oficial."
+      ],
       "not_h2": "O que não somos",
       "nots": [
         "Não somos o suporte da Smilegate, STOVE, Valve ou Steam.",
@@ -13772,9 +13899,16 @@ export const CONTENT = {
     },
     "de": {
       "title": "Über diesen unabhängigen Guide",
-      "meta": "Inoffizielle Infoseite zu Epic Seven auf Steam — Transfer, Foundry, FAQ. Kein Smilegate / STOVE / Steam.",
+      "meta": "Unabhängiger inoffizieller Spielerguide zu Epic Seven auf Steam: Steam-Transfer, Foundry-Kalender und Case Files. Offizielle STOVE- und Steam-Quellen bleiben maßgeblich.",
       "h1": "Über uns",
-      "p1": "Epic Seven Steam Guide ist eine unabhängige Spieler-Informationsseite in 10 Sprachen: Englisch, Koreanisch, Japanisch, traditionelles Chinesisch, Thailändisch, Spanisch, Portugiesisch, Deutsch, Französisch und Polnisch. Der Schwerpunkt liegt auf dem, was diese Seite öffentlich aktuell halten kann: STOVE↔Steam-Transferwege, der Foundry-Kalender und die Guild-War-Stufen sowie laufende Protokolle zu Updates, Wartung, Bannern und Events. Offizielle STOVE-Hinweise und Steam-News bleiben maßgeblich; diese Seite fasst sie zusammen und verlinkt sie.",
+      "p1": "Epic Seven Steam Guide ist ein unabhängiger, inoffizieller Spielerguide für Epic Seven auf Steam, veröffentlicht in 10 Sprachen: Englisch, Koreanisch, Japanisch, traditionelles Chinesisch, Thailändisch, Spanisch, Portugiesisch, Deutsch, Französisch und Polnisch. Dies ist keine Seite von Smilegate, STOVE, Valve oder Steam. Typisch für diesen Guide ist, was sich anhand öffentlicher offizieller Hinweise aktuell halten lässt: die Steam-Transfer-Anleitung, der Foundry-Kalender und Case Files sowie laufende Seiten zu Updates, Wartung, Bannern und Events.",
+      "tools_h2": "Was dieser Guide eigenständig bietet",
+      "tools": [
+        "Steam-Transfer: eine Schritt-für-Schritt-Anleitung, um ein STOVE-Konto zu konvertieren und den Fortschritt auf Steam zu behalten, inklusive häufiger Bindungsfehler, mit Links zur offiziellen STOVE-Steam-FAQ.",
+        "Foundry-Kalender: eine lebende Seite zu öffentlich genannten Zeitfenstern, Buffs und Belohnungen, zitiert nach offiziellen Hinweisen — kein Ersatz für den Kalender im Spiel.",
+        "Case Files: ein Spielerguide zu Trusty Sidekick Alencia's Case Files in Secret Rabbit♥Hole, mit inoffiziellen Lösungen auf Basis öffentlicher Berichte.",
+        "Offizielle STOVE-Hinweise und der Steam-Store bleiben maßgeblich. Weicht ein Datum, eine Rate oder eine Regel auf dieser Seite vom Client oder einem offiziellen Hinweis ab, folge der offiziellen Quelle."
+      ],
       "not_h2": "Was wir nicht sind",
       "nots": [
         "Kein Smilegate-, STOVE-, Valve- oder Steam-Support.",
@@ -13789,9 +13923,16 @@ export const CONTENT = {
     },
     "fr": {
       "title": "À propos de ce guide indépendant",
-      "meta": "Site d'infos non officiel consacré à Epic Seven sur Steam : transfert, Foundry, FAQ. Pas Smilegate / STOVE / Steam.",
+      "meta": "Guide indépendant et non officiel d'Epic Seven sur Steam : transfert, calendrier Foundry et Case Files. Les sources officielles STOVE et Steam font autorité.",
       "h1": "À propos",
-      "p1": "Epic Seven Steam Guide est un site d'information indépendant pour les joueurs, publié en 10 langues : anglais, coréen, japonais, chinois traditionnel, thaï, espagnol, portugais, allemand, français et polonais. Il se concentre sur ce que ce site peut maintenir à jour publiquement : les parcours de transfert STOVE↔Steam, le calendrier Foundry et les étapes de la Guild War, ainsi que les journaux vivants des mises à jour, de la maintenance, des bannières et des événements. Les avis officiels STOVE et les actualités Steam font toujours autorité ; ce site les résume et les met en lien.",
+      "p1": "Epic Seven Steam Guide est un guide indépendant et non officiel pour les joueurs d'Epic Seven sur Steam, publié en 10 langues : anglais, coréen, japonais, chinois traditionnel, thaï, espagnol, portugais, allemand, français et polonais. Ce n'est pas un site Smilegate, STOVE, Valve ou Steam. Ce qui est propre à ce guide, c'est ce qu'il peut tenir à jour à partir des avis officiels publics : le parcours de transfert vers Steam, le calendrier Foundry et les Case Files, ainsi que les pages vivantes sur les mises à jour, la maintenance, les bannières et les événements.",
+      "tools_h2": "Ce que ce guide apporte en propre",
+      "tools": [
+        "Transfert Steam : un parcours pas à pas pour convertir un compte STOVE afin de conserver la progression sur Steam, y compris les erreurs de liaison fréquentes, avec des liens vers la FAQ officielle STOVE pour Steam.",
+        "Calendrier Foundry : une page vivante des fenêtres, bonus et récompenses publiés, citée d'après les avis officiels — elle ne remplace pas le calendrier en jeu.",
+        "Case Files : un guide joueur pour Trusty Sidekick Alencia's Case Files dans Secret Rabbit♥Hole, avec des solutions non officielles tirées de rapports publics.",
+        "Les avis officiels STOVE et la boutique Steam font toujours autorité. Si une date, un taux ou une règle de ce site diffère du client ou d'un avis officiel, suivez la source officielle."
+      ],
       "not_h2": "Ce que nous ne sommes pas",
       "nots": [
         "Nous ne sommes pas le support de Smilegate, STOVE, Valve ou Steam.",
@@ -13806,9 +13947,16 @@ export const CONTENT = {
     },
     "pl": {
       "title": "O tym niezależnym poradniku",
-      "meta": "Nieoficjalna strona informacyjna o Epic Seven na Steam: transfer, Foundry, FAQ. Nie Smilegate / STOVE / Steam.",
+      "meta": "Niezależny, nieoficjalny poradnik Epic Seven na Steam: transfer, kalendarz Foundry i Case Files. Oficjalne STOVE i Steam pozostają źródłem nadrzędnym.",
       "h1": "O nas",
-      "p1": "Epic Seven Steam Guide to niezależny serwis informacyjny dla graczy publikowany w 10 językach: angielskim, koreańskim, japońskim, chińskim tradycyjnym, tajskim, hiszpańskim, portugalskim, niemieckim, francuskim i polskim. Skupia się na tym, co ten serwis może publicznie utrzymywać na bieżąco: ścieżki transferu STOVE↔Steam, kalendarz Foundry i etapy Guild War oraz żywe dzienniki aktualizacji, konserwacji, bannerów i wydarzeń. Oficjalne komunikaty STOVE i wiadomości Steam pozostają źródłem nadrzędnym; ten serwis je streszcza i linkuje.",
+      "p1": "Epic Seven Steam Guide to niezależny, nieoficjalny poradnik dla graczy Epic Seven na Steam, publikowany w 10 językach: angielskim, koreańskim, japońskim, chińskim tradycyjnym, tajskim, hiszpańskim, portugalskim, niemieckim, francuskim i polskim. To nie jest strona Smilegate, STOVE, Valve ani Steam. Tym, co wyróżnia ten poradnik, jest to, co można na bieżąco utrzymywać na podstawie publicznych oficjalnych komunikatów: przewodnik po transferze na Steam, kalendarz Foundry i Case Files, a także żywe strony aktualizacji, konserwacji, bannerów i wydarzeń.",
+      "tools_h2": "Co ten poradnik daje od siebie",
+      "tools": [
+        "Transfer na Steam: instrukcja krok po kroku, jak przekonwertować konto STOVE, aby zachować postępy na Steam, w tym typowe błędy powiązania, z odnośnikami do oficjalnego FAQ STOVE o Steam.",
+        "Kalendarz Foundry: żywa strona publicznie podanych okien, bufów i nagród, cytowana z oficjalnych komunikatów — nie zastępuje kalendarza w grze.",
+        "Case Files: poradnik do Trusty Sidekick Alencia's Case Files w Secret Rabbit♥Hole, z nieoficjalnymi rozwiązaniami opartymi na publicznych relacjach.",
+        "Oficjalne komunikaty STOVE i sklep Steam pozostają źródłem nadrzędnym. Jeśli data, szansa lub zasada na tej stronie różni się od klienta albo oficjalnego komunikatu, stosuj się do źródła oficjalnego."
+      ],
       "not_h2": "Czym nie jesteśmy",
       "nots": [
         "Nie jesteśmy wsparciem Smilegate, STOVE, Valve ani Steam.",
@@ -14049,7 +14197,7 @@ export const CONTENT = {
       "title": "Privacy",
       "meta": "Privacy disclosure for Epic Seven Steam Guide. Contact privacy@epicsevensteam.com.",
       "h1": "Privacy",
-      "updated": "Last updated 2026-11-03",
+      "updated": "Last updated 2026-12-04",
       "p1": "This independent information site (epicsevensteam.com) does not sell accounts, codes, or personal data. Contact mail is routed via Cloudflare Email Routing.",
       "collect_h2": "What we collect",
       "collect": [
@@ -14058,11 +14206,12 @@ export const CONTENT = {
         "We use Google Analytics 4 (GA4) for aggregate traffic measurement (for example page views). We do not collect passwords through analytics.",
         "We have enabled Google AdSense (publisher ca-pub-3175943774981621) on this site. Google and its partners may use cookies or similar technologies to serve ads based on prior visits to this and other sites."
       ],
-      "ads_h2": "Advertising — Google AdSense",
+      "ads_h2": "Advertising — Google AdSense and Adsterra",
       "ads": [
-        "Google AdSense is enabled on epicsevensteam.com with publisher ID ca-pub-3175943774981621. Auto ads may place ads on pages; there are no manual ad slots.",
-        "The authorized seller record is published at /ads.txt: google.com, pub-3175943774981621, DIRECT, f08c47fec0942fa0.",
-        "Google and third-party vendors may use advertising cookies to serve ads based on prior visits. You can opt out of personalized advertising in Google Ads Settings (https://adssettings.google.com/) or manage cookies in your browser. Ads do not change our editorial content or the unofficial disclaimer."
+        "Google AdSense is enabled on epicsevensteam.com with publisher ID ca-pub-3175943774981621. Google Auto ads may place ads on pages.",
+        "This site also shows in-page Adsterra units: a 468×60 banner placed after the first useful content on selected pages, and a native unit in the page footer.",
+        "The authorized Google seller record is published at /ads.txt: google.com, pub-3175943774981621, DIRECT, f08c47fec0942fa0.",
+        "Google, Adsterra, and their partners may use cookies or similar technologies to serve ads based on prior visits. You can opt out of personalized Google advertising in Google Ads Settings (https://adssettings.google.com/) or manage cookies in your browser. Ads do not change our editorial content or the unofficial disclaimer."
       ],
       "out_h2": "Outbound links",
       "out": "Links to store.steampowered.com and page.onstove.com are third parties with their own policies.",
@@ -14073,7 +14222,7 @@ export const CONTENT = {
       "title": "개인정보",
       "meta": "Epic Seven Steam Guide 개인정보 안내. privacy@epicsevensteam.com.",
       "h1": "개인정보",
-      "updated": "최종 업데이트 2026-11-03",
+      "updated": "최종 업데이트 2026-12-04",
       "p1": "본 비공식 정보 사이트(epicsevensteam.com)는 계정·코드·개인정보를 판매하지 않습니다. 메일은 Cloudflare Email Routing으로 전달됩니다.",
       "collect_h2": "수집 항목",
       "collect": [
@@ -14082,11 +14231,12 @@ export const CONTENT = {
         "Google Analytics 4(GA4)로 집계 트래픽(예: 페이지뷰)을 측정합니다. 분석으로 비밀번호를 수집하지 않습니다.",
         "본 사이트에는 Google AdSense(게시자 ca-pub-3175943774981621)가 활성화되어 있습니다. Google과 파트너는 이전 방문 기록을 바탕으로 광고를 게재하기 위해 쿠키 등을 사용할 수 있습니다."
       ],
-      "ads_h2": "광고 — Google AdSense",
+      "ads_h2": "광고 — Google AdSense와 Adsterra",
       "ads": [
-        "epicsevensteam.com에는 게시자 ID ca-pub-3175943774981621로 Google AdSense가 활성화되어 있습니다. Auto ads가 페이지에 광고를 배치할 수 있으며 수동 광고 슬롯은 두지 않습니다.",
-        "승인된 판매자 정보는 /ads.txt에 게시되어 있습니다: google.com, pub-3175943774981621, DIRECT, f08c47fec0942fa0.",
-        "Google 및 제3자 공급업체는 이전 방문 기록을 기반으로 광고를 게재하기 위해 광고 쿠키를 사용할 수 있습니다. Google 광고 설정(https://adssettings.google.com/)에서 맞춤 광고를 끄거나 브라우저에서 쿠키를 관리할 수 있습니다. 광고는 비공식 고지와 편집 내용에 영향을 주지 않습니다."
+        "epicsevensteam.com에는 게시자 ID ca-pub-3175943774981621로 Google AdSense가 활성화되어 있습니다. Google Auto ads가 페이지에 광고를 배치할 수 있습니다.",
+        "본 사이트는 페이지 내 Adsterra 광고도 표시합니다. 일부 페이지에서 첫 유용한 본문 뒤에 468×60 배너를, 페이지 하단 푸터에 네이티브 유닛을 둡니다.",
+        "승인된 Google 판매자 정보는 /ads.txt에 게시되어 있습니다: google.com, pub-3175943774981621, DIRECT, f08c47fec0942fa0.",
+        "Google, Adsterra 및 파트너는 이전 방문 기록을 바탕으로 광고를 게재하기 위해 쿠키 등을 사용할 수 있습니다. Google 광고 설정(https://adssettings.google.com/)에서 맞춤 광고를 끄거나 브라우저에서 쿠키를 관리할 수 있습니다. 광고는 비공식 고지와 편집 내용에 영향을 주지 않습니다."
       ],
       "out_h2": "외부 링크",
       "out": "Steam 스토어·STOVE는 각사 정책을 따릅니다.",
@@ -14097,7 +14247,7 @@ export const CONTENT = {
       "title": "プライバシー",
       "meta": "Epic Seven Steam Guideのプライバシー。privacy@epicsevensteam.com。",
       "h1": "プライバシー",
-      "updated": "最終更新 2026-11-03",
+      "updated": "最終更新 2026-12-04",
       "p1": "本非公式サイト（epicsevensteam.com）は垢・コード・個人情報を販売しません。メールはCloudflare Email Routingで転送されます。",
       "collect_h2": "収集するもの",
       "collect": [
@@ -14106,11 +14256,12 @@ export const CONTENT = {
         "Google Analytics 4（GA4）で集計トラフィック（例：ページビュー）を計測します。解析でパスワードは収集しません。",
         "本サイトでは Google AdSense（パブリッシャー ca-pub-3175943774981621）を有効にしています。Google とそのパートナーは、過去の訪問履歴に基づく広告配信のために Cookie 等を使用することがあります。"
       ],
-      "ads_h2": "広告 — Google AdSense",
+      "ads_h2": "広告 — Google AdSense と Adsterra",
       "ads": [
-        "epicsevensteam.com ではパブリッシャー ID ca-pub-3175943774981621 で Google AdSense を有効にしています。Auto ads によりページに広告が配置される場合があり、手動の広告枠は設置していません。",
-        "承認済み販売者情報は /ads.txt に公開しています：google.com, pub-3175943774981621, DIRECT, f08c47fec0942fa0。",
-        "Google および第三者ベンダーは、過去の訪問履歴に基づく広告配信のため広告 Cookie を使用することがあります。Google 広告設定（https://adssettings.google.com/）でパーソナライズ広告を無効にするか、ブラウザで Cookie を管理できます。広告は非公式の注意書きや編集内容には影響しません。"
+        "epicsevensteam.com ではパブリッシャー ID ca-pub-3175943774981621 で Google AdSense を有効にしています。Google Auto ads によりページに広告が配置される場合があります。",
+        "当サイトではページ内の Adsterra 枠も表示します。一部ページでは最初の有用な本文の後に 468×60 バナーを、フッターにネイティブユニットを置いています。",
+        "承認済みの Google 販売者情報は /ads.txt に公開しています：google.com, pub-3175943774981621, DIRECT, f08c47fec0942fa0。",
+        "Google、Adsterra およびそのパートナーは、過去の訪問履歴に基づく広告配信のため Cookie 等を使用することがあります。Google 広告設定（https://adssettings.google.com/）でパーソナライズ広告を無効にするか、ブラウザで Cookie を管理できます。広告は非公式の注意書きや編集内容には影響しません。"
       ],
       "out_h2": "外部リンク",
       "out": "Steamストア・STOVEは各社ポリシーに従います。",
@@ -14121,7 +14272,7 @@ export const CONTENT = {
       "title": "隱私權",
       "meta": "Epic Seven Steam Guide 隱私說明。聯絡 privacy@epicsevensteam.com。",
       "h1": "隱私權",
-      "updated": "最後更新 2026-11-03",
+      "updated": "最後更新 2026-12-04",
       "p1": "本非官方資訊站（epicsevensteam.com）不販售帳號、序號或個資。郵件經 Cloudflare Email Routing 轉寄。",
       "collect_h2": "我們收集什麼",
       "collect": [
@@ -14130,11 +14281,12 @@ export const CONTENT = {
         "我們使用 Google Analytics 4（GA4）做彙總流量統計（例如瀏覽頁面）。分析不會收集密碼。",
         "本站已啟用 Google AdSense（發布商 ca-pub-3175943774981621）。Google 及其合作夥伴可能使用 Cookie 等技術，根據先前的造訪記錄放送廣告。"
       ],
-      "ads_h2": "廣告 — Google AdSense",
+      "ads_h2": "廣告 — Google AdSense 與 Adsterra",
       "ads": [
-        "epicsevensteam.com 已啟用 Google AdSense（發布商 ID ca-pub-3175943774981621）。Auto ads 可能自動在頁面放置廣告；本站不設手動廣告位。",
-        "已於 /ads.txt 發布授權賣方記錄：google.com, pub-3175943774981621, DIRECT, f08c47fec0942fa0。",
-        "Google 與第三方廠商可能使用廣告 Cookie，根據先前的造訪記錄放送廣告。你可在 Google 廣告設定（https://adssettings.google.com/）停用個人化廣告，或於瀏覽器管理 Cookie。廣告不影響本站的非官方聲明與編輯內容。"
+        "epicsevensteam.com 已啟用 Google AdSense（發布商 ID ca-pub-3175943774981621）。Google Auto ads 可能自動在頁面放置廣告。",
+        "本站也會顯示頁內 Adsterra 單元：部分頁面在第一段有用內容之後放置 468×60 橫幅，並在頁尾放置原生廣告單元。",
+        "已於 /ads.txt 發布授權的 Google 賣方記錄：google.com, pub-3175943774981621, DIRECT, f08c47fec0942fa0。",
+        "Google、Adsterra 及其夥伴可能使用 Cookie 等技術，根據先前的造訪記錄放送廣告。你可在 Google 廣告設定（https://adssettings.google.com/）停用個人化廣告，或於瀏覽器管理 Cookie。廣告不影響本站的非官方聲明與編輯內容。"
       ],
       "out_h2": "外連",
       "out": "Steam 商店與 STOVE 為第三方，適用其各自政策。",
@@ -14145,7 +14297,7 @@ export const CONTENT = {
       "title": "ความเป็นส่วนตัว",
       "meta": "ประกาศความเป็นส่วนตัวของ Epic Seven Steam Guide ติดต่อ privacy@epicsevensteam.com",
       "h1": "ความเป็นส่วนตัว",
-      "updated": "อัปเดตล่าสุด 2026-11-03",
+      "updated": "อัปเดตล่าสุด 2026-12-04",
       "p1": "เว็บข้อมูลอิสระนี้ (epicsevensteam.com) ไม่ขายบัญชี โค้ด หรือข้อมูลส่วนบุคคล จดหมายติดต่อถูกส่งต่อผ่าน Cloudflare Email Routing",
       "collect_h2": "ข้อมูลที่เราเก็บ",
       "collect": [
@@ -14154,11 +14306,12 @@ export const CONTENT = {
         "เราใช้ Google Analytics 4 (GA4) เพื่อวัดปริมาณการเข้าชมแบบภาพรวม (เช่น จำนวนการดูหน้า) เราไม่เก็บรหัสผ่านผ่านระบบวิเคราะห์",
         "เราเปิดใช้ Google AdSense (publisher ca-pub-3175943774981621) บนเว็บไซต์นี้ Google และพาร์ตเนอร์อาจใช้คุกกี้หรือเทคโนโลยีที่คล้ายกันเพื่อแสดงโฆษณาตามการเข้าชมก่อนหน้าของเว็บนี้และเว็บอื่น"
       ],
-      "ads_h2": "โฆษณา — Google AdSense",
+      "ads_h2": "โฆษณา — Google AdSense และ Adsterra",
       "ads": [
-        "Google AdSense เปิดใช้งานบน epicsevensteam.com ด้วย publisher ID ca-pub-3175943774981621 โฆษณาอัตโนมัติอาจแสดงบนหน้าเว็บ ไม่มีตำแหน่งโฆษณาที่ตั้งค่าเอง",
-        "บันทึกผู้ขายที่ได้รับอนุญาตเผยแพร่ที่ /ads.txt: google.com, pub-3175943774981621, DIRECT, f08c47fec0942fa0",
-        "Google และผู้ให้บริการบุคคลที่สามอาจใช้คุกกี้โฆษณาเพื่อแสดงโฆษณาตามการเข้าชมก่อนหน้า คุณสามารถเลือกไม่รับโฆษณาเฉพาะบุคคลได้ในการตั้งค่าโฆษณาของ Google (https://adssettings.google.com/) หรือจัดการคุกกี้ในเบราว์เซอร์ โฆษณาไม่ส่งผลต่อเนื้อหาบทบรรณาธิการหรือข้อความปฏิเสธความรับผิดว่าไม่เป็นทางการ"
+        "Google AdSense เปิดใช้งานบน epicsevensteam.com ด้วย publisher ID ca-pub-3175943774981621 โฆษณาอัตโนมัติของ Google อาจแสดงบนหน้าเว็บ",
+        "เว็บนี้ยังแสดงหน่วยโฆษณา Adsterra ในหน้า: แบนเนอร์ 468×60 หลังเนื้อหาที่มีประโยชน์แรกในบางหน้า และหน่วยเนทีฟที่ส่วนท้ายหน้า",
+        "บันทึกผู้ขาย Google ที่ได้รับอนุญาตเผยแพร่ที่ /ads.txt: google.com, pub-3175943774981621, DIRECT, f08c47fec0942fa0",
+        "Google, Adsterra และพาร์ตเนอร์อาจใช้คุกกี้หรือเทคโนโลยีที่คล้ายกันเพื่อแสดงโฆษณาตามการเข้าชมก่อนหน้า คุณสามารถเลือกไม่รับโฆษณาเฉพาะบุคคลของ Google ได้ในการตั้งค่าโฆษณาของ Google (https://adssettings.google.com/) หรือจัดการคุกกี้ในเบราว์เซอร์ โฆษณาไม่ส่งผลต่อเนื้อหาบทบรรณาธิการหรือข้อความปฏิเสธความรับผิดว่าไม่เป็นทางการ"
       ],
       "out_h2": "ลิงก์ออกภายนอก",
       "out": "ลิงก์ไปยัง store.steampowered.com และ page.onstove.com เป็นบุคคลที่สามที่มีนโยบายของตนเอง",
@@ -14169,7 +14322,7 @@ export const CONTENT = {
       "title": "Privacidad",
       "meta": "Aviso de privacidad de Epic Seven Steam Guide. Contacto: privacy@epicsevensteam.com.",
       "h1": "Privacidad",
-      "updated": "Última actualización: 2026-11-03",
+      "updated": "Última actualización: 2026-12-04",
       "p1": "Este sitio de información independiente (epicsevensteam.com) no vende cuentas, códigos ni datos personales. El correo de contacto se enruta mediante Cloudflare Email Routing.",
       "collect_h2": "Qué recopilamos",
       "collect": [
@@ -14178,11 +14331,12 @@ export const CONTENT = {
         "Usamos Google Analytics 4 (GA4) para medir el tráfico de forma agregada (por ejemplo, páginas vistas). No recopilamos contraseñas mediante las analíticas.",
         "Hemos activado Google AdSense (editor ca-pub-3175943774981621) en este sitio. Google y sus socios pueden usar cookies o tecnologías similares para mostrar anuncios basados en visitas anteriores a este y otros sitios."
       ],
-      "ads_h2": "Publicidad — Google AdSense",
+      "ads_h2": "Publicidad — Google AdSense y Adsterra",
       "ads": [
-        "Google AdSense está activado en epicsevensteam.com con el ID de editor ca-pub-3175943774981621. Los anuncios automáticos pueden colocar anuncios en las páginas; no hay espacios publicitarios manuales.",
-        "El registro de vendedor autorizado se publica en /ads.txt: google.com, pub-3175943774981621, DIRECT, f08c47fec0942fa0.",
-        "Google y proveedores externos pueden usar cookies publicitarias para mostrar anuncios basados en visitas anteriores. Puedes desactivar la publicidad personalizada en la Configuración de anuncios de Google (https://adssettings.google.com/) o gestionar las cookies en tu navegador. Los anuncios no cambian nuestro contenido editorial ni el aviso de no oficialidad."
+        "Google AdSense está activado en epicsevensteam.com con el ID de editor ca-pub-3175943774981621. Los anuncios automáticos de Google pueden colocar anuncios en las páginas.",
+        "Este sitio también muestra unidades Adsterra en la página: un banner de 468×60 después del primer contenido útil en páginas seleccionadas, y una unidad nativa en el pie de página.",
+        "El registro de vendedor autorizado de Google se publica en /ads.txt: google.com, pub-3175943774981621, DIRECT, f08c47fec0942fa0.",
+        "Google, Adsterra y sus socios pueden usar cookies o tecnologías similares para mostrar anuncios basados en visitas anteriores. Puedes desactivar la publicidad personalizada de Google en la Configuración de anuncios de Google (https://adssettings.google.com/) o gestionar las cookies en tu navegador. Los anuncios no cambian nuestro contenido editorial ni el aviso de no oficialidad."
       ],
       "out_h2": "Enlaces externos",
       "out": "Los enlaces a store.steampowered.com y page.onstove.com son de terceros con sus propias políticas.",
@@ -14193,7 +14347,7 @@ export const CONTENT = {
       "title": "Privacidade",
       "meta": "Aviso de privacidade do Epic Seven Steam Guide. Contato: privacy@epicsevensteam.com.",
       "h1": "Privacidade",
-      "updated": "Última atualização: 2026-11-03",
+      "updated": "Última atualização: 2026-12-04",
       "p1": "Este site de informação independente (epicsevensteam.com) não vende contas, códigos nem dados pessoais. O e-mail de contato é encaminhado via Cloudflare Email Routing.",
       "collect_h2": "O que coletamos",
       "collect": [
@@ -14202,11 +14356,12 @@ export const CONTENT = {
         "Usamos o Google Analytics 4 (GA4) para medir o tráfego de forma agregada (por exemplo, visualizações de página). Não coletamos senhas por meio das análises.",
         "Ativamos o Google AdSense (ID de publicador ca-pub-3175943774981621) neste site. O Google e seus parceiros podem usar cookies ou tecnologias semelhantes para exibir anúncios com base em visitas anteriores a este e a outros sites."
       ],
-      "ads_h2": "Publicidade — Google AdSense",
+      "ads_h2": "Publicidade — Google AdSense e Adsterra",
       "ads": [
-        "O Google AdSense está ativado em epicsevensteam.com com o ID de publicador ca-pub-3175943774981621. Os anúncios automáticos podem ser exibidos nas páginas; não há espaços de anúncio manuais.",
-        "O registro de vendedor autorizado é publicado em /ads.txt: google.com, pub-3175943774981621, DIRECT, f08c47fec0942fa0.",
-        "O Google e fornecedores terceiros podem usar cookies de publicidade para exibir anúncios com base em visitas anteriores. Você pode desativar a publicidade personalizada nas Configurações de anúncios do Google (https://adssettings.google.com/) ou gerenciar os cookies no navegador. Os anúncios não alteram nosso conteúdo editorial nem o aviso de que o site não é oficial."
+        "O Google AdSense está ativado em epicsevensteam.com com o ID de publicador ca-pub-3175943774981621. Os anúncios automáticos do Google podem ser exibidos nas páginas.",
+        "Este site também exibe unidades Adsterra na página: um banner 468×60 depois do primeiro conteúdo útil em páginas selecionadas, e uma unidade nativa no rodapé.",
+        "O registro de vendedor autorizado do Google é publicado em /ads.txt: google.com, pub-3175943774981621, DIRECT, f08c47fec0942fa0.",
+        "O Google, a Adsterra e seus parceiros podem usar cookies ou tecnologias semelhantes para exibir anúncios com base em visitas anteriores. Você pode desativar a publicidade personalizada do Google nas Configurações de anúncios do Google (https://adssettings.google.com/) ou gerenciar os cookies no navegador. Os anúncios não alteram nosso conteúdo editorial nem o aviso de que o site não é oficial."
       ],
       "out_h2": "Links externos",
       "out": "Links para store.steampowered.com e page.onstove.com são de terceiros e têm suas próprias políticas.",
@@ -14217,7 +14372,7 @@ export const CONTENT = {
       "title": "Datenschutz",
       "meta": "Datenschutzhinweise für den Epic Seven Steam Guide. Kontakt: privacy@epicsevensteam.com.",
       "h1": "Datenschutz",
-      "updated": "Zuletzt aktualisiert 2026-11-03",
+      "updated": "Zuletzt aktualisiert 2026-12-04",
       "p1": "Diese unabhängige Infoseite (epicsevensteam.com) verkauft keine Accounts, Codes oder personenbezogenen Daten. Kontaktmails werden über Cloudflare Email Routing geleitet.",
       "collect_h2": "Was wir erheben",
       "collect": [
@@ -14226,11 +14381,12 @@ export const CONTENT = {
         "Wir nutzen Google Analytics 4 (GA4) zur aggregierten Traffic-Messung (zum Beispiel Seitenaufrufe). Über die Analyse erheben wir keine Passwörter.",
         "Wir haben Google AdSense (Publisher ca-pub-3175943774981621) auf dieser Seite aktiviert. Google und seine Partner können Cookies oder ähnliche Technologien verwenden, um Anzeigen basierend auf früheren Besuchen dieser und anderer Seiten auszuspielen."
       ],
-      "ads_h2": "Werbung — Google AdSense",
+      "ads_h2": "Werbung — Google AdSense und Adsterra",
       "ads": [
-        "Google AdSense ist auf epicsevensteam.com mit der Publisher-ID ca-pub-3175943774981621 aktiviert. Automatische Anzeigen können Anzeigen auf Seiten platzieren; manuelle Werbeplätze gibt es nicht.",
-        "Der Eintrag zum autorisierten Verkäufer ist unter /ads.txt veröffentlicht: google.com, pub-3175943774981621, DIRECT, f08c47fec0942fa0.",
-        "Google und Drittanbieter können Werbe-Cookies verwenden, um Anzeigen basierend auf früheren Besuchen auszuspielen. Du kannst personalisierte Werbung in den Google Ads-Einstellungen (https://adssettings.google.com/) deaktivieren oder Cookies in deinem Browser verwalten. Anzeigen ändern nichts an unseren redaktionellen Inhalten oder dem Hinweis, dass dies eine inoffizielle Seite ist."
+        "Google AdSense ist auf epicsevensteam.com mit der Publisher-ID ca-pub-3175943774981621 aktiviert. Automatische Google-Anzeigen können Anzeigen auf Seiten platzieren.",
+        "Diese Seite zeigt außerdem seiteninterne Adsterra-Einheiten: ein 468×60-Banner nach dem ersten nützlichen Inhalt auf ausgewählten Seiten sowie eine Native-Unit in der Fußzeile.",
+        "Der Eintrag zum autorisierten Google-Verkäufer ist unter /ads.txt veröffentlicht: google.com, pub-3175943774981621, DIRECT, f08c47fec0942fa0.",
+        "Google, Adsterra und ihre Partner können Cookies oder ähnliche Technologien verwenden, um Anzeigen basierend auf früheren Besuchen auszuspielen. Du kannst personalisierte Google-Werbung in den Google Ads-Einstellungen (https://adssettings.google.com/) deaktivieren oder Cookies in deinem Browser verwalten. Anzeigen ändern nichts an unseren redaktionellen Inhalten oder dem Hinweis, dass dies eine inoffizielle Seite ist."
       ],
       "out_h2": "Externe Links",
       "out": "Links zu store.steampowered.com und page.onstove.com führen zu Dritten mit eigenen Richtlinien.",
@@ -14241,7 +14397,7 @@ export const CONTENT = {
       "title": "Confidentialité",
       "meta": "Informations de confidentialité pour Epic Seven Steam Guide. Contact : privacy@epicsevensteam.com.",
       "h1": "Confidentialité",
-      "updated": "Dernière mise à jour : 2026-11-03",
+      "updated": "Dernière mise à jour : 2026-12-04",
       "p1": "Ce site d'information indépendant (epicsevensteam.com) ne vend ni comptes, ni codes, ni données personnelles. Les messages de contact sont acheminés via Cloudflare Email Routing.",
       "collect_h2": "Ce que nous collectons",
       "collect": [
@@ -14250,11 +14406,12 @@ export const CONTENT = {
         "Nous utilisons Google Analytics 4 (GA4) pour mesurer le trafic de façon agrégée (par exemple les pages vues). Nous ne collectons pas de mots de passe via les outils d'analyse.",
         "Nous avons activé Google AdSense (éditeur ca-pub-3175943774981621) sur ce site. Google et ses partenaires peuvent utiliser des cookies ou des technologies similaires pour diffuser des annonces en fonction de vos visites précédentes sur ce site et d'autres sites."
       ],
-      "ads_h2": "Publicité — Google AdSense",
+      "ads_h2": "Publicité — Google AdSense et Adsterra",
       "ads": [
-        "Google AdSense est activé sur epicsevensteam.com avec l'ID éditeur ca-pub-3175943774981621. Les annonces automatiques peuvent placer des publicités sur les pages ; il n'y a pas d'emplacements publicitaires manuels.",
-        "L'enregistrement du vendeur autorisé est publié sur /ads.txt : google.com, pub-3175943774981621, DIRECT, f08c47fec0942fa0.",
-        "Google et des fournisseurs tiers peuvent utiliser des cookies publicitaires pour diffuser des annonces en fonction de vos visites précédentes. Vous pouvez désactiver la publicité personnalisée dans les Paramètres des annonces Google (https://adssettings.google.com/) ou gérer les cookies dans votre navigateur. Les publicités ne modifient ni notre contenu éditorial ni l'avertissement de non-officialité."
+        "Google AdSense est activé sur epicsevensteam.com avec l'ID éditeur ca-pub-3175943774981621. Les annonces automatiques de Google peuvent placer des publicités sur les pages.",
+        "Ce site affiche aussi des unités Adsterra dans la page : une bannière 468×60 après le premier contenu utile sur certaines pages, et une unité native dans le pied de page.",
+        "L'enregistrement du vendeur Google autorisé est publié sur /ads.txt : google.com, pub-3175943774981621, DIRECT, f08c47fec0942fa0.",
+        "Google, Adsterra et leurs partenaires peuvent utiliser des cookies ou des technologies similaires pour diffuser des annonces en fonction de vos visites précédentes. Vous pouvez désactiver la publicité personnalisée Google dans les Paramètres des annonces Google (https://adssettings.google.com/) ou gérer les cookies dans votre navigateur. Les publicités ne modifient ni notre contenu éditorial ni l'avertissement de non-officialité."
       ],
       "out_h2": "Liens sortants",
       "out": "Les liens vers store.steampowered.com et page.onstove.com renvoient à des tiers ayant leurs propres politiques.",
@@ -14265,7 +14422,7 @@ export const CONTENT = {
       "title": "Prywatność",
       "meta": "Informacja o prywatności Epic Seven Steam Guide. Kontakt: privacy@epicsevensteam.com.",
       "h1": "Prywatność",
-      "updated": "Ostatnia aktualizacja 2026-11-03",
+      "updated": "Ostatnia aktualizacja 2026-12-04",
       "p1": "Ta niezależna strona informacyjna (epicsevensteam.com) nie sprzedaje kont, kodów ani danych osobowych. Poczta kontaktowa jest kierowana przez Cloudflare Email Routing.",
       "collect_h2": "Co zbieramy",
       "collect": [
@@ -14274,11 +14431,12 @@ export const CONTENT = {
         "Używamy Google Analytics 4 (GA4) do zbiorczego pomiaru ruchu (np. odsłon). Nie zbieramy haseł przez analitykę.",
         "Włączyliśmy Google AdSense (wydawca ca-pub-3175943774981621) na tej stronie. Google i jego partnerzy mogą używać plików cookie lub podobnych technologii, aby wyświetlać reklamy na podstawie wcześniejszych odwiedzin tej i innych stron."
       ],
-      "ads_h2": "Reklamy — Google AdSense",
+      "ads_h2": "Reklamy — Google AdSense i Adsterra",
       "ads": [
-        "Google AdSense jest włączone na epicsevensteam.com z identyfikatorem wydawcy ca-pub-3175943774981621. Automatyczne reklamy mogą umieszczać reklamy na stronach; nie ma ręcznych slotów reklamowych.",
-        "Zapis autoryzowanego sprzedawcy jest publikowany w /ads.txt: google.com, pub-3175943774981621, DIRECT, f08c47fec0942fa0.",
-        "Google i zewnętrzni dostawcy mogą używać reklamowych plików cookie, aby wyświetlać reklamy na podstawie wcześniejszych odwiedzin. Możesz zrezygnować z reklam spersonalizowanych w Ustawieniach reklam Google (https://adssettings.google.com/) lub zarządzać plikami cookie w przeglądarce. Reklamy nie zmieniają naszych treści redakcyjnych ani zastrzeżenia o nieoficjalności."
+        "Google AdSense jest włączone na epicsevensteam.com z identyfikatorem wydawcy ca-pub-3175943774981621. Automatyczne reklamy Google mogą umieszczać reklamy na stronach.",
+        "Ta strona pokazuje także jednostki Adsterra w treści: baner 468×60 po pierwszej przydatnej treści na wybranych stronach oraz jednostkę natywną w stopce.",
+        "Zapis autoryzowanego sprzedawcy Google jest publikowany w /ads.txt: google.com, pub-3175943774981621, DIRECT, f08c47fec0942fa0.",
+        "Google, Adsterra i ich partnerzy mogą używać plików cookie lub podobnych technologii, aby wyświetlać reklamy na podstawie wcześniejszych odwiedzin. Możesz zrezygnować ze spersonalizowanych reklam Google w Ustawieniach reklam Google (https://adssettings.google.com/) lub zarządzać plikami cookie w przeglądarce. Reklamy nie zmieniają naszych treści redakcyjnych ani zastrzeżenia o nieoficjalności."
       ],
       "out_h2": "Linki zewnętrzne",
       "out": "Linki do store.steampowered.com i page.onstove.com to strony trzecie z własnymi politykami.",
