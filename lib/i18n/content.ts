@@ -14477,6 +14477,7 @@ export const CONTENT = {
         "No account system on this static site. We never ask for STOVE or Steam passwords.",
         "Hosting (Cloudflare Pages) may process standard server logs (IP, user agent) under the host policy.",
         "We use Google Analytics 4 (GA4) for aggregate traffic measurement (for example page views). We do not collect passwords through analytics.",
+        "We also use pvuv.ai (https://www.pvuv.ai/) to understand how the site is used (for example, which pages are visited). It may collect technical data such as pages viewed. We do not sell your personal data.",
         "We have enabled Google AdSense (publisher ca-pub-3175943774981621) on this site. Google and its partners may use cookies or similar technologies to serve ads based on prior visits to this and other sites."
       ],
       "ads_h2": "Advertising — Google AdSense",
@@ -14504,6 +14505,7 @@ export const CONTENT = {
         "정적 사이트에 계정 시스템 없음. STOVE/Steam 비밀번호를 묻지 않습니다.",
         "호스팅(Cloudflare Pages)이 IP·UA 등 표준 로그를 처리할 수 있음.",
         "Google Analytics 4(GA4)로 집계 트래픽(예: 페이지뷰)을 측정합니다. 분석으로 비밀번호를 수집하지 않습니다.",
+        "또한 pvuv.ai(https://www.pvuv.ai/)로 사이트 이용 현황(예: 방문 페이지)을 파악합니다. 열람한 페이지 등 기술 데이터를 수집할 수 있습니다. 개인정보를 판매하지 않습니다.",
         "본 사이트에는 Google AdSense(게시자 ca-pub-3175943774981621)가 활성화되어 있습니다. Google과 파트너는 이전 방문 기록을 바탕으로 광고를 게재하기 위해 쿠키 등을 사용할 수 있습니다."
       ],
       "ads_h2": "광고 — Google AdSense",
@@ -14531,6 +14533,7 @@ export const CONTENT = {
         "静的サイトにアカウント機能なし。STOVE/Steamパスワードは求めません。",
         "ホスティング（Cloudflare Pages）がIP・UA等の標準ログを処理し得ます。",
         "Google Analytics 4（GA4）で集計トラフィック（例：ページビュー）を計測します。解析でパスワードは収集しません。",
+        "あわせて pvuv.ai（https://www.pvuv.ai/）でサイトの利用状況（例：閲覧ページ）を把握します。閲覧ページなどの技術データを収集することがあります。個人情報は販売しません。",
         "本サイトでは Google AdSense（パブリッシャー ca-pub-3175943774981621）を有効にしています。Google とそのパートナーは、過去の訪問履歴に基づく広告配信のために Cookie 等を使用することがあります。"
       ],
       "ads_h2": "広告 — Google AdSense",
@@ -14558,6 +14561,7 @@ export const CONTENT = {
         "靜態站無帳號系統。從不索取 STOVE／Steam 密碼。",
         "託管（Cloudflare Pages）可能依其政策處理 IP、UA 等標準日誌。",
         "我們使用 Google Analytics 4（GA4）做彙總流量統計（例如瀏覽頁面）。分析不會收集密碼。",
+        "我們也使用 pvuv.ai（https://www.pvuv.ai/）了解網站使用情形（例如造訪哪些頁面）。它可能收集瀏覽頁面等技術資料。我們不會出售您的個人資料。",
         "本站已啟用 Google AdSense（發布商 ca-pub-3175943774981621）。Google 及其合作夥伴可能使用 Cookie 等技術，根據先前的造訪記錄放送廣告。"
       ],
       "ads_h2": "廣告 — Google AdSense",
@@ -14585,6 +14589,7 @@ export const CONTENT = {
         "ไม่มีระบบบัญชีบนเว็บไซต์แบบสแตติกนี้ เราไม่เคยขอรหัสผ่าน STOVE หรือ Steam",
         "โฮสติ้ง (Cloudflare Pages) อาจประมวลผลบันทึกเซิร์ฟเวอร์มาตรฐาน (IP, user agent) ตามนโยบายของผู้ให้บริการโฮสติ้ง",
         "เราใช้ Google Analytics 4 (GA4) เพื่อวัดปริมาณการเข้าชมแบบภาพรวม (เช่น จำนวนการดูหน้า) เราไม่เก็บรหัสผ่านผ่านระบบวิเคราะห์",
+        "เราใช้ pvuv.ai (https://www.pvuv.ai/) เพื่อทำความเข้าใจการใช้งานเว็บไซต์ (เช่น หน้าที่เข้าชม) โดยอาจเก็บข้อมูลทางเทคนิค เช่น หน้าที่เปิดดู เราไม่ขายข้อมูลส่วนบุคคล",
         "เราเปิดใช้ Google AdSense (publisher ca-pub-3175943774981621) บนเว็บไซต์นี้ Google และพาร์ตเนอร์อาจใช้คุกกี้หรือเทคโนโลยีที่คล้ายกันเพื่อแสดงโฆษณาตามการเข้าชมก่อนหน้าของเว็บนี้และเว็บอื่น"
       ],
       "ads_h2": "โฆษณา — Google AdSense",
@@ -14612,6 +14617,7 @@ export const CONTENT = {
         "No hay sistema de cuentas en este sitio estático. Nunca pedimos contraseñas de STOVE ni de Steam.",
         "El alojamiento (Cloudflare Pages) puede procesar registros de servidor estándar (IP, agente de usuario) según la política del proveedor.",
         "Usamos Google Analytics 4 (GA4) para medir el tráfico de forma agregada (por ejemplo, páginas vistas). No recopilamos contraseñas mediante las analíticas.",
+        "También usamos pvuv.ai (https://www.pvuv.ai/) para entender el uso del sitio (por ejemplo, qué páginas se visitan). Puede recoger datos técnicos como las páginas vistas. No vendemos datos personales.",
         "Hemos activado Google AdSense (editor ca-pub-3175943774981621) en este sitio. Google y sus socios pueden usar cookies o tecnologías similares para mostrar anuncios basados en visitas anteriores a este y otros sitios."
       ],
       "ads_h2": "Publicidad — Google AdSense",
@@ -14639,6 +14645,7 @@ export const CONTENT = {
         "Não há sistema de contas neste site estático. Nunca pedimos senhas da STOVE ou da Steam.",
         "A hospedagem (Cloudflare Pages) pode processar logs padrão de servidor (IP, user agent) conforme a política do provedor.",
         "Usamos o Google Analytics 4 (GA4) para medir o tráfego de forma agregada (por exemplo, visualizações de página). Não coletamos senhas por meio das análises.",
+        "Também usamos o pvuv.ai (https://www.pvuv.ai/) para entender o uso do site (por exemplo, quais páginas são visitadas). Pode recolher dados técnicos, como páginas vistas. Não vendemos dados pessoais.",
         "Ativamos o Google AdSense (ID de publicador ca-pub-3175943774981621) neste site. O Google e seus parceiros podem usar cookies ou tecnologias semelhantes para exibir anúncios com base em visitas anteriores a este e a outros sites."
       ],
       "ads_h2": "Publicidade — Google AdSense",
@@ -14666,6 +14673,7 @@ export const CONTENT = {
         "Kein Account-System auf dieser statischen Seite. Wir fragen niemals nach STOVE- oder Steam-Passwörtern.",
         "Das Hosting (Cloudflare Pages) kann Standard-Serverlogs (IP, User-Agent) gemäß der Hosting-Richtlinie verarbeiten.",
         "Wir nutzen Google Analytics 4 (GA4) zur aggregierten Traffic-Messung (zum Beispiel Seitenaufrufe). Über die Analyse erheben wir keine Passwörter.",
+        "Wir nutzen außerdem pvuv.ai (https://www.pvuv.ai/), um die Nutzung der Website zu verstehen (z. B. aufgerufene Seiten). Dabei können technische Daten wie aufgerufene Seiten erfasst werden. Wir verkaufen keine personenbezogenen Daten.",
         "Wir haben Google AdSense (Publisher ca-pub-3175943774981621) auf dieser Seite aktiviert. Google und seine Partner können Cookies oder ähnliche Technologien verwenden, um Anzeigen basierend auf früheren Besuchen dieser und anderer Seiten auszuspielen."
       ],
       "ads_h2": "Werbung — Google AdSense",
@@ -14693,6 +14701,7 @@ export const CONTENT = {
         "Aucun système de compte sur ce site statique. Nous ne demandons jamais de mots de passe STOVE ou Steam.",
         "L'hébergement (Cloudflare Pages) peut traiter des journaux serveur standard (IP, user agent) selon la politique de l'hôte.",
         "Nous utilisons Google Analytics 4 (GA4) pour mesurer le trafic de façon agrégée (par exemple les pages vues). Nous ne collectons pas de mots de passe via les outils d'analyse.",
+        "Nous utilisons aussi pvuv.ai (https://www.pvuv.ai/) pour comprendre l'usage du site (par exemple les pages visitées). Des données techniques telles que les pages consultées peuvent être collectées. Nous ne vendons pas vos données personnelles.",
         "Nous avons activé Google AdSense (éditeur ca-pub-3175943774981621) sur ce site. Google et ses partenaires peuvent utiliser des cookies ou des technologies similaires pour diffuser des annonces en fonction de vos visites précédentes sur ce site et d'autres sites."
       ],
       "ads_h2": "Publicité — Google AdSense",
@@ -14720,6 +14729,7 @@ export const CONTENT = {
         "Brak systemu kont na tej statycznej stronie. Nigdy nie prosimy o hasła STOVE ani Steam.",
         "Hosting (Cloudflare Pages) może przetwarzać standardowe logi serwera (IP, user agent) zgodnie z polityką hosta.",
         "Używamy Google Analytics 4 (GA4) do zbiorczego pomiaru ruchu (np. odsłon). Nie zbieramy haseł przez analitykę.",
+        "Korzystamy także z pvuv.ai (https://www.pvuv.ai/), aby rozumieć, jak używana jest witryna (np. które strony są odwiedzane). Może zbierać dane techniczne, takie jak wyświetlone strony. Nie sprzedajemy danych osobowych.",
         "Włączyliśmy Google AdSense (wydawca ca-pub-3175943774981621) na tej stronie. Google i jego partnerzy mogą używać plików cookie lub podobnych technologii, aby wyświetlać reklamy na podstawie wcześniejszych odwiedzin tej i innych stron."
       ],
       "ads_h2": "Reklama — Google AdSense",

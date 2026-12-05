@@ -56,6 +56,13 @@ export default function RootLayout({
           src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-3175943774981621"
           crossOrigin="anonymous"
         />
+        {/* pvuv.ai site analytics; own site id, not Alovra/Outlap. */}
+        <script
+          defer
+          src="https://www.pvuv.ai/f.js"
+          data-site="ZMzBwALm"
+          data-api="https://in.pvuv.ai"
+        />
       </head>
       <body>
         {/* GA4: E7 Steam Guide property only (G-QY1D1CDXDZ). Not ArtCraft. */}
