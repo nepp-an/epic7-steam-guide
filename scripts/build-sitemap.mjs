@@ -68,6 +68,7 @@ function urlFor(locale, path) {
 /** Honest lastmod only for URLs actually changed (or the forgotten 12-01 E7WC results ship). */
 const TODAY = '2026-12-02';
 const EVERGREEN_CHANGED = '2026-12-05';
+const VISUAL_CHANGED = '2026-12-05';
 const E7WC_RESULTS_SHIP = '2026-12-01';
 const LASTMOD_OVERRIDES = {
   'https://epicsevensteam.com/updates/': TODAY,
@@ -86,6 +87,15 @@ for (const path of LEGAL_PATHS) {
     LASTMOD_OVERRIDES[`${ORIGIN}/${loc}${path}`] = LEGAL_CHANGED;
   }
 }
+
+LASTMOD_OVERRIDES[`${ORIGIN}/heroes/`] = VISUAL_CHANGED;
+LASTMOD_OVERRIDES[`${ORIGIN}/codes/`] = VISUAL_CHANGED;
+LASTMOD_OVERRIDES[`${ORIGIN}/damage-calculator/`] = VISUAL_CHANGED;
+LASTMOD_OVERRIDES[`${ORIGIN}/tier-list/`] = VISUAL_CHANGED;
+LASTMOD_OVERRIDES[`${ORIGIN}/foundry/server/`] = VISUAL_CHANGED;
+LASTMOD_OVERRIDES[`${ORIGIN}/foundry/reroll/`] = VISUAL_CHANGED;
+LASTMOD_OVERRIDES[`${ORIGIN}/foundry/best-starters/`] = VISUAL_CHANGED;
+LASTMOD_OVERRIDES[`${ORIGIN}/foundry/codes/`] = VISUAL_CHANGED;
 
 /** Locale Steam/transfer guides only (EN /steam-tier-list/ 301s to /tier-list/). */
 function steamTierUrl(locale) {
@@ -145,7 +155,7 @@ for (const [locale] of CASE_FILES_LOCALES) {
  * /tier-list/ is now an English-only mode-resource page. It must not claim the
  * nine locale /tier-list/ pages as translations.
  */
-pushUrl(`${ORIGIN}/tier-list/`, EVERGREEN_CHANGED, [
+pushUrl(`${ORIGIN}/tier-list/`, VISUAL_CHANGED, [
   ['en', `${ORIGIN}/tier-list/`],
   ['x-default', `${ORIGIN}/tier-list/`],
 ]);
@@ -226,7 +236,7 @@ const EVERGREEN_EN_PATHS = [
 ];
 for (const path of EVERGREEN_EN_PATHS) {
   const locUrl = `${ORIGIN}${path}`;
-  pushUrl(locUrl, EVERGREEN_CHANGED, [
+  pushUrl(locUrl, VISUAL_CHANGED, [
     ['en', locUrl],
     ['x-default', locUrl],
   ], '0.85');
@@ -237,7 +247,7 @@ for (const slug of [
   'brieg','falconer-kluri','seaside-bellona','vildred',
 ]) {
   const locUrl = `${ORIGIN}/heroes/${slug}/`;
-  pushUrl(locUrl, EVERGREEN_CHANGED, [
+  pushUrl(locUrl, VISUAL_CHANGED, [
     ['en', locUrl],
     ['x-default', locUrl],
   ], '0.8');

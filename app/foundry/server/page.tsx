@@ -4,6 +4,7 @@ import { ExternalLink } from '@/components/ExternalLink';
 import { IndepNotice } from '@/components/IndepNotice';
 import { JsonLd } from '@/components/JsonLd';
 import { PageShell } from '@/components/PageShell';
+import { FoundryVsTransferDiagram } from '@/components/pages/GuideDiagrams';
 import { BRAND, OFFICIAL, SITE_ORIGIN, absoluteUrl, pageMetadata } from '@/lib/site';
 
 const PATH = '/foundry/server/';
@@ -37,6 +38,7 @@ export default function Page() {
       />
       <h1>{H1}</h1>
       <IndepNotice locale="en" compact />
+      <FoundryVsTransferDiagram />
       <p className="last-verified">
         Official Foundry and Steam launch notices cited from STOVE / Steam;
         re-checked structure <time dateTime="2026-12-05">2026-12-05</time>{' '}

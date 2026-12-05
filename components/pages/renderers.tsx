@@ -7,6 +7,7 @@ import { isActiveEventsLocale } from '@/lib/i18n/activeEvents';
 import { TaskChecklist } from '@/components/TaskChecklist';
 import { GROWTH_COPY, isGrowthLocale } from '@/lib/i18n/growth';
 import { HERO_PAGES } from '@/lib/hero-directory';
+import { HeroDirectoryGrid } from '@/components/pages/HeroDirectoryGrid';
 import Link from 'next/link';
 import { AdBanner468 } from '@/components/AdBanner468';
 import { WebPageJsonLd } from '@/components/JsonLd';
@@ -2453,17 +2454,7 @@ export function HeroesView({ locale }: { locale: Locale }) {
             name-swap templates. Start here for search demand and Foundry
             relevance.
           </p>
-          <ul className="hero-directory-list">
-            {HERO_PAGES.map((h) => (
-              <li key={h.slug}>
-                <Link href={`/heroes/${h.slug}/`}>
-                  {h.name}
-                </Link>
-                {' — '}
-                {h.element} {h.role}
-              </li>
-            ))}
-          </ul>
+          <HeroDirectoryGrid />
         </section>
       ) : null}
       <p className="muted">

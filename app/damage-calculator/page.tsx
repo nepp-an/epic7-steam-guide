@@ -4,6 +4,7 @@ import { FaqJsonLd, JsonLd } from '@/components/JsonLd';
 import { IndepNotice } from '@/components/IndepNotice';
 import { PageShell } from '@/components/PageShell';
 import { DamageCalculatorTool } from '@/components/pages/DamageCalculatorTool';
+import { DamageFormulaDiagram } from '@/components/pages/GuideDiagrams';
 import { BRAND, SITE_ORIGIN, absoluteUrl, pageMetadata } from '@/lib/site';
 
 const PATH = '/damage-calculator/';
@@ -71,6 +72,7 @@ export default function Page() {
         advantage, and hit type. The result updates immediately. This is a
         teaching estimate, not a guaranteed in-game number.
       </p>
+      <DamageFormulaDiagram />
       <DamageCalculatorTool />
       <section id="how-it-works" aria-labelledby="how-h2">
         <h2 id="how-h2">How these parameters affect damage</h2>

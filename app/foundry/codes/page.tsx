@@ -4,6 +4,10 @@ import { ExternalLink } from '@/components/ExternalLink';
 import { IndepNotice } from '@/components/IndepNotice';
 import { JsonLd } from '@/components/JsonLd';
 import { PageShell } from '@/components/PageShell';
+import {
+  CelebrationVsCouponDiagram,
+  RedeemStepsDiagram,
+} from '@/components/pages/GuideDiagrams';
 import { BRAND, OFFICIAL, SITE_ORIGIN, absoluteUrl, pageMetadata } from '@/lib/site';
 
 const PATH = '/foundry/codes/';
@@ -37,6 +41,8 @@ export default function Page() {
       />
       <h1>{H1}</h1>
       <IndepNotice locale="en" compact />
+      <CelebrationVsCouponDiagram />
+      <RedeemStepsDiagram />
       <p className="quick-answer">
         <strong>TL;DR — </strong>
         Searches for “Foundry codes” almost always mean celebration rewards,

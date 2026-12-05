@@ -4,6 +4,7 @@ import { ExternalLink } from '@/components/ExternalLink';
 import { FaqJsonLd, JsonLd } from '@/components/JsonLd';
 import { IndepNotice } from '@/components/IndepNotice';
 import { PageShell } from '@/components/PageShell';
+import { RedeemStepsDiagram } from '@/components/pages/GuideDiagrams';
 import { BRAND, SITE_ORIGIN, absoluteUrl, pageMetadata } from '@/lib/site';
 
 const PATH = '/codes/';
@@ -76,6 +77,7 @@ export default function Page() {
         coupon entry:{' '}
         <ExternalLink href={COUPON}>epic7.onstove.com/en/coupon</ExternalLink>.
       </p>
+      <RedeemStepsDiagram />
       <p className="quick-answer">
         <strong>TL;DR — </strong>
         Paste codes on the official STOVE coupon page for the correct server and
@@ -105,7 +107,7 @@ export default function Page() {
             <tbody>
               <tr>
                 <td>
-                  <code>E7_12PSYKE10</code>
+                  <code className="coupon-code">E7_12PSYKE10</code>
                 </td>
                 <td>
                   12/2 (Wed) 10:30 – 2/11 (Thu) 02:59 UTC. That 2/11 (Thu) is{' '}

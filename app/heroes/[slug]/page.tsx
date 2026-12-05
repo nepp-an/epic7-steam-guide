@@ -9,6 +9,7 @@ import {
   HERO_PAGE_SLUGS,
   getHeroPage,
 } from '@/lib/hero-directory';
+import { HeroKitGlance } from '@/components/pages/HeroKitGlance';
 import { BRAND, SITE_ORIGIN, absoluteUrl, pageMetadata } from '@/lib/site';
 
 export function generateStaticParams() {
@@ -59,6 +60,7 @@ export default function HeroPage({ params }: { params: { slug: string } }) {
         }}
       />
       <h1>{hero.name}: skills, gear, and Foundry worth</h1>
+      <HeroKitGlance hero={hero} />
       <IndepNotice locale="en" compact />
       <p className="last-verified">
         Kit notes checked against Epic7DB{' '}

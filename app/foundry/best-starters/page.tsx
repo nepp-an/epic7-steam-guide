@@ -3,6 +3,7 @@ import Link from 'next/link';
 import { IndepNotice } from '@/components/IndepNotice';
 import { JsonLd } from '@/components/JsonLd';
 import { PageShell } from '@/components/PageShell';
+import { FoundryStartersDiagram } from '@/components/pages/GuideDiagrams';
 import { BRAND, SITE_ORIGIN, absoluteUrl, pageMetadata } from '@/lib/site';
 
 const PATH = '/foundry/best-starters/';
@@ -69,6 +70,7 @@ export default function Page() {
       />
       <h1>{H1}</h1>
       <IndepNotice locale="en" compact />
+      <FoundryStartersDiagram />
       <p className="quick-answer">
         <strong>TL;DR — </strong>
         This is a Foundry opening build-order page, not a second “Epic Seven tier

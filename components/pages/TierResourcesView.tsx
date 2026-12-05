@@ -37,6 +37,7 @@ import {
   RTA_STATS_SOURCE,
   RTA_STATS_TOP20,
 } from '@/lib/rta-stats';
+import { RtaPickBanChart } from '@/components/pages/RtaPickBanChart';
 import styles from './TierResourcesView.module.css';
 
 function PveTeamTable({ teams }: { teams: readonly TierPveTeam[] }) {
@@ -588,6 +589,7 @@ export function TierResourcesView() {
           table. Open the source for the remaining rows. Rates are not converted
           into SS/S/A bands here.
         </p>
+        <RtaPickBanChart />
         <div className={styles.tableScroll}>
           <table className={`data ${styles.dataTable}`}>
             <thead>

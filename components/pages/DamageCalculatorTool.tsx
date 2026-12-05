@@ -34,6 +34,25 @@ export function DamageCalculatorTool() {
     [attack, defense, skillPct, critDmgPct, element, hitType],
   );
 
+  const factors = [
+    { label: 'Pre-defense', value: result.preDefense, max: Math.max(result.preDefense, 1) },
+    {
+      label: 'After defense',
+      value: result.preDefense * result.defenseFactor,
+      max: Math.max(result.preDefense, 1),
+    },
+    {
+      label: 'After element',
+      value: result.preDefense * result.defenseFactor * result.elementFactor,
+      max: Math.max(result.preDefense, 1),
+    },
+    {
+      label: 'Final (hit type)',
+      value: result.finalDamage,
+      max: Math.max(result.preDefense * Math.max(result.hitFactor, 1), result.finalDamage, 1),
+    },
+  ];
+
   return (
     <div className="card" id="calculator">
       <div className="task-grid" style={{ gridTemplateColumns: 'repeat(auto-fit,minmax(12rem,1fr))' }}>
@@ -102,10 +121,27 @@ export function DamageCalculatorTool() {
           </select>
         </label>
       </div>
+
       <p className="quick-answer" style={{ marginTop: '1rem' }}>
         <strong>Estimated damage: </strong>
         <span data-testid="damage-result">{formatDamage(result.finalDamage)}</span>
       </p>
+
+      <div className="damage-live-bars" aria-label="Live damage breakdown graphic">
+        {factors.map((f) => {
+          const pct = Math.min(100, (f.value / f.max) * 100);
+          return (
+            <div className="damage-live-row" key={f.label}>
+              <span className="damage-live-label">{f.label}</span>
+              <span className="damage-live-track" aria-hidden="true">
+                <span className="damage-live-fill" style={{ width: `${pct}%` }} />
+              </span>
+              <span className="damage-live-value">{formatDamage(f.value)}</span>
+            </div>
+          );
+        })}
+      </div>
+
       <ul className="muted">
         <li>Pre-defense: {formatDamage(result.preDefense)}</li>
         <li>Defense factor 300/(300+DEF): {result.defenseFactor.toFixed(4)}</li>

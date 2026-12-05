@@ -4,6 +4,7 @@ import { ExternalLink } from '@/components/ExternalLink';
 import { IndepNotice } from '@/components/IndepNotice';
 import { JsonLd } from '@/components/JsonLd';
 import { PageShell } from '@/components/PageShell';
+import { FoundryRerollChecklistDiagram } from '@/components/pages/GuideDiagrams';
 import { BRAND, OFFICIAL, SITE_ORIGIN, absoluteUrl, pageMetadata } from '@/lib/site';
 
 const PATH = '/foundry/reroll/';
@@ -37,6 +38,7 @@ export default function Page() {
       />
       <h1>{H1}</h1>
       <IndepNotice locale="en" compact />
+      <FoundryRerollChecklistDiagram />
       <p className="quick-answer">
         <strong>TL;DR — </strong>
         Reroll only on a <em>new</em> Foundry Heir you are willing to discard.
