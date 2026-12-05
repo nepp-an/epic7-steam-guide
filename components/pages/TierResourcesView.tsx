@@ -126,13 +126,13 @@ function GwStatTable({
 export function TierResourcesView() {
   return (
     <PageShell locale="en" path="/tier-list/" languages={['en']}>
-      <h1>Epic Seven tier lists by game mode: sources and limits</h1>
+      <h1>Epic Seven tier list by mode: PvE, RTA, Guild War &amp; Foundry starters</h1>
       <IndepNotice locale="en" compact />
       <p className="quick-answer"><strong>Choose the content you need:</strong> PvE clear-team examples, Guild War references, or RTA data. These are dated community samples, not our own all-hero ranking or a Foundry-only measurement.</p>
       <p className="muted">To compare rolled stats on a piece, use the <Link href="/gear-score-calculator/">Epic Seven gear score calculator</Link>.</p>
       <p className="muted">For sourced starter and hunt character notes, see the <Link href="/hero-builds/">Epic Seven hero builds</Link> library.</p>
       <p className="muted">To match a roster against these dated sample teams, use the <Link href="/team-builder/">Epic Seven team builder</Link>.</p>
-      <nav className="anchor-nav" aria-label="Choose mode"><a href="#pve">PvE clear teams</a><a href="#guild-war">Guild War</a><a href="#world-arena">RTA / World Arena</a><a href="/steam-tier-list/">New Steam account: build order</a></nav>
+      <nav className="anchor-nav" aria-label="Choose mode"><a href="#pve">PvE clear teams</a><a href="#guild-war">Guild War</a><a href="#world-arena">RTA / World Arena</a><a href="/foundry/best-starters/">Foundry opening starters</a></nav>
       <section id="quick-teams" aria-labelledby="quick-teams-title"><h2 id="quick-teams-title">Four PvE samples: find your next reference</h2>
        <p className="muted">Existing Hideout community snapshots, read 13 Nov 2026. The first team shown is an observed sample leader, not a guaranteed team or a new-account build order. Hunt / Expedition window: 29 Oct–4 Nov 2026; Abyss 91: 7 Aug–4 Nov 2026. Shares are not success rates.</p>
        <div className="task-grid">{[
@@ -160,9 +160,8 @@ export function TierResourcesView() {
       <p>
         A tier list is only useful after you know which question it answers.
         Most public lists rank a full roster for a specific patch; this site’s
-        Steam pages answer a narrower question about build order on a
-        Steam/transfer account. Those are different jobs, so they now live on
-        different pages instead of pretending to be one ranking.
+        Steam/transfer build-order notes now live under Foundry opening starters
+        so this URL is not competing with a second “tier list” page.
       </p>
 
       <section id="pve">
@@ -388,7 +387,7 @@ export function TierResourcesView() {
           <strong>Role coverage, not a ranking:</strong> cover a tank, a
           cleanse/revive support, and a damage dealer usable on both offense and
           defense. Build order stays on{' '}
-          <Link href="/steam-tier-list/#guild-war">
+          <Link href="/foundry/#guild-war">
             the Steam build-priorities page
           </Link>
           . The four World Arena SS names below are <strong>not</strong> a Guild
@@ -864,7 +863,7 @@ export function TierResourcesView() {
           mode sources above for current placement.
         </p>
         <p>
-          <Link href="/steam-tier-list/">
+          <Link href="/foundry/best-starters/">
             <strong>
               Steam/transfer build priorities — PvE, Guild War &amp; World
               Arena (not a full ranking)

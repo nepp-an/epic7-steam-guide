@@ -20,6 +20,16 @@ export function SiteFooter({ locale = 'en' }: { locale?: Locale }) {
         {locale === 'en' ? (
           <>
             {' · '}
+            <Link href="/heroes/">Heroes</Link>
+            {' · '}
+            <Link href="/codes/">Codes</Link>
+            {' · '}
+            <Link href="/damage-calculator/">Damage calculator</Link>
+            {' · '}
+            <Link href="/tier-list/">Tier list</Link>
+            {' · '}
+            <Link href="/foundry/server/">Foundry server</Link>
+            {' · '}
             <Link href="/gear-score-calculator/">Gear score calculator</Link>
             {' · '}
             <Link href="/hero-builds/">Hero builds</Link>

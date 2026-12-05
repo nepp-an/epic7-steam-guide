@@ -3,9 +3,9 @@ import { TierResourcesView } from '@/components/pages/TierResourcesView';
 import { pageMetadata } from '@/lib/site';
 
 export const metadata: Metadata = pageMetadata({
-  title: 'Epic Seven Tier List Resources — PvE, RTA & Guild War',
+  title: 'Epic Seven Tier List — PvE, RTA, Guild War & Foundry Starters',
   description:
-    'Compare Epic Seven tier-list sources by mode: PvE, RTA and Guild War, with source dates, methods, limits and direct links. This page does not invent letter grades, and the Guild War full board is not verified.',
+    'Epic Seven tier list resources by mode: dated PvE clear samples, Guild War references, RTA data, and Foundry starter priorities. Sourced community samples with limits — not invented letter grades.',
   path: '/tier-list/',
   locale: 'en',
   absoluteTitle: true,

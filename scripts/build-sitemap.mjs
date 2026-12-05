@@ -67,6 +67,7 @@ function urlFor(locale, path) {
 
 /** Honest lastmod only for URLs actually changed (or the forgotten 12-01 E7WC results ship). */
 const TODAY = '2026-12-02';
+const EVERGREEN_CHANGED = '2026-12-05';
 const E7WC_RESULTS_SHIP = '2026-12-01';
 const LASTMOD_OVERRIDES = {
   'https://epicsevensteam.com/updates/': TODAY,
@@ -86,9 +87,10 @@ for (const path of LEGAL_PATHS) {
   }
 }
 
-/** English Steam page ↔ the nine old locale Steam guides (not the resource page). */
+/** Locale Steam/transfer guides only (EN /steam-tier-list/ 301s to /tier-list/). */
 function steamTierUrl(locale) {
-  return locale === 'en' ? '/steam-tier-list/' : `/${locale}/tier-list/`;
+  if (locale === 'en') return null;
+  return `/${locale}/tier-list/`;
 }
 
 const lines = [
@@ -143,27 +145,27 @@ for (const [locale] of CASE_FILES_LOCALES) {
  * /tier-list/ is now an English-only mode-resource page. It must not claim the
  * nine locale /tier-list/ pages as translations.
  */
-pushUrl(`${ORIGIN}/tier-list/`, GROWTH_CHANGED, [
+pushUrl(`${ORIGIN}/tier-list/`, EVERGREEN_CHANGED, [
   ['en', `${ORIGIN}/tier-list/`],
   ['x-default', `${ORIGIN}/tier-list/`],
 ]);
 
 /*
- * The English /steam-tier-list/ page and the nine locale /[locale]/tier-list/
- * Steam guides are one reciprocal hreflang group. Each locale keeps its own
- * self-canonical URL; English points at the new Steam page.
+ * Locale /[locale]/tier-list/ Steam guides are a locale-only hreflang group.
+ * English /steam-tier-list/ is omitted (301 → /tier-list/).
  */
-const steamAlternates = LOCALES.map(([locale, hreflang]) => [
+const steamLocales = LOCALES.filter(([locale]) => locale !== 'en');
+const steamAlternates = steamLocales.map(([locale, hreflang]) => [
   hreflang,
   `${ORIGIN}${steamTierUrl(locale)}`,
 ]);
-steamAlternates.push(['x-default', `${ORIGIN}/steam-tier-list/`]);
-for (const [locale] of LOCALES) {
+steamAlternates.push(['x-default', `${ORIGIN}/ko/tier-list/`]);
+for (const [locale] of steamLocales) {
   pushUrl(
     `${ORIGIN}${steamTierUrl(locale)}`,
     TIER_CHANGED,
     steamAlternates,
-    locale === 'en' ? '0.9' : '0.8',
+    '0.8',
   );
 }
 
@@ -208,6 +210,34 @@ const NEW_EN_PAGES_CHANGED = '2026-11-26';
 for (const path of ['/steam-beginner/', '/steam-vs-mobile/', '/summon-calculator/', '/already-registered/', '/wrong-bind/', '/transfer-vs-foundry/', '/epic-road/', '/e7wc-2026-grand-final/', '/call-of-chaos/']) {
   const locUrl = `${ORIGIN}${path}`;
   pushUrl(locUrl, LASTMOD_OVERRIDES[locUrl] || NEW_EN_PAGES_CHANGED, [
+    ['en', locUrl],
+    ['x-default', locUrl],
+  ], '0.8');
+}
+
+
+const EVERGREEN_EN_PATHS = [
+  '/codes/',
+  '/damage-calculator/',
+  '/foundry/server/',
+  '/foundry/reroll/',
+  '/foundry/best-starters/',
+  '/foundry/codes/',
+];
+for (const path of EVERGREEN_EN_PATHS) {
+  const locUrl = `${ORIGIN}${path}`;
+  pushUrl(locUrl, EVERGREEN_CHANGED, [
+    ['en', locUrl],
+    ['x-default', locUrl],
+  ], '0.85');
+}
+for (const slug of [
+  'notos','setsuka','tenebria','luna','kayron','sigret','furious',
+  'angelic-montmorancy','arbiter-vildred','specter-tenebria','tamarinne',
+  'brieg','falconer-kluri','seaside-bellona','vildred',
+]) {
+  const locUrl = `${ORIGIN}/heroes/${slug}/`;
+  pushUrl(locUrl, EVERGREEN_CHANGED, [
     ['en', locUrl],
     ['x-default', locUrl],
   ], '0.8');

@@ -2936,33 +2936,15 @@
   </url>
   <url>
     <loc>https://epicsevensteam.com/tier-list/</loc>
-    <lastmod>2026-11-23</lastmod>
+    <lastmod>2026-12-05</lastmod>
     <xhtml:link rel="alternate" hreflang="en" href="https://epicsevensteam.com/tier-list/" />
     <xhtml:link rel="alternate" hreflang="x-default" href="https://epicsevensteam.com/tier-list/" />
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://epicsevensteam.com/steam-tier-list/</loc>
-    <lastmod>2026-11-10</lastmod>
-    <xhtml:link rel="alternate" hreflang="en" href="https://epicsevensteam.com/steam-tier-list/" />
-    <xhtml:link rel="alternate" hreflang="ko" href="https://epicsevensteam.com/ko/tier-list/" />
-    <xhtml:link rel="alternate" hreflang="ja" href="https://epicsevensteam.com/ja/tier-list/" />
-    <xhtml:link rel="alternate" hreflang="zh-Hant" href="https://epicsevensteam.com/zh-tw/tier-list/" />
-    <xhtml:link rel="alternate" hreflang="th" href="https://epicsevensteam.com/th/tier-list/" />
-    <xhtml:link rel="alternate" hreflang="es" href="https://epicsevensteam.com/es/tier-list/" />
-    <xhtml:link rel="alternate" hreflang="pt" href="https://epicsevensteam.com/pt/tier-list/" />
-    <xhtml:link rel="alternate" hreflang="de" href="https://epicsevensteam.com/de/tier-list/" />
-    <xhtml:link rel="alternate" hreflang="fr" href="https://epicsevensteam.com/fr/tier-list/" />
-    <xhtml:link rel="alternate" hreflang="pl" href="https://epicsevensteam.com/pl/tier-list/" />
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://epicsevensteam.com/steam-tier-list/" />
-    <changefreq>weekly</changefreq>
-    <priority>0.9</priority>
-  </url>
-  <url>
     <loc>https://epicsevensteam.com/ko/tier-list/</loc>
     <lastmod>2026-11-10</lastmod>
-    <xhtml:link rel="alternate" hreflang="en" href="https://epicsevensteam.com/steam-tier-list/" />
     <xhtml:link rel="alternate" hreflang="ko" href="https://epicsevensteam.com/ko/tier-list/" />
     <xhtml:link rel="alternate" hreflang="ja" href="https://epicsevensteam.com/ja/tier-list/" />
     <xhtml:link rel="alternate" hreflang="zh-Hant" href="https://epicsevensteam.com/zh-tw/tier-list/" />
@@ -2972,14 +2954,13 @@
     <xhtml:link rel="alternate" hreflang="de" href="https://epicsevensteam.com/de/tier-list/" />
     <xhtml:link rel="alternate" hreflang="fr" href="https://epicsevensteam.com/fr/tier-list/" />
     <xhtml:link rel="alternate" hreflang="pl" href="https://epicsevensteam.com/pl/tier-list/" />
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://epicsevensteam.com/steam-tier-list/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://epicsevensteam.com/ko/tier-list/" />
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
     <loc>https://epicsevensteam.com/ja/tier-list/</loc>
     <lastmod>2026-11-10</lastmod>
-    <xhtml:link rel="alternate" hreflang="en" href="https://epicsevensteam.com/steam-tier-list/" />
     <xhtml:link rel="alternate" hreflang="ko" href="https://epicsevensteam.com/ko/tier-list/" />
     <xhtml:link rel="alternate" hreflang="ja" href="https://epicsevensteam.com/ja/tier-list/" />
     <xhtml:link rel="alternate" hreflang="zh-Hant" href="https://epicsevensteam.com/zh-tw/tier-list/" />
@@ -2989,14 +2970,13 @@
     <xhtml:link rel="alternate" hreflang="de" href="https://epicsevensteam.com/de/tier-list/" />
     <xhtml:link rel="alternate" hreflang="fr" href="https://epicsevensteam.com/fr/tier-list/" />
     <xhtml:link rel="alternate" hreflang="pl" href="https://epicsevensteam.com/pl/tier-list/" />
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://epicsevensteam.com/steam-tier-list/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://epicsevensteam.com/ko/tier-list/" />
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
     <loc>https://epicsevensteam.com/zh-tw/tier-list/</loc>
     <lastmod>2026-11-10</lastmod>
-    <xhtml:link rel="alternate" hreflang="en" href="https://epicsevensteam.com/steam-tier-list/" />
     <xhtml:link rel="alternate" hreflang="ko" href="https://epicsevensteam.com/ko/tier-list/" />
     <xhtml:link rel="alternate" hreflang="ja" href="https://epicsevensteam.com/ja/tier-list/" />
     <xhtml:link rel="alternate" hreflang="zh-Hant" href="https://epicsevensteam.com/zh-tw/tier-list/" />
@@ -3006,14 +2986,13 @@
     <xhtml:link rel="alternate" hreflang="de" href="https://epicsevensteam.com/de/tier-list/" />
     <xhtml:link rel="alternate" hreflang="fr" href="https://epicsevensteam.com/fr/tier-list/" />
     <xhtml:link rel="alternate" hreflang="pl" href="https://epicsevensteam.com/pl/tier-list/" />
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://epicsevensteam.com/steam-tier-list/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://epicsevensteam.com/ko/tier-list/" />
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
     <loc>https://epicsevensteam.com/th/tier-list/</loc>
     <lastmod>2026-11-10</lastmod>
-    <xhtml:link rel="alternate" hreflang="en" href="https://epicsevensteam.com/steam-tier-list/" />
     <xhtml:link rel="alternate" hreflang="ko" href="https://epicsevensteam.com/ko/tier-list/" />
     <xhtml:link rel="alternate" hreflang="ja" href="https://epicsevensteam.com/ja/tier-list/" />
     <xhtml:link rel="alternate" hreflang="zh-Hant" href="https://epicsevensteam.com/zh-tw/tier-list/" />
@@ -3023,14 +3002,13 @@
     <xhtml:link rel="alternate" hreflang="de" href="https://epicsevensteam.com/de/tier-list/" />
     <xhtml:link rel="alternate" hreflang="fr" href="https://epicsevensteam.com/fr/tier-list/" />
     <xhtml:link rel="alternate" hreflang="pl" href="https://epicsevensteam.com/pl/tier-list/" />
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://epicsevensteam.com/steam-tier-list/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://epicsevensteam.com/ko/tier-list/" />
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
     <loc>https://epicsevensteam.com/es/tier-list/</loc>
     <lastmod>2026-11-10</lastmod>
-    <xhtml:link rel="alternate" hreflang="en" href="https://epicsevensteam.com/steam-tier-list/" />
     <xhtml:link rel="alternate" hreflang="ko" href="https://epicsevensteam.com/ko/tier-list/" />
     <xhtml:link rel="alternate" hreflang="ja" href="https://epicsevensteam.com/ja/tier-list/" />
     <xhtml:link rel="alternate" hreflang="zh-Hant" href="https://epicsevensteam.com/zh-tw/tier-list/" />
@@ -3040,14 +3018,13 @@
     <xhtml:link rel="alternate" hreflang="de" href="https://epicsevensteam.com/de/tier-list/" />
     <xhtml:link rel="alternate" hreflang="fr" href="https://epicsevensteam.com/fr/tier-list/" />
     <xhtml:link rel="alternate" hreflang="pl" href="https://epicsevensteam.com/pl/tier-list/" />
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://epicsevensteam.com/steam-tier-list/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://epicsevensteam.com/ko/tier-list/" />
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
     <loc>https://epicsevensteam.com/pt/tier-list/</loc>
     <lastmod>2026-11-10</lastmod>
-    <xhtml:link rel="alternate" hreflang="en" href="https://epicsevensteam.com/steam-tier-list/" />
     <xhtml:link rel="alternate" hreflang="ko" href="https://epicsevensteam.com/ko/tier-list/" />
     <xhtml:link rel="alternate" hreflang="ja" href="https://epicsevensteam.com/ja/tier-list/" />
     <xhtml:link rel="alternate" hreflang="zh-Hant" href="https://epicsevensteam.com/zh-tw/tier-list/" />
@@ -3057,14 +3034,13 @@
     <xhtml:link rel="alternate" hreflang="de" href="https://epicsevensteam.com/de/tier-list/" />
     <xhtml:link rel="alternate" hreflang="fr" href="https://epicsevensteam.com/fr/tier-list/" />
     <xhtml:link rel="alternate" hreflang="pl" href="https://epicsevensteam.com/pl/tier-list/" />
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://epicsevensteam.com/steam-tier-list/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://epicsevensteam.com/ko/tier-list/" />
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
     <loc>https://epicsevensteam.com/de/tier-list/</loc>
     <lastmod>2026-11-10</lastmod>
-    <xhtml:link rel="alternate" hreflang="en" href="https://epicsevensteam.com/steam-tier-list/" />
     <xhtml:link rel="alternate" hreflang="ko" href="https://epicsevensteam.com/ko/tier-list/" />
     <xhtml:link rel="alternate" hreflang="ja" href="https://epicsevensteam.com/ja/tier-list/" />
     <xhtml:link rel="alternate" hreflang="zh-Hant" href="https://epicsevensteam.com/zh-tw/tier-list/" />
@@ -3074,14 +3050,13 @@
     <xhtml:link rel="alternate" hreflang="de" href="https://epicsevensteam.com/de/tier-list/" />
     <xhtml:link rel="alternate" hreflang="fr" href="https://epicsevensteam.com/fr/tier-list/" />
     <xhtml:link rel="alternate" hreflang="pl" href="https://epicsevensteam.com/pl/tier-list/" />
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://epicsevensteam.com/steam-tier-list/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://epicsevensteam.com/ko/tier-list/" />
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
     <loc>https://epicsevensteam.com/fr/tier-list/</loc>
     <lastmod>2026-11-10</lastmod>
-    <xhtml:link rel="alternate" hreflang="en" href="https://epicsevensteam.com/steam-tier-list/" />
     <xhtml:link rel="alternate" hreflang="ko" href="https://epicsevensteam.com/ko/tier-list/" />
     <xhtml:link rel="alternate" hreflang="ja" href="https://epicsevensteam.com/ja/tier-list/" />
     <xhtml:link rel="alternate" hreflang="zh-Hant" href="https://epicsevensteam.com/zh-tw/tier-list/" />
@@ -3091,14 +3066,13 @@
     <xhtml:link rel="alternate" hreflang="de" href="https://epicsevensteam.com/de/tier-list/" />
     <xhtml:link rel="alternate" hreflang="fr" href="https://epicsevensteam.com/fr/tier-list/" />
     <xhtml:link rel="alternate" hreflang="pl" href="https://epicsevensteam.com/pl/tier-list/" />
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://epicsevensteam.com/steam-tier-list/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://epicsevensteam.com/ko/tier-list/" />
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
     <loc>https://epicsevensteam.com/pl/tier-list/</loc>
     <lastmod>2026-11-10</lastmod>
-    <xhtml:link rel="alternate" hreflang="en" href="https://epicsevensteam.com/steam-tier-list/" />
     <xhtml:link rel="alternate" hreflang="ko" href="https://epicsevensteam.com/ko/tier-list/" />
     <xhtml:link rel="alternate" hreflang="ja" href="https://epicsevensteam.com/ja/tier-list/" />
     <xhtml:link rel="alternate" hreflang="zh-Hant" href="https://epicsevensteam.com/zh-tw/tier-list/" />
@@ -3108,7 +3082,7 @@
     <xhtml:link rel="alternate" hreflang="de" href="https://epicsevensteam.com/de/tier-list/" />
     <xhtml:link rel="alternate" hreflang="fr" href="https://epicsevensteam.com/fr/tier-list/" />
     <xhtml:link rel="alternate" hreflang="pl" href="https://epicsevensteam.com/pl/tier-list/" />
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://epicsevensteam.com/steam-tier-list/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://epicsevensteam.com/ko/tier-list/" />
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
   </url>
@@ -3205,6 +3179,174 @@
     <lastmod>2026-11-26</lastmod>
     <xhtml:link rel="alternate" hreflang="en" href="https://epicsevensteam.com/call-of-chaos/" />
     <xhtml:link rel="alternate" hreflang="x-default" href="https://epicsevensteam.com/call-of-chaos/" />
+    <changefreq>weekly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://epicsevensteam.com/codes/</loc>
+    <lastmod>2026-12-05</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://epicsevensteam.com/codes/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://epicsevensteam.com/codes/" />
+    <changefreq>weekly</changefreq>
+    <priority>0.85</priority>
+  </url>
+  <url>
+    <loc>https://epicsevensteam.com/damage-calculator/</loc>
+    <lastmod>2026-12-05</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://epicsevensteam.com/damage-calculator/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://epicsevensteam.com/damage-calculator/" />
+    <changefreq>weekly</changefreq>
+    <priority>0.85</priority>
+  </url>
+  <url>
+    <loc>https://epicsevensteam.com/foundry/server/</loc>
+    <lastmod>2026-12-05</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://epicsevensteam.com/foundry/server/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://epicsevensteam.com/foundry/server/" />
+    <changefreq>weekly</changefreq>
+    <priority>0.85</priority>
+  </url>
+  <url>
+    <loc>https://epicsevensteam.com/foundry/reroll/</loc>
+    <lastmod>2026-12-05</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://epicsevensteam.com/foundry/reroll/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://epicsevensteam.com/foundry/reroll/" />
+    <changefreq>weekly</changefreq>
+    <priority>0.85</priority>
+  </url>
+  <url>
+    <loc>https://epicsevensteam.com/foundry/best-starters/</loc>
+    <lastmod>2026-12-05</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://epicsevensteam.com/foundry/best-starters/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://epicsevensteam.com/foundry/best-starters/" />
+    <changefreq>weekly</changefreq>
+    <priority>0.85</priority>
+  </url>
+  <url>
+    <loc>https://epicsevensteam.com/foundry/codes/</loc>
+    <lastmod>2026-12-05</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://epicsevensteam.com/foundry/codes/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://epicsevensteam.com/foundry/codes/" />
+    <changefreq>weekly</changefreq>
+    <priority>0.85</priority>
+  </url>
+  <url>
+    <loc>https://epicsevensteam.com/heroes/notos/</loc>
+    <lastmod>2026-12-05</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://epicsevensteam.com/heroes/notos/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://epicsevensteam.com/heroes/notos/" />
+    <changefreq>weekly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://epicsevensteam.com/heroes/setsuka/</loc>
+    <lastmod>2026-12-05</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://epicsevensteam.com/heroes/setsuka/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://epicsevensteam.com/heroes/setsuka/" />
+    <changefreq>weekly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://epicsevensteam.com/heroes/tenebria/</loc>
+    <lastmod>2026-12-05</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://epicsevensteam.com/heroes/tenebria/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://epicsevensteam.com/heroes/tenebria/" />
+    <changefreq>weekly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://epicsevensteam.com/heroes/luna/</loc>
+    <lastmod>2026-12-05</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://epicsevensteam.com/heroes/luna/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://epicsevensteam.com/heroes/luna/" />
+    <changefreq>weekly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://epicsevensteam.com/heroes/kayron/</loc>
+    <lastmod>2026-12-05</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://epicsevensteam.com/heroes/kayron/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://epicsevensteam.com/heroes/kayron/" />
+    <changefreq>weekly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://epicsevensteam.com/heroes/sigret/</loc>
+    <lastmod>2026-12-05</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://epicsevensteam.com/heroes/sigret/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://epicsevensteam.com/heroes/sigret/" />
+    <changefreq>weekly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://epicsevensteam.com/heroes/furious/</loc>
+    <lastmod>2026-12-05</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://epicsevensteam.com/heroes/furious/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://epicsevensteam.com/heroes/furious/" />
+    <changefreq>weekly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://epicsevensteam.com/heroes/angelic-montmorancy/</loc>
+    <lastmod>2026-12-05</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://epicsevensteam.com/heroes/angelic-montmorancy/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://epicsevensteam.com/heroes/angelic-montmorancy/" />
+    <changefreq>weekly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://epicsevensteam.com/heroes/arbiter-vildred/</loc>
+    <lastmod>2026-12-05</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://epicsevensteam.com/heroes/arbiter-vildred/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://epicsevensteam.com/heroes/arbiter-vildred/" />
+    <changefreq>weekly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://epicsevensteam.com/heroes/specter-tenebria/</loc>
+    <lastmod>2026-12-05</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://epicsevensteam.com/heroes/specter-tenebria/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://epicsevensteam.com/heroes/specter-tenebria/" />
+    <changefreq>weekly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://epicsevensteam.com/heroes/tamarinne/</loc>
+    <lastmod>2026-12-05</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://epicsevensteam.com/heroes/tamarinne/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://epicsevensteam.com/heroes/tamarinne/" />
+    <changefreq>weekly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://epicsevensteam.com/heroes/brieg/</loc>
+    <lastmod>2026-12-05</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://epicsevensteam.com/heroes/brieg/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://epicsevensteam.com/heroes/brieg/" />
+    <changefreq>weekly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://epicsevensteam.com/heroes/falconer-kluri/</loc>
+    <lastmod>2026-12-05</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://epicsevensteam.com/heroes/falconer-kluri/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://epicsevensteam.com/heroes/falconer-kluri/" />
+    <changefreq>weekly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://epicsevensteam.com/heroes/seaside-bellona/</loc>
+    <lastmod>2026-12-05</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://epicsevensteam.com/heroes/seaside-bellona/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://epicsevensteam.com/heroes/seaside-bellona/" />
+    <changefreq>weekly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://epicsevensteam.com/heroes/vildred/</loc>
+    <lastmod>2026-12-05</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://epicsevensteam.com/heroes/vildred/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://epicsevensteam.com/heroes/vildred/" />
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
   </url>

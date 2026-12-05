@@ -154,7 +154,7 @@ export default function Page() {
           <li>
             This site’s <a href="/hero-builds/">hero builds</a>,{' '}
             <a href="/heroes/">heroes</a>, and{' '}
-            <a href="/steam-tier-list/">Steam build-priority</a> pages, re-read
+            <a href="/foundry/best-starters/">Foundry opening starters</a> pages, re-read
             26 November 2026, for the 20 library heroes and their unofficial
             role notes only.
           </li>

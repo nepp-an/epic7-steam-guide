@@ -7,8 +7,8 @@ import { SiteFig } from '@/components/SiteFig';
 import { BRAND, OFFICIAL, SITE_ORIGIN, absoluteUrl, pageMetadata } from '@/lib/site';
 
 const PATH = '/wrong-bind/';
-const TITLE = 'Epic Seven Steam Wrong Bind: Empty Account, Progress Missing';
-const H1 = 'Steam opened a new account — recover your STOVE progress';
+const TITLE = 'Epic Seven Steam Wrong Bind — Empty Account, Progress Missing';
+const H1 = 'Steam opened a new empty account — how do I recover progress?';
 const DESCRIPTION =
   'If Steam opened a new empty account, official FAQ question 3 describes a Convert path back to your original email or SNS login. This unofficial page restates that sequence and the official temporary-account notes.';
 

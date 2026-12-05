@@ -12,3 +12,7 @@
 # Transfer alias: GSC/bookmarks /transfer/ → /steam-transfer/
 /transfer/ /steam-transfer/ 301
 /transfer /steam-transfer/ 301
+
+# Tier-list consolidation: EN /steam-tier-list/ → canonical /tier-list/
+/steam-tier-list/ /tier-list/ 301
+/steam-tier-list /tier-list/ 301

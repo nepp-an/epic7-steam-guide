@@ -7,8 +7,8 @@ import { SiteFig } from '@/components/SiteFig';
 import { BRAND, OFFICIAL, SITE_ORIGIN, absoluteUrl, pageMetadata } from '@/lib/site';
 
 const PATH = '/transfer-vs-foundry/';
-const TITLE = 'Epic Seven Steam Transfer vs Foundry Server';
-const H1 = 'Transferring your login is not moving to Foundry';
+const TITLE = 'Epic Seven Transfer vs Foundry — Same Login, Different Server?';
+const H1 = 'Is Steam transfer the same as moving to the Foundry server?';
 const DESCRIPTION =
   'Epic Seven Steam transfer vs Foundry: converting your login keeps legacy progress — it is not a Foundry server move. Official FAQ: after Steam you can still enter new and existing worlds. Foundry is a separate opt-in server.';
 

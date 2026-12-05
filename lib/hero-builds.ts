@@ -77,7 +77,7 @@ export type HeroBuild = {
 export const HIDEOUT_HUNTS = 'https://www.hideoutgacha.com/games/epic-seven/hunts';
 export const HIDEOUT_EXPEDITION = 'https://www.hideoutgacha.com/games/epic-seven/expedition';
 export const SITE_HEROES = '/heroes/';
-export const SITE_STEAM_TIER = '/steam-tier-list/';
+export const SITE_STEAM_TIER = '/foundry/best-starters/';
 export const SITE_TIER = '/tier-list/';
 
 const ON_SITE_2026_11_26: HeroSourceRef[] = [
@@ -149,7 +149,7 @@ export const LIBRARY_HERO_BUILDS: readonly HeroBuild[] = [
       'Free combat-readiness pusher. A budget World Arena opener until you own a premium speed unit. Unofficial on-site summary.',
     statPriority: {
       text: 'The Steam 14-day plan says to put your best speed gear on the opener. That is a general account plan, not a numeric speed floor for Judith.',
-      source: '/steam-tier-list/',
+      source: '/foundry/best-starters/',
     },
     hideout: [],
     sources: ON_SITE_2026_11_26,

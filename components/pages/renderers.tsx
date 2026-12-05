@@ -6,6 +6,7 @@ import { ClaimWindows } from '@/components/pages/ClaimWindows';
 import { isActiveEventsLocale } from '@/lib/i18n/activeEvents';
 import { TaskChecklist } from '@/components/TaskChecklist';
 import { GROWTH_COPY, isGrowthLocale } from '@/lib/i18n/growth';
+import { HERO_PAGES } from '@/lib/hero-directory';
 import Link from 'next/link';
 import { AdBanner468 } from '@/components/AdBanner468';
 import { WebPageJsonLd } from '@/components/JsonLd';
@@ -1567,6 +1568,18 @@ export function FoundryView({ locale }: { locale: Locale }) {
         <RichInline locale={locale} marked={c.answer} />
       </p>
       {isGrowthLocale(locale) && <FoundryActionRoutes locale={locale} />}
+      {locale === 'en' ? (
+        <p className="muted">
+          Long-tail Foundry guides:{' '}
+          <Link href="/foundry/server/">server overview</Link>
+          {' · '}
+          <Link href="/foundry/reroll/">reroll</Link>
+          {' · '}
+          <Link href="/foundry/best-starters/">best starters</Link>
+          {' · '}
+          <Link href="/foundry/codes/">codes vs rewards</Link>
+        </p>
+      ) : null}
       <AdBanner468 />
       {isGrowthLocale(locale) && <p><a href="#calendar">{GROWTH_COPY[locale].full}</a></p>}
       <nav className="anchor-nav" aria-label={c.guide_h2}>
@@ -2432,6 +2445,27 @@ export function HeroesView({ locale }: { locale: Locale }) {
       <IndepNotice locale={locale} compact />
       <QuickAnswer text={c.answer} locale={locale} />
       <LastVerified copy={HEROES_VERIFIED[locale]} />
+      {locale === 'en' ? (
+        <section id="character-directory" aria-labelledby="character-directory-h2">
+          <h2 id="character-directory-h2">Character directory (15 guides)</h2>
+          <p>
+            Individual pages covering skills, gear, and Foundry worth — not
+            name-swap templates. Start here for search demand and Foundry
+            relevance.
+          </p>
+          <ul className="hero-directory-list">
+            {HERO_PAGES.map((h) => (
+              <li key={h.slug}>
+                <Link href={`/heroes/${h.slug}/`}>
+                  {h.name}
+                </Link>
+                {' — '}
+                {h.element} {h.role}
+              </li>
+            ))}
+          </ul>
+        </section>
+      ) : null}
       <p className="muted">
         <L locale={locale} href="/tier-list/">
           {TIER_LINK_LABEL[locale]}

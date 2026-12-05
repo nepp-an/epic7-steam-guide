@@ -42,7 +42,92 @@ export function GrowthHomePaths({ locale }: { locale: GrowthLocale }) {
           </ul>
         </div>
       ) : null}
+      {locale === 'en' ? <EnglishGuideGroups /> : null}
     </section>
+  );
+}
+
+
+const EN_GROUPS = [
+  {
+    id: 'transfer-steam',
+    title: 'Transfer & Steam',
+    links: [
+      ['/steam-transfer/', 'STOVE ↔ Steam transfer'],
+      ['/transfer-vs-foundry/', 'Transfer vs Foundry'],
+      ['/wrong-bind/', 'Wrong bind / empty Steam account'],
+      ['/already-registered/', 'Already registered / greyed Transfer'],
+      ['/demo-delete-warning/', 'Demo progress deleted warning'],
+      ['/steam-notes/', 'Steam client tips'],
+      ['/steam-beginner/', 'Steam beginner path'],
+      ['/steam-vs-mobile/', 'Steam vs mobile'],
+      ['/download/', 'Download / store entry'],
+      ['/faq/', 'FAQ'],
+      ['/summon-calculator/', 'Summon calculator'],
+    ],
+  },
+  {
+    id: 'foundry-guides',
+    title: 'Foundry',
+    links: [
+      ['/foundry/', 'Foundry calendar hub'],
+      ['/foundry/server/', 'Foundry server overview'],
+      ['/foundry/reroll/', 'Foundry reroll'],
+      ['/foundry/best-starters/', 'Foundry best starters'],
+      ['/foundry/codes/', 'Foundry codes vs rewards'],
+      ['/quests/', 'Quests / claim checklist'],
+      ['/case-files/', 'Case Files'],
+      ['/call-of-chaos/', 'Call of Chaos'],
+      ['/epic-road/', 'Epic Road'],
+      ['/secret-rabbit-hole/', 'Secret Rabbit Hole'],
+      ['/banners/', 'Banners'],
+      ['/updates/', 'Updates'],
+      ['/maintenance/', 'Maintenance'],
+      ['/e7wc-2026-grand-final/', 'E7WC 2026 Grand Final'],
+    ],
+  },
+  {
+    id: 'evergreen-guides',
+    title: 'Evergreen guides',
+    links: [
+      ['/heroes/', 'Hero directory'],
+      ['/codes/', 'Redeem codes'],
+      ['/damage-calculator/', 'Damage calculator'],
+      ['/tier-list/', 'Tier list sources'],
+      ['/hero-builds/', 'Hero builds library'],
+      ['/gear-score-calculator/', 'Gear score calculator'],
+      ['/team-builder/', 'Team builder'],
+      ['/about/', 'About'],
+      ['/contact/', 'Contact'],
+      ['/privacy/', 'Privacy'],
+      ['/terms/', 'Terms'],
+    ],
+  },
+] as const;
+
+function EnglishGuideGroups() {
+  return (
+    <nav className="guide-groups" aria-label="Transfer, Foundry, and evergreen guides" id="guide-groups">
+      <h2>Browse by topic</h2>
+      <p className="muted">
+        Every English guide is within two clicks of home: open a group, then a page.
+        Character pages hang under the hero directory.
+      </p>
+      <div className="task-grid">
+        {EN_GROUPS.map((group) => (
+          <article key={group.id} className="card" id={group.id}>
+            <h3>{group.title}</h3>
+            <ul>
+              {group.links.map(([href, label]) => (
+                <li key={href}>
+                  <a href={href}>{label}</a>
+                </li>
+              ))}
+            </ul>
+          </article>
+        ))}
+      </div>
+    </nav>
   );
 }
 

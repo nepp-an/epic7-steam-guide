@@ -113,7 +113,7 @@ export default function Page() {
         v1 still covers the 12 units already on the{' '}
         <a href="/heroes/">heroes beginner-picks page</a> and eight mode-example
         units from the{' '}
-        <a href="/steam-tier-list/">Steam build-priority page</a>. This pass also
+        <a href="/foundry/best-starters/">Foundry opening starters</a>. This pass also
         adds dated clear-appearance cards, with no on-site build recipe, for
         the sample-only names already listed in the{' '}
         <a href="/team-builder/">team builder</a>. Those appearance shares come
@@ -172,7 +172,7 @@ export default function Page() {
         <ul>
           <li>
             This site’s English <a href="/heroes/">heroes</a> and{' '}
-            <a href="/steam-tier-list/">Steam build-priority</a> pages, re-read
+            <a href="/foundry/best-starters/">Foundry opening starters</a> pages, re-read
             26 November 2026: identity, unofficial role notes, and budget jobs.
           </li>
           <li>

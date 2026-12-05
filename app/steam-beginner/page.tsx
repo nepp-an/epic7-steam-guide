@@ -185,7 +185,7 @@ export default function Page() {
             and hunt notes, with blank fields left blank.
           </li>
           <li>
-            <a href="/steam-tier-list/">Steam and transfer build priorities</a>{' '}
+            <a href="/foundry/best-starters/">Foundry opening starters</a>{' '}
             — what this site already says to build first after a transfer.
           </li>
           <li>

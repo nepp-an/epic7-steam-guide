@@ -126,13 +126,12 @@ export function languageAlternatesFor(
 }
 
 /**
- * The old locale /tier-list/ pages are Steam/transfer build guides, not
- * translations of the English /tier-list/ resource page. Their English
- * equivalent is /steam-tier-list/, so they form one reciprocal hreflang
- * group with that page. Each locale keeps its own self-canonical URL.
+ * Locale /tier-list/ pages are Steam/transfer build guides, not translations
+ * of the English /tier-list/ resource page. English /steam-tier-list/ now 301s
+ * to /tier-list/, so locale Steam guides form a locale-only hreflang group
+ * (no English URL in the cluster).
  */
-export const STEAM_TIER_PATHS: Record<Locale, string> = {
-  en: '/steam-tier-list/',
+export const STEAM_TIER_PATHS: Partial<Record<Locale, string>> = {
   ko: '/tier-list/',
   ja: '/tier-list/',
   'zh-tw': '/tier-list/',
@@ -146,12 +145,12 @@ export const STEAM_TIER_PATHS: Record<Locale, string> = {
 
 export function steamTierLanguageAlternates(): Record<string, string> {
   const languages: Record<string, string> = {};
-  for (const loc of LOCALES) {
+  for (const loc of NON_DEFAULT_LOCALES) {
     languages[hreflangKey(loc)] = absoluteUrl(
-      localizedPath(loc, STEAM_TIER_PATHS[loc]),
+      localizedPath(loc, STEAM_TIER_PATHS[loc] ?? '/tier-list/'),
     );
   }
-  languages['x-default'] = absoluteUrl('/steam-tier-list/');
+  languages['x-default'] = absoluteUrl(localizedPath('ko', '/tier-list/'));
   return languages;
 }
 

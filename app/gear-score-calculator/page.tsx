@@ -211,7 +211,7 @@ export default function Page() {
           a set bonus is worth a weaker roll. This page does not recommend
           hero builds, artifacts, or teams. For Steam-account build order and
           mode sources, use the{' '}
-          <a href="/steam-tier-list/">Steam build-priority page</a> and the{' '}
+          <a href="/foundry/best-starters/">Foundry opening starters</a> and the{' '}
           <a href="/tier-list/">tier-list resource page</a>. Hero cards for
           early-account roles live on the{' '}
           <a href="/heroes/">heroes page</a>.

@@ -2947,9 +2947,9 @@ export const CONTENT = {
   },
   "/demo-delete-warning/": {
     "en": {
-      "title": "Don't Delete Epic Seven After Steam Transfer — Progress Wipe",
+      "title": "Epic Seven Steam Demo Progress Deleted — What Happens?",
       "meta": "After an Epic Seven Steam transfer, do not use in-game account deletion on the demo — STOVE precaution says that can wipe original-server progress.",
-      "h1": "Don't delete Epic Seven after Steam transfer — it can wipe progress",
+      "h1": "Epic Seven Steam demo progress deleted — what actually happens",
       "warn_title": "Official precaution (paraphrased):",
       "warn": "If you transferred your existing Epic Seven login to Steam Login, then used in-game account deletion in the Steam demo, all account data — including progress on the original server — can be deleted.",
       "do_h2": "What to do",
@@ -5772,9 +5772,9 @@ export const CONTENT = {
   },
   "/steam-notes/": {
     "en": {
-      "title": "Epic Seven Steam Notes — Client Tips | Independent Guide",
+      "title": "Epic Seven Steam Client Tips — Anti-Cheat, Crash, Login",
       "meta": "STOVE link, anti-cheat, languages, system requirements, cross-play. Independent guide.",
-      "h1": "Steam-specific notes",
+      "h1": "Epic Seven Steam client tips: anti-cheat, crashes, and login",
       "lead": "Player-facing Steam notes for Epic Seven app 5019180: account linking, anti-cheat expectations, and common launch failures. Paraphrases public store/FAQ text — verify live Steam and STOVE screens.",
       "acct_h2": "Account & platform",
       "acct": [

@@ -7,8 +7,8 @@ import { SiteFig } from '@/components/SiteFig';
 import { BRAND, OFFICIAL, SITE_ORIGIN, absoluteUrl, pageMetadata } from '@/lib/site';
 
 const PATH = '/already-registered/';
-const TITLE = 'Epic Seven Steam Transfer: Already Registered or Greyed Button';
-const H1 = 'Already registered or a greyed-out Transfer button';
+const TITLE = 'Epic Seven Steam Already Registered or Greyed Transfer Button';
+const H1 = 'Already registered or a greyed-out Transfer button — what now?';
 const DESCRIPTION =
   'If STOVE says “This information has already been registered. Please start over,” a temporary Steam account may already exist. A greyed-out Transfer button applies only after a transfer in the last 3 months.';
 
