@@ -8,13 +8,26 @@ const ELEMENT_COLORS: Record<string, { fill: string; stroke: string; soft: strin
   Dark: { fill: '#9b80d4', stroke: '#d4cbf5', soft: '#1a132f' },
 };
 
-function shortSkill(name: string, index: number): string {
+/** Full sourced skill title; wrap at word breaks, never ellipsize. */
+function skillLabelLines(name: string, maxChars = 16): string[] {
   const cleaned = name
     .replace(/\s*\((S[123]|Passive)[^)]*\)/i, '')
     .replace(/\s*,\s*Passive$/i, '')
-    .trim();
-  if (cleaned.length <= 22) return cleaned || `S${index + 1}`;
-  return `${cleaned.slice(0, 20)}…`;
+    .trim() || name.trim();
+  const words = cleaned.split(/\s+/);
+  const lines: string[] = [];
+  let current = '';
+  for (const word of words) {
+    const next = current ? `${current} ${word}` : word;
+    if (next.length <= maxChars || !current) {
+      current = next;
+    } else {
+      lines.push(current);
+      current = word;
+    }
+  }
+  if (current) lines.push(current);
+  return lines.length ? lines : [cleaned];
 }
 
 /** Original typographic SVG kit card — no official portraits or skill icons. */
@@ -31,28 +44,28 @@ export function HeroKitGlance({ hero }: { hero: HeroPage }) {
   return (
     <figure className="hero-kit-glance" aria-label={`${hero.name} kit at a glance`}>
       <svg
-        viewBox="0 0 1100 280"
+        viewBox="0 0 1100 300"
         width="1100"
-        height="280"
+        height="300"
         role="img"
         aria-labelledby={`kit-${hero.slug}-title`}
       >
         <title id={`kit-${hero.slug}-title`}>
           {hero.name} kit at a glance — {hero.element} {hero.role}, skills S1 to S3
         </title>
-        <rect width="1100" height="280" rx="10" fill="#07060a" />
+        <rect width="1100" height="300" rx="10" fill="#07060a" />
         <rect
           x="1.5"
           y="1.5"
           width="1097"
-          height="277"
+          height="297"
           rx="9"
           fill="none"
           stroke={palette.fill}
           strokeOpacity="0.55"
           strokeWidth="2"
         />
-        <rect x="24" y="24" width="180" height="232" rx="8" fill={palette.soft} />
+        <rect x="24" y="24" width="180" height="252" rx="8" fill={palette.soft} />
         <circle cx="114" cy="110" r="54" fill="#07060a" stroke={palette.fill} strokeWidth="3" />
         <text
           x="114"
@@ -115,7 +128,7 @@ export function HeroKitGlance({ hero }: { hero: HeroPage }) {
                 x={x}
                 y="120"
                 width="250"
-                height="120"
+                height="136"
                 rx="8"
                 fill="#121018"
                 stroke={palette.fill}
@@ -133,16 +146,20 @@ export function HeroKitGlance({ hero }: { hero: HeroPage }) {
               </text>
               <text
                 x={x + 18}
-                y="182"
+                y="176"
                 fill="#f2ebe0"
                 fontFamily="Source Sans 3, system-ui, sans-serif"
                 fontSize="16"
               >
-                {shortSkill(skill.name, i)}
+                {skillLabelLines(skill.name).map((line, li) => (
+                  <tspan key={line} x={x + 18} dy={li === 0 ? 0 : 20}>
+                    {line}
+                  </tspan>
+                ))}
               </text>
               <text
                 x={x + 18}
-                y="210"
+                y="230"
                 fill="#8f8778"
                 fontFamily="Source Sans 3, system-ui, sans-serif"
                 fontSize="13"
