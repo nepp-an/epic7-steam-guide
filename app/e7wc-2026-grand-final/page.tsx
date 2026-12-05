@@ -7,10 +7,10 @@ import { SiteFig } from '@/components/SiteFig';
 import { BRAND, OFFICIAL, SITE_ORIGIN, absoluteUrl, pageMetadata } from '@/lib/site';
 
 const PATH = '/e7wc-2026-grand-final/';
-const TITLE = 'E7WC 2026 Grand Final Result — Champion Keith, 4 Dec Rewards';
-const H1 = 'E7WC 2026 Grand Final results — champion Keith, watch links, and 4 Dec rewards';
+const TITLE = 'E7WC 2026 Grand Final Result — Champion Keith; 2 Leif Official Send Date 4 Dec';
+const H1 = 'E7WC 2026 Grand Final results — champion Keith, watch links, and the official 4 Dec 2 Leif send date';
 const DESCRIPTION =
-  'Official STOVE results (30 Nov 2026): E7WC 2026 champion is Keith ($50,000 USD plus special champion rewards). Grand Final was 28 Nov. Rewatch on official YouTube. Cheer event ended; eligible players receive 2 Leif on 4 Dec, stored 7 days.';
+  'Official STOVE results (30 Nov 2026): E7WC 2026 champion is Keith ($50,000 USD plus special champion rewards). Grand Final was 28 Nov. Rewatch on official YouTube. Cheer event ended; official text said 2 Leif for eligible players would be sent on 4 Dec, stored 7 days. No delivery hour or arrival confirmation was published.';
 
 export const metadata: Metadata = pageMetadata({
   title: TITLE,
@@ -48,8 +48,9 @@ export default function Page() {
         <time dateTime="2026-12-01">2026-12-01</time> (Asia/Shanghai), including
         the official results post published 30 Nov 2026, 10:00 UTC (STOVE 14657729).
         The 2 Leif send date in STOVE 14650455 was re-checked{' '}
-        <time dateTime="2026-12-04">2026-12-04</time> (Asia/Shanghai); no delivery
-        hour or later arrival confirmation was published.
+        <time dateTime="2026-12-05">2026-12-05</time> (Asia/Shanghai). That official
+        send date has passed. No delivery hour or later arrival confirmation was
+        published.
       </p>
       <p className="quick-answer">
         <strong>Official result: the E7WC 2026 champion is Heir Keith. </strong>
@@ -58,9 +59,9 @@ export default function Page() {
         champion rewards, and that the Grand Final can be re-watched on the
         official Epic Seven YouTube channel. The Grand Final day started at 28
         Nov 2026, 03:00 UTC. The cheer comment event ended 28 Nov 2026, 09:00
-        UTC. Official rewards of 2 Leif for eligible participants will be sent
-        to the in-game mailbox on 2026/12/4 (Fri). Storage period: 7 days.
-        Today is that official send date. No delivery hour was published, and
+        UTC. Official text still says rewards of 2 Leif for eligible participants
+        will be sent to the in-game mailbox on 2026/12/4 (Fri). Storage period:
+        7 days. That official send date has passed. No delivery hour was published, and
         no later official post confirming arrival was found at this check —
         this is not confirmation that the mail is already in your inbox.
       </p>
@@ -78,7 +79,7 @@ export default function Page() {
         src="/images/diagram-e7wc-grand-final.webp"
         width={1100}
         height={360}
-        alt="Self-drawn independent diagram: the E7WC 2026 cheer comment event ran through 28 Nov 2026, 09:00 UTC and is now closed; Grand Final day was scheduled for 28 Nov 2026, 03:00 UTC with Winners and Losers Bracket Finals plus the Grand Final; all valid participants receive 2 Leif on 4 Dec 2026, stored for 7 days. Not official Smilegate art."
+        alt="Self-drawn independent diagram: the E7WC 2026 cheer comment event ran through 28 Nov 2026, 09:00 UTC and is now closed; Grand Final day was scheduled for 28 Nov 2026, 03:00 UTC with Winners and Losers Bracket Finals plus the Grand Final; official 2 Leif send date 4 Dec 2026, stored for 7 days. Not official Smilegate art."
         credit="Independent diagram · epicsevensteam.com · not Smilegate/STOVE/Steam"
       />
 
@@ -160,8 +161,8 @@ export default function Page() {
         <h3>Reward</h3>
         <p>
           All participants: 2 Leif. Official text: rewards will be sent to the
-          in-game mailbox on 2026/12/4 (Fri). Storage period: 7 days. Today is
-          that official send date. No delivery hour was published, and this is
+          in-game mailbox on 2026/12/4 (Fri). Storage period: 7 days. That
+          official send date has passed. No delivery hour was published, and this is
           not confirmation that the mail is already in your inbox.
         </p>
         <h3>Please note</h3>
