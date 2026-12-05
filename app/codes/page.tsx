@@ -10,10 +10,10 @@ const PATH = '/codes/';
 const TITLE = 'Epic Seven Codes — STOVE & Steam Redeem Steps';
 const H1 = 'Epic Seven codes: redeem on STOVE or Steam the right way';
 const DESCRIPTION =
-  'How to redeem Epic Seven coupon codes on the official STOVE web coupon page and from a Steam-linked account. Active codes are only those you confirm on STOVE — this page never invents codes.';
+  'Official Epic Seven coupon E7_12PSYKE10 from the 12/2 Developer\'s Express Mail, plus STOVE and Steam redeem steps. This page lists only official codes and never invents rewards or extra strings.';
 
 const COUPON = 'https://epic7.onstove.com/en/coupon';
-const UPDATED = '2026-12-05T22:30:00+08:00';
+const UPDATED = '2026-12-05T22:40:00+08:00';
 
 /** Third-party lists exist; this site does not mark them working until STOVE accepts them. */
 const REPORTED_EXPIRED = [
@@ -35,7 +35,7 @@ const FAQS = [
   ],
   [
     'Why does this page not list dozens of “working” codes?',
-    'This site only marks a code active after it can be attributed to an official drop or after a first-party check on the STOVE coupon page. Third-party roundups go stale quickly; inventing or rubber-stamping codes would mislead players.',
+    'This site only marks a code active when it can be attributed to an official Smilegate or STOVE post. Third-party roundups go stale quickly. We have not independently re-redeemed tonight’s official code on a personal account; confirm on the official coupon page and in your mailbox.',
   ],
 ] as const;
 
@@ -72,7 +72,7 @@ export default function Page() {
       <IndepNotice locale="en" compact />
       <p className="last-verified">
         Last updated{' '}
-        <time dateTime={UPDATED}>2026-12-05 22:30 Asia/Shanghai</time>. Official
+        <time dateTime={UPDATED}>2026-12-05 22:40 Asia/Shanghai</time>. Official
         coupon entry:{' '}
         <ExternalLink href={COUPON}>epic7.onstove.com/en/coupon</ExternalLink>.
       </p>
@@ -84,23 +84,71 @@ export default function Page() {
       </p>
 
       <section id="active" aria-labelledby="active-h2">
-        <h2 id="active-h2">Working codes (self-verified)</h2>
+        <h2 id="active-h2">Working codes (official source)</h2>
         <p>
-          <strong>No codes are marked working on this page right now.</strong>{' '}
-          We did not complete a first-party redeem check against the official
-          STOVE coupon form in this publish window, and we will not invent or
-          copy an unverified list as “active.”
+          One official coupon is listed below. It is taken from the official
+          Developer&apos;s Express Mail of 2 December 2026. This site has not
+          re-redeemed it on a personal account tonight. Official reward item
+          counts are not listed in that coupon block, so none are invented
+          here. Use the official registration page and confirm in your mailbox.
         </p>
+        <div className="tableScroll">
+          <table className="data">
+            <thead>
+              <tr>
+                <th scope="col">Code</th>
+                <th scope="col">Official period</th>
+                <th scope="col">Official delivery</th>
+                <th scope="col">Source</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr>
+                <td>
+                  <code>E7_12PSYKE10</code>
+                </td>
+                <td>
+                  12/2 (Wed) 10:30 – 2/11 (Thu) 02:59 UTC. That 2/11 (Thu) is{' '}
+                  <time dateTime="2027-02-11">2027-02-11</time>; this page keeps
+                  the official wording and does not rewrite it as 12/11.
+                </td>
+                <td>
+                  Delivered to your in-game mailbox. Storage period: 7 days.
+                  Eligible target: All Heirs. Official text does not list reward
+                  item counts.
+                </td>
+                <td>
+                  <ExternalLink href="https://page.onstove.com/epicseven/global/view/14660637">
+                    STOVE · 12/2 (Wed) Developer&apos;s Express Mail
+                  </ExternalLink>{' '}
+                  (posted 2026-12-02 12:00 UTC, GM Dominiel). Official coupon
+                  registration page:{' '}
+                  <ExternalLink href={COUPON}>
+                    epic7.onstove.com/en/coupon
+                  </ExternalLink>
+                  .
+                </td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
         <p>
-          When Smilegate posts a code on an official livestream, X account, or
-          STOVE notice, redeem it immediately on{' '}
-          <ExternalLink href={COUPON}>the official coupon page</ExternalLink>,
-          then we can add it here with a dated source.
+          Official Known Issues (STOVE{' '}
+          <ExternalLink href="https://page.onstove.com/epicseven/global/view/14640458">
+            view/14640458
+          </ExternalLink>
+          , also noted on this site&apos;s{' '}
+          <Link href="/updates/">updates</Link> page) state that an issue
+          affects the registration of some coupons, and that the in-game coupon
+          registration banner has been temporarily disabled while they
+          investigate. This page does not assert whether this code can or cannot
+          be redeemed on the in-game banner — use the official web coupon page
+          and confirm in the client and mailbox.
         </p>
         <p className="muted">
-          Third-party roundups (for example Pocket Gamer’s December 2026 codes
-          article) still circulate long lists. Treat those as leads to test on
-          STOVE, not as guarantees from this site.
+          Third-party roundups that list dozens of “active” codes are not
+          copied here. Only official Smilegate or STOVE drops belong on this
+          list.
         </p>
       </section>
 

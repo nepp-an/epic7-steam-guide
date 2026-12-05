@@ -27,6 +27,16 @@ import {
   TIER_WA_S_SAMPLE,
 } from '@/lib/i18n/tier-resources';
 import type { TierGwStatRow, TierPveTeam } from '@/lib/i18n/tier-resources';
+import {
+  RTA_STATS_FILTER,
+  RTA_STATS_LAST_UPDATED_SHANGHAI,
+  RTA_STATS_LAST_UPDATED_UTC,
+  RTA_STATS_PAGE_UPDATED,
+  RTA_STATS_ROWS,
+  RTA_STATS_SEASON,
+  RTA_STATS_SOURCE,
+  RTA_STATS_TOP20,
+} from '@/lib/rta-stats';
 import styles from './TierResourcesView.module.css';
 
 function PveTeamTable({ teams }: { teams: readonly TierPveTeam[] }) {
@@ -128,11 +138,11 @@ export function TierResourcesView() {
     <PageShell locale="en" path="/tier-list/" languages={['en']}>
       <h1>Epic Seven tier list by mode: PvE, RTA, Guild War &amp; Foundry starters</h1>
       <IndepNotice locale="en" compact />
-      <p className="quick-answer"><strong>Choose the content you need:</strong> PvE clear-team examples, Guild War references, or RTA data. These are dated community samples, not our own all-hero ranking or a Foundry-only measurement.</p>
+      <p className="quick-answer"><strong>Choose the content you need:</strong> PvE clear-team examples, Guild War references, or RTA pick/ban rates. The RTA table below quotes Champion+ match stats from epic7rtastats.com (Pre-Season Post Fall 2026, last updated Dec 5, 2026). These are dated community samples, not a Smilegate official letter-grade list and not a Foundry-only measurement.</p>
       <p className="muted">To compare rolled stats on a piece, use the <Link href="/gear-score-calculator/">Epic Seven gear score calculator</Link>.</p>
       <p className="muted">For sourced starter and hunt character notes, see the <Link href="/hero-builds/">Epic Seven hero builds</Link> library.</p>
       <p className="muted">To match a roster against these dated sample teams, use the <Link href="/team-builder/">Epic Seven team builder</Link>.</p>
-      <nav className="anchor-nav" aria-label="Choose mode"><a href="#pve">PvE clear teams</a><a href="#guild-war">Guild War</a><a href="#world-arena">RTA / World Arena</a><a href="/foundry/best-starters/">Foundry opening starters</a></nav>
+      <nav className="anchor-nav" aria-label="Choose mode"><a href="#pve">PvE clear teams</a><a href="#guild-war">Guild War</a><a href="#rta-stats">RTA Champion+ rates</a><a href="#world-arena">Earlier RTA snapshot</a><a href="/foundry/best-starters/">Foundry opening starters</a></nav>
       <section id="quick-teams" aria-labelledby="quick-teams-title"><h2 id="quick-teams-title">Four PvE samples: find your next reference</h2>
        <p className="muted">Existing Hideout community snapshots, read 13 Nov 2026. The first team shown is an observed sample leader, not a guaranteed team or a new-account build order. Hunt / Expedition window: 29 Oct–4 Nov 2026; Abyss 91: 7 Aug–4 Nov 2026. Shares are not success rates.</p>
        <div className="task-grid">{[
@@ -151,7 +161,8 @@ export function TierResourcesView() {
         <a href="#sources">Source comparison</a>
         <a href="#pve">PvE — high-difficulty samples</a>
         <a href="#guild-war">Guild War — sourced lists &amp; phases</a>
-        <a href="#world-arena">World Arena / RTA</a>
+        <a href="#rta-stats">RTA Champion+ rates</a>
+        <a href="#world-arena">Earlier RTA snapshot</a>
         <a href="#method">Reading method</a>
         <a href="#accounts">Account decisions</a>
         <a href="#limits">Limits / not verified</a>
@@ -551,8 +562,74 @@ export function TierResourcesView() {
         </p>
       </section>
 
+      <section id="rta-stats" aria-labelledby="rta-stats-title">
+        <h2 id="rta-stats-title">Real-Time Arena — Champion+ pick/ban rates (Dec 5, 2026)</h2>
+        <p>
+          These figures are community match statistics from{' '}
+          <ExternalLink href={RTA_STATS_SOURCE}>
+            epic7rtastats.com/heroes
+          </ExternalLink>
+          , not an official Smilegate tier list and not letter grades assigned
+          by this site. Season on the source page:{' '}
+          <strong>{RTA_STATS_SEASON}</strong>. Filter:{' '}
+          <strong>{RTA_STATS_FILTER}</strong>. Source label:{' '}
+          <strong>Last Updated: {RTA_STATS_PAGE_UPDATED}</strong>. Season object{' '}
+          <code>last_updated</code>:{' '}
+          <time dateTime={RTA_STATS_LAST_UPDATED_UTC}>
+            {RTA_STATS_LAST_UPDATED_UTC}
+          </time>{' '}
+          ({RTA_STATS_LAST_UPDATED_SHANGHAI}). This is a Global-style RTA usage
+          table, not a Foundry World Arena measurement (Foundry World Arena is
+          scheduled after the 10 Dec maintenance).
+        </p>
+        <p>
+          The compact table quotes the source&apos;s top 20 heroes by pick/ban
+          rate, using the exact strings from a 99-row snapshot of that public
+          table. Open the source for the remaining rows. Rates are not converted
+          into SS/S/A bands here.
+        </p>
+        <div className={styles.tableScroll}>
+          <table className={`data ${styles.dataTable}`}>
+            <thead>
+              <tr>
+                <th scope="col">Rank</th>
+                <th scope="col">Hero</th>
+                <th scope="col">Pick/ban rate</th>
+                <th scope="col">Games</th>
+                <th scope="col">Pre-ban rate</th>
+                <th scope="col">Post-ban rate</th>
+                <th scope="col">Win rate</th>
+              </tr>
+            </thead>
+            <tbody>
+              {RTA_STATS_TOP20.map((row) => (
+                <tr key={row.rank}>
+                  <td data-label="Rank">{row.rank}</td>
+                  <td data-label="Hero">
+                    <strong>{row.hero}</strong>
+                  </td>
+                  <td data-label="Pick/ban rate">{row.pick_ban_rate}</td>
+                  <td data-label="Games">{row.games}</td>
+                  <td data-label="Pre-ban rate">{row.pre_ban_rate}</td>
+                  <td data-label="Post-ban rate">{row.post_ban_rate}</td>
+                  <td data-label="Win rate">{row.win_rate}</td>
+                </tr>
+              ))}
+            </tbody>
+          </table>
+        </div>
+        <p>
+          Snapshot covers {RTA_STATS_ROWS.length} source rows. Full current
+          table:{' '}
+          <ExternalLink href={RTA_STATS_SOURCE}>
+            {RTA_STATS_SOURCE}
+          </ExternalLink>
+          . This site does not invent ranks or copy unofficial letter boards.
+        </p>
+      </section>
+
       <section id="world-arena">
-        <h2>World Arena / RTA — bounded quote, not a full table</h2>
+        <h2>Earlier RTA snapshot — Epic Helper, November 2026 (bounded quote)</h2>
         <p>
           <strong>Applies to:</strong> Epic Helper’s{' '}
           <strong>November 2026 Champion+</strong> global-server RTA statistics

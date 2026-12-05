@@ -54,8 +54,20 @@ export default function Page() {
       <h2>Coupon codes (account-wide)</h2>
       <p>
         Smilegate coupon codes are entered on the official STOVE coupon page.
-        Steam clients still use that STOVE membership. Steps:{' '}
-        <Link href="/codes/">Epic Seven codes — STOVE & Steam redeem</Link>.
+        Steam clients still use that STOVE membership. This page does not keep a
+        second active list. The only official coupon currently cited on this
+        site is <code>E7_12PSYKE10</code>, from the official{' '}
+        <ExternalLink href="https://page.onstove.com/epicseven/global/view/14660637">
+          12/2 (Wed) Developer&apos;s Express Mail
+        </ExternalLink>
+        . Official period: 12/2 (Wed) 10:30 – 2/11 (Thu) 02:59 UTC (that 2/11
+        is 2027-02-11). Redeem steps, mailbox notes, and the in-game banner
+        Known Issues note are on{' '}
+        <Link href="/codes/#active">the codes page</Link>. Official registration:{' '}
+        <ExternalLink href="https://epic7.onstove.com/en/coupon">
+          epic7.onstove.com/en/coupon
+        </ExternalLink>
+        . No extra Foundry-only coupon strings are added here.
       </p>
       <p>
         This page never publishes, sells, or invents Foundry coupon strings.
