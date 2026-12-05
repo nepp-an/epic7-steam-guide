@@ -1556,7 +1556,7 @@ export function FoundryView({ locale }: { locale: Locale }) {
         copy={FOUNDRY_VERIFIED[locale]}
         date={
           isCaseFilesLocale(locale)
-            ? '2026-12-03'
+            ? '2026-12-05'
             : FOUNDRY_VERIFIED_DATE
         }
       />
