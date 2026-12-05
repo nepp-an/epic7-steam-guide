@@ -11038,7 +11038,7 @@ export const CONTENT = {
   "/updates/": {
     "en": {
       "title": "Epic Seven Patch Notes — Version 8.7 and Known Issues",
-      "meta": "Official Epic Seven patch notes for Version 8.7: the 11/19 update, the completed 11/20 patch, hero balance changes, and known issues still listed as open on STOVE.",
+      "meta": "Epic Seven patch notes: Catalyst Search ended 3 December, Cecilia’s Covenant pickup stays open through 17 December, and End-of-Year Full Buffs are underway. Version 8.7 is live; confirm known issues on STOVE.",
       "h1": "Epic Seven Patch Notes — Version 8.7 and Known Issues",
       "lead": "These Epic Seven patch notes are listed newest first. Official notices use UTC (Asia/Shanghai is UTC+8). Maintenance windows, known issues, and patch history also live on [[the maintenance log|/maintenance/]]. We summarize public STOVE / Steam posts — this is not a full official patch mirror.",
       "cards": [
