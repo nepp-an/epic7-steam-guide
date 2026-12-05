@@ -11037,9 +11037,9 @@ export const CONTENT = {
   },
   "/updates/": {
     "en": {
-      "title": "Epic Seven Patch Notes — Version 8.7 and Known Issues",
+      "title": "Epic Seven Patch Notes — Current December Windows and Version 8.7",
       "meta": "Epic Seven patch notes: Catalyst Search ended 3 December, Cecilia’s Covenant pickup stays open through 17 December, and End-of-Year Full Buffs are underway. Version 8.7 is live; confirm known issues on STOVE.",
-      "h1": "Epic Seven Patch Notes — Version 8.7 and Known Issues",
+      "h1": "Epic Seven Patch Notes — Current December Windows and Version 8.7",
       "lead": "These Epic Seven patch notes are listed newest first. Official notices use UTC (Asia/Shanghai is UTC+8). Maintenance windows, known issues, and patch history also live on [[the maintenance log|/maintenance/]]. We summarize public STOVE / Steam posts — this is not a full official patch mirror.",
       "cards": [
         [
@@ -12736,7 +12736,7 @@ export const CONTENT = {
   "/maintenance/": {
     "en": {
       "title": "Epic Seven Maintenance Time — Steam & Foundry Schedule",
-      "meta": "Epic Seven maintenance time: the latest official Steam and Foundry windows (11/19 and the 11/20 patch) have ended. Confirm any new notice on STOVE; patch notes are on the updates page.",
+      "meta": "Epic Seven maintenance time: no new official Steam or Foundry window is posted. The last completed official windows were 19 November maintenance and the 20 November patch — confirm any new notice on STOVE. Cecilia’s rate-up runs through 17 December; Call of Chaos Season 2 through 10 December.",
       "h1": "Epic Seven maintenance time — Steam and Foundry schedule",
       "lead": "No new official maintenance window is posted after the completed 11/20 (Fri) patch. Use this log for the latest Steam and Foundry windows, and confirm any new notice on STOVE.",
       "cards": [
@@ -12840,7 +12840,7 @@ export const CONTENT = {
         "Call out Foundry-only schedule slips separately from legacy servers."
       ],
       "img_alt": "Steam store screenshot for Epic Seven — Steam CDN citation",
-      "answer": "The latest official Epic Seven maintenance windows have ended. The 20 November patch and the 19 November maintenance are both complete, and no new window is posted — confirm any new notice on STOVE. Cecilia’s rate-up is open through 17 December 2026, and Call of Chaos Season 2 runs through 10 December. Past compensation mails and claim windows are closed. Exact UTC hours, known issues, and Guild War notes are in the log below."
+      "answer": "No new official Epic Seven maintenance window is posted. The last completed official windows were the 19 November maintenance and the 20 November patch — confirm any new notice on STOVE before you plan around downtime. Current event windows still open include Cecilia’s rate-up through 17 December 2026 and Call of Chaos Season 2 through 10 December. Exact UTC hours, known issues, and Guild War notes are in the log below."
     },
     "ko": {
       "title": "점검·버전 노트",
@@ -18503,7 +18503,7 @@ export const CONTENT = {
       "title": "Epic Seven Case Files Guide — Alencia Cases 1, 2 & 3",
       "meta": "Guide to Epic Seven Case Files in Secret Rabbit Hole: Trusty Sidekick Alencia, Cases 1–3, how to collect the 10 clues, and the 10 December 2026 deadline.",
       "h1": "Epic Seven Case Files Guide — Trusty Sidekick Alencia, Cases 1, 2 & 3",
-      "answer": "Epic Seven Case Files guide: open Lobby → Secret Rabbit Hole → Case Files. Check your case number, collect all 10 clues and complete both O/X categories before accusing. Case 1–3 clue tables and reported culprits are in the sections below.",
+      "answer": "Epic Seven Case Files guide for Trusty Sidekick Alencia, Cases 1–3: open Lobby → Secret Rabbit Hole → Case Files. The event ends 10 December 2026, 10:59 Asia/Shanghai (02:59 UTC). Check your case number, collect all 10 clues and complete both O/X categories before accusing. Case 1–3 clue tables and reported culprits are in the sections below.",
       "paras": [
         "Case Files and the side story end 10 December 2026, 10:59 Asia/Shanghai (02:59 UTC). The separate Lucky Board and Moro Mystic banner ended 19 November. Check the in-game timer before spending.",
         "Official STOVE explains the rules, not the culprit answer key. Community sources are linked inside each spoiler. Source review: 23 November 2026; not a claim of in-game completion."

@@ -2111,7 +2111,9 @@ export function MaintenanceView({ locale }: { locale: Locale }) {
       <WebPageJsonLd name={c.h1} description={c.meta} path="/maintenance/" locale={locale} />
       <h1>{c.h1}</h1>
       <IndepNotice locale={locale} compact />
-      <QuickAnswer text={c.answer} locale={locale} rich />
+      <p className="answer">
+        <RichInline locale={locale} marked={c.answer} />
+      </p>
       <p>{c.lead}</p>
       <AdBanner468 />
       {c.cards.map(([title, bullets]) => (
