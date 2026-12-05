@@ -4,7 +4,7 @@ import type { Locale } from '@/lib/site';
 export const VERIFIED_DATE = '2026-11-10';
 
 /** English /steam-transfer/ first screen keeps its frozen baseline date. */
-export const TRANSFER_EN_FIRST_SCREEN_VERIFIED_DATE = '2026-11-07';
+export const TRANSFER_EN_FIRST_SCREEN_VERIFIED_DATE = '2026-12-05';
 
 /** Foundry page re-checked 2026-11-21 21:45 Asia/Shanghai against the 11/20 patch and Guild War status. */
 export const FOUNDRY_VERIFIED_DATE = '2026-11-21 21:45 Asia/Shanghai';

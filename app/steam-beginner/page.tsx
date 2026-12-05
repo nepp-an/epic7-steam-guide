@@ -112,7 +112,9 @@ export default function Page() {
           transferring, that Steam save is not automatically your older
           account. The official FAQ has a conversion path for that situation;
           the step-by-step transfer notes on this site are on the{' '}
-          <a href="/steam-transfer/">Steam transfer page</a>.
+          <a href="/steam-transfer/">Steam transfer page</a>. Login conversion
+          is not a Foundry move — see the{' '}
+          <a href="/transfer-vs-foundry/">transfer vs Foundry comparison</a>.
         </p>
       </section>
 
@@ -165,6 +167,10 @@ export default function Page() {
           notes already on this site:
         </p>
         <ul>
+          <li>
+            <a href="/transfer-vs-foundry/">Transfer vs Foundry</a> — login
+            conversion is not a Foundry server move.
+          </li>
           <li>
             <a href="/foundry/#first-week">Foundry first-week priorities</a> —
             the on-site first-week route, not a new schedule invented here.

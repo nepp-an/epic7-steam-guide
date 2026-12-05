@@ -132,7 +132,8 @@ function FaqJsonLd({ faqs }: { faqs: readonly (readonly [string, string])[] }) {
 }
 
 function quickAnswerLabel(locale: Locale) {
-  return locale === 'en' ? 'In short. ' : 'TL;DR — ';
+  // English: no "In short." prefix — Google often pulls it as the SERP snippet lead.
+  return locale === 'en' ? '' : 'TL;DR — ';
 }
 
 function QuickAnswer({
@@ -144,9 +145,10 @@ function QuickAnswer({
   locale: Locale;
   rich?: boolean;
 }) {
+  const label = quickAnswerLabel(locale);
   return (
     <p className="quick-answer">
-      <strong>{quickAnswerLabel(locale)}</strong>
+      {label ? <strong>{label}</strong> : null}
       {rich ? <RichInline locale={locale} marked={text} /> : text}
     </p>
   );
@@ -1013,7 +1015,7 @@ export function TransferView({ locale }: { locale: Locale }) {
         date={locale === 'en' ? TRANSFER_EN_FIRST_SCREEN_VERIFIED_DATE : VERIFIED_DATE}
       />
       <p className="quick-answer">
-        <strong>{quickAnswerLabel(locale)}</strong>
+        {quickAnswerLabel(locale) ? <strong>{quickAnswerLabel(locale)}</strong> : null}
         <RichInline locale={locale} marked={c.answer} />
       </p>
       <p>{c.goal}</p>
@@ -1215,7 +1217,7 @@ export function DemoView({ locale }: { locale: Locale }) {
       <FaqJsonLd faqs={c.faqs} />
       <h1>{c.h1}</h1>
       <IndepNotice locale={locale} compact />
-      <h2>{locale === 'en' ? 'In short' : 'TL;DR'}</h2>
+      <h2>{locale === 'en' ? 'Quick answer' : 'TL;DR'}</h2>
       <p className="quick-answer">{c.answer}</p>
       <div className="card warn">
         <p>
@@ -1310,7 +1312,7 @@ export function FaqView({ locale }: { locale: Locale }) {
       <h1>{c.h1}</h1>
       <IndepNotice locale={locale} compact />
       <p className="quick-answer">
-        <strong>{quickAnswerLabel(locale)}</strong>
+        {quickAnswerLabel(locale) ? <strong>{quickAnswerLabel(locale)}</strong> : null}
         <RichInline locale={locale} marked={c.answer} />
       </p>
       <Fig
@@ -1561,7 +1563,7 @@ export function FoundryView({ locale }: { locale: Locale }) {
         }
       />
       <p className="quick-answer">
-        <strong>{quickAnswerLabel(locale)}</strong>
+        {quickAnswerLabel(locale) ? <strong>{quickAnswerLabel(locale)}</strong> : null}
         <RichInline locale={locale} marked={c.answer} />
       </p>
       {isGrowthLocale(locale) && <FoundryActionRoutes locale={locale} />}
@@ -1694,7 +1696,7 @@ export function FoundryView({ locale }: { locale: Locale }) {
       </details>
       <h2 id="guild-war">{c.gw_h2}</h2>
       <p className="quick-answer">
-        <strong>{quickAnswerLabel(locale)}</strong>
+        {quickAnswerLabel(locale) ? <strong>{quickAnswerLabel(locale)}</strong> : null}
         {c.gw_answer}
       </p>
       <h3>{c.gw_unlock_h3}</h3>
@@ -1826,7 +1828,6 @@ export function RabbitView({ locale }: { locale: Locale }) {
       <IndepNotice locale={locale} compact />
       {locale === 'en' ? (
         <p className="quick-answer">
-          <strong>In short. </strong>
           Epic Seven Secret Rabbit Hole is the side-story hub: Alencia Case
           Files and the side story run through 10 December 2026, 02:59 UTC.
           The Lucky Board and Moro Mystic banner ended 19 November.
@@ -2655,7 +2656,7 @@ export function QuestsView({ locale }: { locale: Locale }) {
       <h1>{c.h1}</h1>
       <IndepNotice locale={locale} compact />
       <p className="quick-answer">
-        <strong>{quickAnswerLabel(locale)}</strong>
+        {quickAnswerLabel(locale) ? <strong>{quickAnswerLabel(locale)}</strong> : null}
         <RichInline locale={locale} marked={c.answer} />
       </p>
       <p>{c.lead}</p>
@@ -3013,7 +3014,7 @@ export function TierListView({ locale }: { locale: Locale }) {
       <section id="guild-war">
         <h2>{c.gw_h2}</h2>
         <p className="quick-answer">
-          <strong>{quickAnswerLabel(locale)}</strong>
+          {quickAnswerLabel(locale) ? <strong>{quickAnswerLabel(locale)}</strong> : null}
           {c.gw_answer}
         </p>
         <p>{c.gw_intro}</p>
@@ -3037,7 +3038,7 @@ export function TierListView({ locale }: { locale: Locale }) {
       <section id="world-arena">
         <h2>{c.wa_h2}</h2>
         <p className="quick-answer">
-          <strong>{quickAnswerLabel(locale)}</strong>
+          {quickAnswerLabel(locale) ? <strong>{quickAnswerLabel(locale)}</strong> : null}
           {c.wa_answer}
         </p>
         <p>{c.wa_intro}</p>

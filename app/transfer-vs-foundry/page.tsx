@@ -10,7 +10,7 @@ const PATH = '/transfer-vs-foundry/';
 const TITLE = 'Epic Seven Steam Transfer vs Foundry Server';
 const H1 = 'Transferring your login is not moving to Foundry';
 const DESCRIPTION =
-  'Converting your Epic Seven login to Steam is not the same as moving to the Foundry server. Official FAQ question 4: Steam can still enter new and existing worlds. Foundry is a separate server you opt into.';
+  'Epic Seven Steam transfer vs Foundry: converting your login keeps legacy progress — it is not a Foundry server move. Official FAQ: after Steam you can still enter new and existing worlds. Foundry is a separate opt-in server.';
 
 const FAQS = [
   [
@@ -75,7 +75,37 @@ export default function Page() {
         FAQ question 4: after a Steam conversion you can still enter the new
         world and existing worlds, not only the new world.
       </p>
+      <section id="comparison" aria-labelledby="comparison-title">
+        <h2 id="comparison-title">Quick comparison: login transfer vs Foundry</h2>
+        <table className="data">
+          <thead>
+            <tr>
+              <th>Decision</th>
+              <th>What changes</th>
+              <th>What does not change</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td>Steam login conversion (transfer)</td>
+              <td>How you sign in (email/SNS → Steam Simple Login)</td>
+              <td>Your legacy-server Heir, roster, and purchases stay on that world</td>
+            </tr>
+            <tr>
+              <td>Foundry server</td>
+              <td>You opt into a separate new server with its own calendar</td>
+              <td>Login conversion alone does not move an old Heir onto Foundry</td>
+            </tr>
+            <tr>
+              <td>After Steam (official FAQ Q4)</td>
+              <td>You can enter the new world and existing worlds through Steam</td>
+              <td>Steam access is not limited to the new world only</td>
+            </tr>
+          </tbody>
+        </table>
+      </section>
       <nav className="anchor-nav" aria-label="On this page">
+        <a href="#comparison">Quick comparison</a>
         <a href="#not-foundry">Login transfer is not Foundry</a>
         <a href="#worlds">New and existing worlds</a>
         <a href="#schedules">Schedules and gifts</a>
