@@ -1,7 +1,22 @@
 import type { Metadata } from 'next';
 import Script from 'next/script';
+import { Cinzel, Source_Sans_3 } from 'next/font/google';
 import { BRAND, GA4_MEASUREMENT_ID, SITE_ORIGIN } from '@/lib/site';
 import './globals.css';
+
+const cinzel = Cinzel({
+  subsets: ['latin'],
+  weight: ['500', '600', '700'],
+  variable: '--font-cinzel',
+  display: 'swap',
+});
+
+const sourceSans = Source_Sans_3({
+  subsets: ['latin', 'latin-ext'],
+  weight: ['400', '600', '700'],
+  variable: '--font-source-sans',
+  display: 'swap',
+});
 
 export const metadata: Metadata = {
   metadataBase: new URL(SITE_ORIGIN),
@@ -33,7 +48,7 @@ export default function RootLayout({
   children: React.ReactNode;
 }) {
   return (
-    <html lang="en">
+    <html lang="en" className={`${cinzel.variable} ${sourceSans.variable}`}>
       <head>
         {/* Google AdSense Auto ads. Adsterra units are paused for the site-review window. Async so it never blocks CTAs. */}
         <script
