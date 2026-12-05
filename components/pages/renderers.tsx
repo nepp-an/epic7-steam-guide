@@ -2293,7 +2293,7 @@ export function PrivacyView({ locale }: { locale: Locale }) {
     <PageShell locale={locale} path="/privacy/">
       <h1>{c.h1}</h1>
       <p className="muted">
-        <time dateTime="2026-12-04">{c.updated}</time>
+        <time dateTime="2026-12-05">{c.updated}</time>
       </p>
       <IndepNotice locale={locale} compact />
       <p>{c.p1}</p>

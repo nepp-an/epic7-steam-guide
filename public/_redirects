@@ -8,3 +8,7 @@
 /ja/guild-war /ja/foundry/#guild-war 301
 /zh-tw/guild-war/ /zh-tw/foundry/#guild-war 301
 /zh-tw/guild-war /zh-tw/foundry/#guild-war 301
+
+# Transfer alias: GSC/bookmarks /transfer/ → /steam-transfer/
+/transfer/ /steam-transfer/ 301
+/transfer /steam-transfer/ 301

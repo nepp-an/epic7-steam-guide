@@ -22,7 +22,7 @@ Independent, unofficial player guide to Epic Seven on Steam. Not affiliated with
 
 ## Site policy pages
 - About — who operates this unofficial player guide, what tools it offers, and what it is not: https://epicsevensteam.com/about/
-- Privacy — what the site collects, Google AdSense Auto ads, in-page Adsterra 468×60 and footer native units (no popunder or Social Bar), and contact: https://epicsevensteam.com/privacy/
+- Privacy — what the site collects, Google AdSense Auto ads (other networks paused for AdSense review), and contact: https://epicsevensteam.com/privacy/
 - Terms of use — independent unofficial terms, trademarks, acceptable use, advertising, and no official account recovery or sales: https://epicsevensteam.com/terms/
 - Contact — how to reach privacy@epicsevensteam.com, what the site can and cannot help with, and official STOVE/Steam support links: https://epicsevensteam.com/contact/
 These four pages also exist in /ko/, /ja/, /zh-tw/, /th/, /es/, /pt/, /de/, /fr/, and /pl/.

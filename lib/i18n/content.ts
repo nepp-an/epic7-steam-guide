@@ -14470,7 +14470,7 @@ export const CONTENT = {
       "title": "Privacy",
       "meta": "Privacy disclosure for Epic Seven Steam Guide. Contact privacy@epicsevensteam.com.",
       "h1": "Privacy",
-      "updated": "Last updated 2026-12-04",
+      "updated": "Last updated 2026-12-05",
       "p1": "This independent information site (epicsevensteam.com) does not sell accounts, codes, or personal data. Contact mail is routed via Cloudflare Email Routing.",
       "collect_h2": "What we collect",
       "collect": [
@@ -14479,25 +14479,25 @@ export const CONTENT = {
         "We use Google Analytics 4 (GA4) for aggregate traffic measurement (for example page views). We do not collect passwords through analytics.",
         "We have enabled Google AdSense (publisher ca-pub-3175943774981621) on this site. Google and its partners may use cookies or similar technologies to serve ads based on prior visits to this and other sites."
       ],
-      "ads_h2": "Advertising — Google AdSense and Adsterra",
+      "ads_h2": "Advertising — Google AdSense",
       "ads": [
         "Google AdSense is enabled on epicsevensteam.com with publisher ID ca-pub-3175943774981621. Google Auto ads may place ads on pages.",
-        "This site also shows in-page Adsterra units: a 468×60 banner placed after the first useful content on selected pages, and a native unit in the page footer.",
+        "Third-party advertising networks other than Google AdSense (including Adsterra bauval.org / atOptions units) are paused for the current AdSense site-review window and are not loaded on pages.",
         "The authorized Google seller record is published at /ads.txt: google.com, pub-3175943774981621, DIRECT, f08c47fec0942fa0.",
-        "Google, Adsterra, and their partners may use cookies or similar technologies to serve ads based on prior visits. You can opt out of personalized Google advertising in Google Ads Settings (https://adssettings.google.com/) or manage cookies in your browser. Ads do not change our editorial content or the unofficial disclaimer."
+        "Google and its partners may use cookies or similar technologies to serve ads based on prior visits to this and other sites. You can opt out of personalized Google advertising in Google Ads Settings (https://adssettings.google.com/) or via the Digital Advertising Alliance (https://www.aboutads.info/) choices page, or manage cookies in your browser. Ads do not change our editorial content or the unofficial disclaimer."
       ],
       "out_h2": "Outbound links",
       "out": "Links to store.steampowered.com and page.onstove.com are third parties with their own policies.",
       "contact_h2": "Contact",
       "contact": "privacy@epicsevensteam.com receives mail via Cloudflare Email Routing to the site operator. Do not send passwords or payment info.",
       "changes_h2": "Changes to this disclosure",
-      "changes": "This privacy disclosure may be updated. The date at the top of the page is the last update. The advertising section remains the accurate description of Google AdSense Auto ads and the in-page Adsterra units used on this site."
+      "changes": "This privacy disclosure may be updated. The date at the top of the page is the last update. The advertising section remains the accurate description of Google AdSense Auto ads on this site; other ad networks stay paused until the AdSense review window ends."
     },
     "ko": {
       "title": "개인정보",
       "meta": "Epic Seven Steam Guide 개인정보 안내. privacy@epicsevensteam.com.",
       "h1": "개인정보",
-      "updated": "최종 업데이트 2026-12-04",
+      "updated": "최종 업데이트 2026-12-05",
       "p1": "본 비공식 정보 사이트(epicsevensteam.com)는 계정·코드·개인정보를 판매하지 않습니다. 메일은 Cloudflare Email Routing으로 전달됩니다.",
       "collect_h2": "수집 항목",
       "collect": [
@@ -14506,25 +14506,25 @@ export const CONTENT = {
         "Google Analytics 4(GA4)로 집계 트래픽(예: 페이지뷰)을 측정합니다. 분석으로 비밀번호를 수집하지 않습니다.",
         "본 사이트에는 Google AdSense(게시자 ca-pub-3175943774981621)가 활성화되어 있습니다. Google과 파트너는 이전 방문 기록을 바탕으로 광고를 게재하기 위해 쿠키 등을 사용할 수 있습니다."
       ],
-      "ads_h2": "광고 — Google AdSense와 Adsterra",
+      "ads_h2": "광고 — Google AdSense",
       "ads": [
         "epicsevensteam.com에는 게시자 ID ca-pub-3175943774981621로 Google AdSense가 활성화되어 있습니다. Google Auto ads가 페이지에 광고를 배치할 수 있습니다.",
-        "본 사이트는 페이지 내 Adsterra 광고도 표시합니다. 일부 페이지에서 첫 유용한 본문 뒤에 468×60 배너를, 페이지 하단 푸터에 네이티브 유닛을 둡니다.",
-        "승인된 Google 판매자 정보는 /ads.txt에 게시되어 있습니다: google.com, pub-3175943774981621, DIRECT, f08c47fec0942fa0.",
-        "Google, Adsterra 및 파트너는 이전 방문 기록을 바탕으로 광고를 게재하기 위해 쿠키 등을 사용할 수 있습니다. Google 광고 설정(https://adssettings.google.com/)에서 맞춤 광고를 끄거나 브라우저에서 쿠키를 관리할 수 있습니다. 광고는 비공식 고지와 편집 내용에 영향을 주지 않습니다."
+        "Google AdSense 외의 제3자 광고 네트워크(Adsterra bauval.org / atOptions 포함)는 현재 AdSense 사이트 심사 기간 동안 일시 중지되어 페이지에 로드되지 않습니다.",
+        "승인된 Google 판매자 기록은 /ads.txt에 게시됩니다: google.com, pub-3175943774981621, DIRECT, f08c47fec0942fa0.",
+        "Google과 파트너는 이전 방문 기록을 바탕으로 광고를 게재하기 위해 쿠키 등을 사용할 수 있습니다. Google 광고 설정(https://adssettings.google.com/) 또는 Digital Advertising Alliance(https://www.aboutads.info/)에서 맞춤 광고를 끄거나 브라우저에서 쿠키를 관리할 수 있습니다. 광고는 비공식 고지와 편집 내용에 영향을 주지 않습니다."
       ],
       "out_h2": "외부 링크",
       "out": "Steam 스토어·STOVE는 각사 정책을 따릅니다.",
       "contact_h2": "연락",
       "contact": "privacy@epicsevensteam.com 는 Cloudflare Email Routing으로 운영자에게 전달됩니다. 비밀번호·결제정보 금지.",
       "changes_h2": "이 안내의 변경",
-      "changes": "이 개인정보 안내는 갱신될 수 있습니다. 페이지 상단의 날짜가 마지막 업데이트입니다. 광고 절은 본 사이트에서 사용하는 Google AdSense Auto ads와 페이지 내 Adsterra 유닛에 대한 정확한 설명입니다."
+      "changes": "본 개인정보 안내는 업데이트될 수 있습니다. 페이지 상단 날짜가 최종 업데이트입니다. 광고 섹션은 본 사이트의 Google AdSense Auto ads를 정확히 설명하며, 다른 광고 네트워크는 AdSense 심사가 끝날 때까지 일시 중지 상태를 유지합니다."
     },
     "ja": {
       "title": "プライバシー",
       "meta": "Epic Seven Steam Guideのプライバシー。privacy@epicsevensteam.com。",
       "h1": "プライバシー",
-      "updated": "最終更新 2026-12-04",
+      "updated": "最終更新 2026-12-05",
       "p1": "本非公式サイト（epicsevensteam.com）は垢・コード・個人情報を販売しません。メールはCloudflare Email Routingで転送されます。",
       "collect_h2": "収集するもの",
       "collect": [
@@ -14533,25 +14533,25 @@ export const CONTENT = {
         "Google Analytics 4（GA4）で集計トラフィック（例：ページビュー）を計測します。解析でパスワードは収集しません。",
         "本サイトでは Google AdSense（パブリッシャー ca-pub-3175943774981621）を有効にしています。Google とそのパートナーは、過去の訪問履歴に基づく広告配信のために Cookie 等を使用することがあります。"
       ],
-      "ads_h2": "広告 — Google AdSense と Adsterra",
+      "ads_h2": "広告 — Google AdSense",
       "ads": [
-        "epicsevensteam.com ではパブリッシャー ID ca-pub-3175943774981621 で Google AdSense を有効にしています。Google Auto ads によりページに広告が配置される場合があります。",
-        "当サイトではページ内の Adsterra 枠も表示します。一部ページでは最初の有用な本文の後に 468×60 バナーを、フッターにネイティブユニットを置いています。",
-        "承認済みの Google 販売者情報は /ads.txt に公開しています：google.com, pub-3175943774981621, DIRECT, f08c47fec0942fa0。",
-        "Google、Adsterra およびそのパートナーは、過去の訪問履歴に基づく広告配信のため Cookie 等を使用することがあります。Google 広告設定（https://adssettings.google.com/）でパーソナライズ広告を無効にするか、ブラウザで Cookie を管理できます。広告は非公式の注意書きや編集内容には影響しません。"
+        "epicsevensteam.com ではパブリッシャー ID ca-pub-3175943774981621 で Google AdSense が有効です。Google Auto ads がページに広告を配置することがあります。",
+        "Google AdSense 以外の第三者広告ネットワーク（Adsterra bauval.org / atOptions を含む）は、現在の AdSense サイトレビュー期間中は一時停止され、ページに読み込まれません。",
+        "認可された Google 販売者記録は /ads.txt に掲載されています: google.com, pub-3175943774981621, DIRECT, f08c47fec0942fa0。",
+        "Google およびそのパートナーは、過去の訪問履歴に基づく広告配信のため Cookie 等を使用することがあります。Google 広告設定（https://adssettings.google.com/）または Digital Advertising Alliance（https://www.aboutads.info/）でパーソナライズ広告を無効にするか、ブラウザで Cookie を管理できます。広告は非公式の注意書きや編集内容には影響しません。"
       ],
       "out_h2": "外部リンク",
       "out": "Steamストア・STOVEは各社ポリシーに従います。",
       "contact_h2": "連絡",
       "contact": "privacy@epicsevensteam.com は Cloudflare Email Routing で運営へ転送されます。パスワードや決済情報は送らないでください。",
       "changes_h2": "この説明の変更",
-      "changes": "このプライバシーの説明は更新されることがあります。ページ上部の日付が最終更新日です。広告の節は、本サイトで使用している Google AdSense Auto ads とページ内 Adsterra ユニットの正確な説明です。"
+      "changes": "本プライバシー開示は更新されることがあります。ページ上部の日付が最終更新です。広告セクションは本サイトの Google AdSense Auto ads を正確に説明し、他の広告ネットワークは AdSense レビューが終わるまで一時停止のままです。"
     },
     "zh-tw": {
       "title": "隱私權",
       "meta": "Epic Seven Steam Guide 隱私說明。聯絡 privacy@epicsevensteam.com。",
       "h1": "隱私權",
-      "updated": "最後更新 2026-12-04",
+      "updated": "最後更新 2026-12-05",
       "p1": "本非官方資訊站（epicsevensteam.com）不販售帳號、序號或個資。郵件經 Cloudflare Email Routing 轉寄。",
       "collect_h2": "我們收集什麼",
       "collect": [
@@ -14560,25 +14560,25 @@ export const CONTENT = {
         "我們使用 Google Analytics 4（GA4）做彙總流量統計（例如瀏覽頁面）。分析不會收集密碼。",
         "本站已啟用 Google AdSense（發布商 ca-pub-3175943774981621）。Google 及其合作夥伴可能使用 Cookie 等技術，根據先前的造訪記錄放送廣告。"
       ],
-      "ads_h2": "廣告 — Google AdSense 與 Adsterra",
+      "ads_h2": "廣告 — Google AdSense",
       "ads": [
-        "epicsevensteam.com 已啟用 Google AdSense（發布商 ID ca-pub-3175943774981621）。Google Auto ads 可能自動在頁面放置廣告。",
-        "本站也會顯示頁內 Adsterra 單元：部分頁面在第一段有用內容之後放置 468×60 橫幅，並在頁尾放置原生廣告單元。",
-        "已於 /ads.txt 發布授權的 Google 賣方記錄：google.com, pub-3175943774981621, DIRECT, f08c47fec0942fa0。",
-        "Google、Adsterra 及其夥伴可能使用 Cookie 等技術，根據先前的造訪記錄放送廣告。你可在 Google 廣告設定（https://adssettings.google.com/）停用個人化廣告，或於瀏覽器管理 Cookie。廣告不影響本站的非官方聲明與編輯內容。"
+        "epicsevensteam.com 已啟用 Google AdSense（發布商 ID ca-pub-3175943774981621）。Google Auto ads 可能在頁面放置廣告。",
+        "Google AdSense 以外的第三方廣告網路（含 Adsterra bauval.org / atOptions）在目前 AdSense 網站審核期間已暫停，不會載入到頁面。",
+        "授權的 Google 銷售方紀錄公布於 /ads.txt：google.com, pub-3175943774981621, DIRECT, f08c47fec0942fa0。",
+        "Google 及其夥伴可能使用 Cookie 等技術，根據先前的造訪記錄放送廣告。你可在 Google 廣告設定（https://adssettings.google.com/）或 Digital Advertising Alliance（https://www.aboutads.info/）停用個人化廣告，或於瀏覽器管理 Cookie。廣告不影響本站的非官方聲明與編輯內容。"
       ],
       "out_h2": "外連",
       "out": "Steam 商店與 STOVE 為第三方，適用其各自政策。",
       "contact_h2": "聯絡",
       "contact": "privacy@epicsevensteam.com 經 Cloudflare Email Routing 轉寄至站長。請勿寄密碼或付款資訊。",
       "changes_h2": "本說明的變更",
-      "changes": "本隱私說明可能更新。頁面頂端日期為最後更新。廣告一節仍是本站所使用 Google AdSense Auto ads 與頁內 Adsterra 單元的正確說明。"
+      "changes": "本隱私說明可能更新。頁面頂部日期為最後更新時間。廣告章節正確描述本站的 Google AdSense Auto ads；其他廣告網路在 AdSense 審核結束前維持暫停。"
     },
     "th": {
       "title": "ความเป็นส่วนตัว",
       "meta": "ประกาศความเป็นส่วนตัวของ Epic Seven Steam Guide ติดต่อ privacy@epicsevensteam.com",
       "h1": "ความเป็นส่วนตัว",
-      "updated": "อัปเดตล่าสุด 2026-12-04",
+      "updated": "อัปเดตล่าสุด 2026-12-05",
       "p1": "เว็บข้อมูลอิสระนี้ (epicsevensteam.com) ไม่ขายบัญชี โค้ด หรือข้อมูลส่วนบุคคล จดหมายติดต่อถูกส่งต่อผ่าน Cloudflare Email Routing",
       "collect_h2": "ข้อมูลที่เราเก็บ",
       "collect": [
@@ -14587,25 +14587,25 @@ export const CONTENT = {
         "เราใช้ Google Analytics 4 (GA4) เพื่อวัดปริมาณการเข้าชมแบบภาพรวม (เช่น จำนวนการดูหน้า) เราไม่เก็บรหัสผ่านผ่านระบบวิเคราะห์",
         "เราเปิดใช้ Google AdSense (publisher ca-pub-3175943774981621) บนเว็บไซต์นี้ Google และพาร์ตเนอร์อาจใช้คุกกี้หรือเทคโนโลยีที่คล้ายกันเพื่อแสดงโฆษณาตามการเข้าชมก่อนหน้าของเว็บนี้และเว็บอื่น"
       ],
-      "ads_h2": "โฆษณา — Google AdSense และ Adsterra",
+      "ads_h2": "โฆษณา — Google AdSense",
       "ads": [
-        "Google AdSense เปิดใช้งานบน epicsevensteam.com ด้วย publisher ID ca-pub-3175943774981621 โฆษณาอัตโนมัติของ Google อาจแสดงบนหน้าเว็บ",
-        "เว็บนี้ยังแสดงหน่วยโฆษณา Adsterra ในหน้า: แบนเนอร์ 468×60 หลังเนื้อหาที่มีประโยชน์แรกในบางหน้า และหน่วยเนทีฟที่ส่วนท้ายหน้า",
+        "epicsevensteam.com เปิดใช้ Google AdSense ด้วยรหัสผู้เผยแพร่ ca-pub-3175943774981621 Google Auto ads อาจวางโฆษณาบนหน้า",
+        "เครือข่ายโฆษณาบุคคลที่สามนอกเหนือจาก Google AdSense (รวม Adsterra bauval.org / atOptions) ถูกหยุดชั่วคราวในช่วงตรวจทานไซต์ AdSense และไม่ได้โหลดบนหน้า",
         "บันทึกผู้ขาย Google ที่ได้รับอนุญาตเผยแพร่ที่ /ads.txt: google.com, pub-3175943774981621, DIRECT, f08c47fec0942fa0",
-        "Google, Adsterra และพาร์ตเนอร์อาจใช้คุกกี้หรือเทคโนโลยีที่คล้ายกันเพื่อแสดงโฆษณาตามการเข้าชมก่อนหน้า คุณสามารถเลือกไม่รับโฆษณาเฉพาะบุคคลของ Google ได้ในการตั้งค่าโฆษณาของ Google (https://adssettings.google.com/) หรือจัดการคุกกี้ในเบราว์เซอร์ โฆษณาไม่ส่งผลต่อเนื้อหาบทบรรณาธิการหรือข้อความปฏิเสธความรับผิดว่าไม่เป็นทางการ"
+        "Google และพาร์ตเนอร์อาจใช้คุกกี้หรือเทคโนโลยีที่คล้ายกันเพื่อแสดงโฆษณาตามการเข้าชมก่อนหน้า คุณสามารถเลือกไม่รับโฆษณาเฉพาะบุคคลของ Google ได้ในการตั้งค่าโฆษณาของ Google (https://adssettings.google.com/) หรือหน้าตัวเลือก Digital Advertising Alliance (https://www.aboutads.info/) หรือจัดการคุกกี้ในเบราว์เซอร์ โฆษณาไม่ส่งผลต่อเนื้อหาบทบรรณาธิการหรือข้อความปฏิเสธความรับผิดว่าไม่เป็นทางการ"
       ],
       "out_h2": "ลิงก์ออกภายนอก",
       "out": "ลิงก์ไปยัง store.steampowered.com และ page.onstove.com เป็นบุคคลที่สามที่มีนโยบายของตนเอง",
       "contact_h2": "ติดต่อ",
       "contact": "privacy@epicsevensteam.com รับจดหมายผ่าน Cloudflare Email Routing ส่งถึงผู้ดูแลเว็บไซต์ อย่าส่งรหัสผ่านหรือข้อมูลการชำระเงิน",
       "changes_h2": "การเปลี่ยนแปลงคำชี้แจงนี้",
-      "changes": "คำชี้แจงความเป็นส่วนตัวนี้อาจถูกอัปเดต วันที่ด้านบนของหน้าคือการอัปเดตล่าสุด ส่วนโฆษณายังคงเป็นคำอธิบายที่ถูกต้องของ Google AdSense Auto ads และหน่วย Adsterra ในหน้าที่ใช้บนเว็บนี้"
+      "changes": "คำชี้แจงความเป็นส่วนตัวนี้อาจมีการอัปเดต วันที่ด้านบนของหน้าคือการอัปเดตล่าสุด ส่วนโฆษณาอธิบาย Google AdSense Auto ads บนไซต์นี้อย่างถูกต้อง และเครือข่ายโฆษณาอื่นยังหยุดชั่วคราวจนกว่าการตรวจทาน AdSense จะสิ้นสุด"
     },
     "es": {
       "title": "Privacidad",
       "meta": "Aviso de privacidad de Epic Seven Steam Guide. Contacto: privacy@epicsevensteam.com.",
       "h1": "Privacidad",
-      "updated": "Última actualización: 2026-12-04",
+      "updated": "Última actualización 2026-12-05",
       "p1": "Este sitio de información independiente (epicsevensteam.com) no vende cuentas, códigos ni datos personales. El correo de contacto se enruta mediante Cloudflare Email Routing.",
       "collect_h2": "Qué recopilamos",
       "collect": [
@@ -14614,25 +14614,25 @@ export const CONTENT = {
         "Usamos Google Analytics 4 (GA4) para medir el tráfico de forma agregada (por ejemplo, páginas vistas). No recopilamos contraseñas mediante las analíticas.",
         "Hemos activado Google AdSense (editor ca-pub-3175943774981621) en este sitio. Google y sus socios pueden usar cookies o tecnologías similares para mostrar anuncios basados en visitas anteriores a este y otros sitios."
       ],
-      "ads_h2": "Publicidad — Google AdSense y Adsterra",
+      "ads_h2": "Publicidad — Google AdSense",
       "ads": [
-        "Google AdSense está activado en epicsevensteam.com con el ID de editor ca-pub-3175943774981621. Los anuncios automáticos de Google pueden colocar anuncios en las páginas.",
-        "Este sitio también muestra unidades Adsterra en la página: un banner de 468×60 después del primer contenido útil en páginas seleccionadas, y una unidad nativa en el pie de página.",
-        "El registro de vendedor autorizado de Google se publica en /ads.txt: google.com, pub-3175943774981621, DIRECT, f08c47fec0942fa0.",
-        "Google, Adsterra y sus socios pueden usar cookies o tecnologías similares para mostrar anuncios basados en visitas anteriores. Puedes desactivar la publicidad personalizada de Google en la Configuración de anuncios de Google (https://adssettings.google.com/) o gestionar las cookies en tu navegador. Los anuncios no cambian nuestro contenido editorial ni el aviso de no oficialidad."
+        "Google AdSense está activado en epicsevensteam.com con el ID de editor ca-pub-3175943774981621. Google Auto ads puede colocar anuncios en las páginas.",
+        "Las redes publicitarias de terceros distintas de Google AdSense (incluido Adsterra bauval.org / atOptions) están en pausa durante la ventana de revisión del sitio de AdSense y no se cargan en las páginas.",
+        "El registro autorizado de vendedor de Google se publica en /ads.txt: google.com, pub-3175943774981621, DIRECT, f08c47fec0942fa0.",
+        "Google y sus socios pueden usar cookies o tecnologías similares para mostrar anuncios según visitas previas a este y otros sitios. Puede optar por no recibir publicidad personalizada de Google en la Configuración de anuncios de Google (https://adssettings.google.com/) o en la página de opciones de Digital Advertising Alliance (https://www.aboutads.info/), o gestionar las cookies en el navegador. Los anuncios no cambian el contenido editorial ni el aviso de guía no oficial."
       ],
       "out_h2": "Enlaces externos",
       "out": "Los enlaces a store.steampowered.com y page.onstove.com son de terceros con sus propias políticas.",
       "contact_h2": "Contacto",
       "contact": "privacy@epicsevensteam.com recibe correo mediante Cloudflare Email Routing para el operador del sitio. No envíes contraseñas ni información de pago.",
       "changes_h2": "Cambios en esta divulgación",
-      "changes": "Esta divulgación de privacidad puede actualizarse. La fecha de la parte superior de la página es la última actualización. La sección de publicidad sigue siendo la descripción precisa de los anuncios automáticos de Google AdSense y de las unidades Adsterra en la página usadas en este sitio."
+      "changes": "Esta divulgación de privacidad puede actualizarse. La fecha en la parte superior es la última actualización. La sección de publicidad describe con exactitud Google AdSense Auto ads en este sitio; otras redes permanecen en pausa hasta que termine la revisión de AdSense."
     },
     "pt": {
       "title": "Privacidade",
       "meta": "Aviso de privacidade do Epic Seven Steam Guide. Contato: privacy@epicsevensteam.com.",
       "h1": "Privacidade",
-      "updated": "Última atualização: 2026-12-04",
+      "updated": "Última atualização 2026-12-05",
       "p1": "Este site de informação independente (epicsevensteam.com) não vende contas, códigos nem dados pessoais. O e-mail de contato é encaminhado via Cloudflare Email Routing.",
       "collect_h2": "O que coletamos",
       "collect": [
@@ -14641,25 +14641,25 @@ export const CONTENT = {
         "Usamos o Google Analytics 4 (GA4) para medir o tráfego de forma agregada (por exemplo, visualizações de página). Não coletamos senhas por meio das análises.",
         "Ativamos o Google AdSense (ID de publicador ca-pub-3175943774981621) neste site. O Google e seus parceiros podem usar cookies ou tecnologias semelhantes para exibir anúncios com base em visitas anteriores a este e a outros sites."
       ],
-      "ads_h2": "Publicidade — Google AdSense e Adsterra",
+      "ads_h2": "Publicidade — Google AdSense",
       "ads": [
-        "O Google AdSense está ativado em epicsevensteam.com com o ID de publicador ca-pub-3175943774981621. Os anúncios automáticos do Google podem ser exibidos nas páginas.",
-        "Este site também exibe unidades Adsterra na página: um banner 468×60 depois do primeiro conteúdo útil em páginas selecionadas, e uma unidade nativa no rodapé.",
-        "O registro de vendedor autorizado do Google é publicado em /ads.txt: google.com, pub-3175943774981621, DIRECT, f08c47fec0942fa0.",
-        "O Google, a Adsterra e seus parceiros podem usar cookies ou tecnologias semelhantes para exibir anúncios com base em visitas anteriores. Você pode desativar a publicidade personalizada do Google nas Configurações de anúncios do Google (https://adssettings.google.com/) ou gerenciar os cookies no navegador. Os anúncios não alteram nosso conteúdo editorial nem o aviso de que o site não é oficial."
+        "O Google AdSense está ativado em epicsevensteam.com com o ID de editor ca-pub-3175943774981621. O Google Auto ads pode colocar anúncios nas páginas.",
+        "Redes publicitárias de terceiros diferentes do Google AdSense (incluindo Adsterra bauval.org / atOptions) estão em pausa durante a janela de revisão do site do AdSense e não são carregadas nas páginas.",
+        "O registo autorizado de vendedor Google está publicado em /ads.txt: google.com, pub-3175943774981621, DIRECT, f08c47fec0942fa0.",
+        "A Google e os seus parceiros podem usar cookies ou tecnologias semelhantes para veicular anúncios com base em visitas anteriores a este e a outros sites. Pode optar por não receber publicidade personalizada da Google nas Definições de anúncios da Google (https://adssettings.google.com/) ou na página de opções da Digital Advertising Alliance (https://www.aboutads.info/), ou gerir cookies no browser. Os anúncios não alteram o conteúdo editorial nem o aviso de guia não oficial."
       ],
       "out_h2": "Links externos",
       "out": "Links para store.steampowered.com e page.onstove.com são de terceiros e têm suas próprias políticas.",
       "contact_h2": "Contato",
       "contact": "privacy@epicsevensteam.com recebe e-mails via Cloudflare Email Routing para o operador do site. Não envie senhas nem informações de pagamento.",
       "changes_h2": "Alterações nesta divulgação",
-      "changes": "Esta divulgação de privacidade pode ser atualizada. A data no topo da página é a última atualização. A seção de publicidade permanece a descrição precisa dos anúncios automáticos do Google AdSense e das unidades Adsterra na página usadas neste site."
+      "changes": "Esta divulgação de privacidade pode ser atualizada. A data no topo da página é a última atualização. A secção de publicidade descreve corretamente o Google AdSense Auto ads neste site; outras redes permanecem em pausa até ao fim da revisão do AdSense."
     },
     "de": {
       "title": "Datenschutz",
       "meta": "Datenschutzhinweise für den Epic Seven Steam Guide. Kontakt: privacy@epicsevensteam.com.",
       "h1": "Datenschutz",
-      "updated": "Zuletzt aktualisiert 2026-12-04",
+      "updated": "Zuletzt aktualisiert 2026-12-05",
       "p1": "Diese unabhängige Infoseite (epicsevensteam.com) verkauft keine Accounts, Codes oder personenbezogenen Daten. Kontaktmails werden über Cloudflare Email Routing geleitet.",
       "collect_h2": "Was wir erheben",
       "collect": [
@@ -14668,25 +14668,25 @@ export const CONTENT = {
         "Wir nutzen Google Analytics 4 (GA4) zur aggregierten Traffic-Messung (zum Beispiel Seitenaufrufe). Über die Analyse erheben wir keine Passwörter.",
         "Wir haben Google AdSense (Publisher ca-pub-3175943774981621) auf dieser Seite aktiviert. Google und seine Partner können Cookies oder ähnliche Technologien verwenden, um Anzeigen basierend auf früheren Besuchen dieser und anderer Seiten auszuspielen."
       ],
-      "ads_h2": "Werbung — Google AdSense und Adsterra",
+      "ads_h2": "Werbung — Google AdSense",
       "ads": [
-        "Google AdSense ist auf epicsevensteam.com mit der Publisher-ID ca-pub-3175943774981621 aktiviert. Automatische Google-Anzeigen können Anzeigen auf Seiten platzieren.",
-        "Diese Seite zeigt außerdem seiteninterne Adsterra-Einheiten: ein 468×60-Banner nach dem ersten nützlichen Inhalt auf ausgewählten Seiten sowie eine Native-Unit in der Fußzeile.",
-        "Der Eintrag zum autorisierten Google-Verkäufer ist unter /ads.txt veröffentlicht: google.com, pub-3175943774981621, DIRECT, f08c47fec0942fa0.",
-        "Google, Adsterra und ihre Partner können Cookies oder ähnliche Technologien verwenden, um Anzeigen basierend auf früheren Besuchen auszuspielen. Du kannst personalisierte Google-Werbung in den Google Ads-Einstellungen (https://adssettings.google.com/) deaktivieren oder Cookies in deinem Browser verwalten. Anzeigen ändern nichts an unseren redaktionellen Inhalten oder dem Hinweis, dass dies eine inoffizielle Seite ist."
+        "Google AdSense ist auf epicsevensteam.com mit der Publisher-ID ca-pub-3175943774981621 aktiviert. Google Auto ads können Anzeigen auf Seiten platzieren.",
+        "Drittanbieter-Werbenetzwerke außer Google AdSense (einschließlich Adsterra bauval.org / atOptions) sind während des aktuellen AdSense-Site-Review pausiert und werden nicht geladen.",
+        "Der autorisierte Google-Verkäufereintrag ist unter /ads.txt veröffentlicht: google.com, pub-3175943774981621, DIRECT, f08c47fec0942fa0.",
+        "Google und Partner können Cookies oder ähnliche Technologien verwenden, um Anzeigen basierend auf früheren Besuchen dieser und anderer Websites auszuspielen. Personalisierte Google-Werbung können Sie in den Google-Anzeigeneinstellungen (https://adssettings.google.com/) oder auf der Choices-Seite der Digital Advertising Alliance (https://www.aboutads.info/) deaktivieren bzw. Cookies im Browser verwalten. Anzeigen ändern weder redaktionelle Inhalte noch den inoffiziellen Hinweis."
       ],
       "out_h2": "Externe Links",
       "out": "Links zu store.steampowered.com und page.onstove.com führen zu Dritten mit eigenen Richtlinien.",
       "contact_h2": "Kontakt",
       "contact": "privacy@epicsevensteam.com erhält Mails über Cloudflare Email Routing an den Seitenbetreiber. Sende keine Passwörter oder Zahlungsinformationen.",
       "changes_h2": "Änderungen dieser Erklärung",
-      "changes": "Diese Datenschutzerklärung kann aktualisiert werden. Das Datum oben auf der Seite ist die letzte Aktualisierung. Der Abschnitt zur Werbung bleibt die zutreffende Beschreibung der automatischen Google-AdSense-Anzeigen und der seiteninternen Adsterra-Einheiten auf dieser Seite."
+      "changes": "Diese Datenschutzangabe kann aktualisiert werden. Das Datum oben auf der Seite ist die letzte Aktualisierung. Der Werbeabschnitt beschreibt korrekt Google AdSense Auto ads auf dieser Website; andere Netzwerke bleiben bis zum Ende der AdSense-Prüfung pausiert."
     },
     "fr": {
       "title": "Confidentialité",
       "meta": "Informations de confidentialité pour Epic Seven Steam Guide. Contact : privacy@epicsevensteam.com.",
       "h1": "Confidentialité",
-      "updated": "Dernière mise à jour : 2026-12-04",
+      "updated": "Dernière mise à jour 2026-12-05",
       "p1": "Ce site d'information indépendant (epicsevensteam.com) ne vend ni comptes, ni codes, ni données personnelles. Les messages de contact sont acheminés via Cloudflare Email Routing.",
       "collect_h2": "Ce que nous collectons",
       "collect": [
@@ -14695,25 +14695,25 @@ export const CONTENT = {
         "Nous utilisons Google Analytics 4 (GA4) pour mesurer le trafic de façon agrégée (par exemple les pages vues). Nous ne collectons pas de mots de passe via les outils d'analyse.",
         "Nous avons activé Google AdSense (éditeur ca-pub-3175943774981621) sur ce site. Google et ses partenaires peuvent utiliser des cookies ou des technologies similaires pour diffuser des annonces en fonction de vos visites précédentes sur ce site et d'autres sites."
       ],
-      "ads_h2": "Publicité — Google AdSense et Adsterra",
+      "ads_h2": "Publicité — Google AdSense",
       "ads": [
-        "Google AdSense est activé sur epicsevensteam.com avec l'ID éditeur ca-pub-3175943774981621. Les annonces automatiques de Google peuvent placer des publicités sur les pages.",
-        "Ce site affiche aussi des unités Adsterra dans la page : une bannière 468×60 après le premier contenu utile sur certaines pages, et une unité native dans le pied de page.",
-        "L'enregistrement du vendeur Google autorisé est publié sur /ads.txt : google.com, pub-3175943774981621, DIRECT, f08c47fec0942fa0.",
-        "Google, Adsterra et leurs partenaires peuvent utiliser des cookies ou des technologies similaires pour diffuser des annonces en fonction de vos visites précédentes. Vous pouvez désactiver la publicité personnalisée Google dans les Paramètres des annonces Google (https://adssettings.google.com/) ou gérer les cookies dans votre navigateur. Les publicités ne modifient ni notre contenu éditorial ni l'avertissement de non-officialité."
+        "Google AdSense est activé sur epicsevensteam.com avec l’ID éditeur ca-pub-3175943774981621. Google Auto ads peut placer des annonces sur les pages.",
+        "Les réseaux publicitaires tiers autres que Google AdSense (y compris Adsterra bauval.org / atOptions) sont en pause pendant la fenêtre de révision AdSense du site et ne sont pas chargés sur les pages.",
+        "L’enregistrement vendeur Google autorisé est publié sur /ads.txt : google.com, pub-3175943774981621, DIRECT, f08c47fec0942fa0.",
+        "Google et ses partenaires peuvent utiliser des cookies ou technologies similaires pour diffuser des annonces selon les visites antérieures sur ce site et d’autres. Vous pouvez désactiver la publicité personnalisée Google dans les Paramètres des annonces Google (https://adssettings.google.com/) ou via la page de choix de la Digital Advertising Alliance (https://www.aboutads.info/), ou gérer les cookies dans le navigateur. Les annonces ne modifient ni le contenu éditorial ni l’avertissement de guide non officiel."
       ],
       "out_h2": "Liens sortants",
       "out": "Les liens vers store.steampowered.com et page.onstove.com renvoient à des tiers ayant leurs propres politiques.",
       "contact_h2": "Contact",
       "contact": "privacy@epicsevensteam.com reçoit les messages via Cloudflare Email Routing, transmis à l'opérateur du site. N'envoyez pas de mots de passe ni d'informations de paiement.",
       "changes_h2": "Modifications de cette information",
-      "changes": "Cette information de confidentialité peut être mise à jour. La date en haut de la page est celle de la dernière mise à jour. La section publicité reste la description exacte des annonces automatiques Google AdSense et des unités Adsterra dans la page utilisées sur ce site."
+      "changes": "Cette divulgation de confidentialité peut être mise à jour. La date en haut de la page est la dernière mise à jour. La section publicité décrit correctement Google AdSense Auto ads sur ce site ; les autres réseaux restent en pause jusqu’à la fin de la révision AdSense."
     },
     "pl": {
       "title": "Prywatność",
       "meta": "Informacja o prywatności Epic Seven Steam Guide. Kontakt: privacy@epicsevensteam.com.",
       "h1": "Prywatność",
-      "updated": "Ostatnia aktualizacja 2026-12-04",
+      "updated": "Ostatnia aktualizacja 2026-12-05",
       "p1": "Ta niezależna strona informacyjna (epicsevensteam.com) nie sprzedaje kont, kodów ani danych osobowych. Poczta kontaktowa jest kierowana przez Cloudflare Email Routing.",
       "collect_h2": "Co zbieramy",
       "collect": [
@@ -14722,19 +14722,19 @@ export const CONTENT = {
         "Używamy Google Analytics 4 (GA4) do zbiorczego pomiaru ruchu (np. odsłon). Nie zbieramy haseł przez analitykę.",
         "Włączyliśmy Google AdSense (wydawca ca-pub-3175943774981621) na tej stronie. Google i jego partnerzy mogą używać plików cookie lub podobnych technologii, aby wyświetlać reklamy na podstawie wcześniejszych odwiedzin tej i innych stron."
       ],
-      "ads_h2": "Reklamy — Google AdSense i Adsterra",
+      "ads_h2": "Reklama — Google AdSense",
       "ads": [
-        "Google AdSense jest włączone na epicsevensteam.com z identyfikatorem wydawcy ca-pub-3175943774981621. Automatyczne reklamy Google mogą umieszczać reklamy na stronach.",
-        "Ta strona pokazuje także jednostki Adsterra w treści: baner 468×60 po pierwszej przydatnej treści na wybranych stronach oraz jednostkę natywną w stopce.",
-        "Zapis autoryzowanego sprzedawcy Google jest publikowany w /ads.txt: google.com, pub-3175943774981621, DIRECT, f08c47fec0942fa0.",
-        "Google, Adsterra i ich partnerzy mogą używać plików cookie lub podobnych technologii, aby wyświetlać reklamy na podstawie wcześniejszych odwiedzin. Możesz zrezygnować ze spersonalizowanych reklam Google w Ustawieniach reklam Google (https://adssettings.google.com/) lub zarządzać plikami cookie w przeglądarce. Reklamy nie zmieniają naszych treści redakcyjnych ani zastrzeżenia o nieoficjalności."
+        "Google AdSense jest włączony na epicsevensteam.com z identyfikatorem wydawcy ca-pub-3175943774981621. Google Auto ads może umieszczać reklamy na stronach.",
+        "Sieci reklamowe innych firm niż Google AdSense (w tym Adsterra bauval.org / atOptions) są wstrzymane na czas przeglądu witryny AdSense i nie są ładowane na stronach.",
+        "Autoryzowany wpis sprzedawcy Google jest opublikowany pod /ads.txt: google.com, pub-3175943774981621, DIRECT, f08c47fec0942fa0.",
+        "Google i partnerzy mogą używać plików cookie lub podobnych technologii do wyświetlania reklam na podstawie wcześniejszych wizyt na tej i innych witrynach. Spersonalizowane reklamy Google można wyłączyć w Ustawieniach reklam Google (https://adssettings.google.com/) lub na stronie wyborów Digital Advertising Alliance (https://www.aboutads.info/), albo zarządzać plikami cookie w przeglądarce. Reklamy nie zmieniają treści redakcyjnej ani zastrzeżenia o nieoficjalnym poradniku."
       ],
       "out_h2": "Linki zewnętrzne",
       "out": "Linki do store.steampowered.com i page.onstove.com to strony trzecie z własnymi politykami.",
       "contact_h2": "Kontakt",
       "contact": "privacy@epicsevensteam.com otrzymuje pocztę przez Cloudflare Email Routing do operatora strony. Nie wysyłaj haseł ani danych płatności.",
       "changes_h2": "Zmiany tej informacji",
-      "changes": "Ta informacja o prywatności może być aktualizowana. Data na górze strony to ostatnia aktualizacja. Sekcja reklam pozostaje dokładnym opisem automatycznych reklam Google AdSense i jednostek Adsterra w treści używanych na tej stronie."
+      "changes": "To ujawnienie prywatności może być aktualizowane. Data na górze strony to ostatnia aktualizacja. Sekcja reklam dokładnie opisuje Google AdSense Auto ads na tej witrynie; inne sieci pozostają wstrzymane do końca przeglądu AdSense."
     }
   },
   "/terms/": {
@@ -14776,9 +14776,8 @@ export const CONTENT = {
         ],
         "ads_h2": "Advertising",
         "ads": [
-          "The site is free to read and may display advertising, described in the Privacy policy.",
-          "Google AdSense Auto ads (publisher ca-pub-3175943774981621) may place ads on pages. The site also shows in-page Adsterra units: a 468×60 banner after the first useful content on selected pages, and a native unit in the page footer.",
-          "This site does not use Adsterra popunder or Social Bar. Ads do not change editorial content or the unofficial disclaimer. The authorized Google seller record is published at /ads.txt."
+          "Google AdSense Auto ads (publisher ca-pub-3175943774981621) may place ads on pages. Third-party networks other than Google AdSense (including Adsterra 468×60 and footer native units) are paused for the AdSense site-review window and are not loaded.",
+          "Ads do not change editorial content or the unofficial disclaimer. The authorized Google seller record is published at /ads.txt."
         ],
         "warranty_h2": "No warranty",
         "warranty": [
@@ -14829,9 +14828,8 @@ export const CONTENT = {
         ],
         "ads_h2": "광고",
         "ads": [
-          "본 사이트는 무료로 읽을 수 있으며, 광고가 표시될 수 있습니다. 자세한 내용은 개인정보 페이지를 보세요.",
-          "Google AdSense Auto ads(게시자 ca-pub-3175943774981621)가 페이지에 광고를 배치할 수 있습니다. 본 사이트는 페이지 내 Adsterra 유닛도 표시합니다. 일부 페이지에서 첫 유용한 본문 뒤에 468×60 배너를, 페이지 하단 푸터에 네이티브 유닛을 둡니다.",
-          "본 사이트는 Adsterra popunder나 Social Bar를 사용하지 않습니다. 광고는 편집 내용과 비공식 고지를 바꾸지 않습니다. 승인된 Google 판매자 기록은 /ads.txt에 게시되어 있습니다."
+          "Google AdSense Auto ads(게시자 ca-pub-3175943774981621)가 페이지에 광고를 배치할 수 있습니다. Google AdSense 외 제3자 네트워크(Adsterra 468×60 및 푸터 네이티브 포함)는 AdSense 사이트 심사 기간 동안 일시 중지되어 로드되지 않습니다.",
+          "광고는 편집 내용과 비공식 고지를 바꾸지 않습니다. 승인된 Google 판매자 기록은 /ads.txt에 게시되어 있습니다."
         ],
         "warranty_h2": "보증 없음",
         "warranty": [
@@ -14882,9 +14880,8 @@ export const CONTENT = {
         ],
         "ads_h2": "広告",
         "ads": [
-          "本サイトは無料で閲覧でき、広告が表示される場合があります。詳細はプライバシーのページを参照してください。",
-          "Google AdSense の Auto ads（パブリッシャー ca-pub-3175943774981621）がページに広告を配置する場合があります。本サイトではページ内の Adsterra ユニットも表示します。一部ページでは最初の有用な本文の後に 468×60 バナーを、フッターにネイティブユニットを置いています。",
-          "本サイトは Adsterra の popunder や Social Bar を使用しません。広告は編集内容や非公式の注意書きを変えません。承認済みの Google 販売者記録は /ads.txt に公開しています。"
+          "Google AdSense の Auto ads（パブリッシャー ca-pub-3175943774981621）がページに広告を配置する場合があります。Google AdSense 以外の第三者ネットワーク（Adsterra の 468×60 とフッターネイティブを含む）は AdSense サイトレビュー期間中は一時停止され、読み込まれません。",
+          "広告は編集内容や非公式の注意書きを変えません。承認済みの Google 販売者記録は /ads.txt に公開しています。"
         ],
         "warranty_h2": "保証なし",
         "warranty": [
@@ -14935,9 +14932,8 @@ export const CONTENT = {
         ],
         "ads_h2": "廣告",
         "ads": [
-          "本站可免費閱讀，並可能顯示廣告，細節見隱私權頁面。",
-          "Google AdSense Auto ads（發布商 ca-pub-3175943774981621）可能在頁面放置廣告。本站也會顯示頁內 Adsterra 單元：部分頁面在第一段有用內容之後放置 468×60 橫幅，並在頁尾放置原生廣告單元。",
-          "本站不使用 Adsterra popunder 或 Social Bar。廣告不會改變編輯內容或非官方聲明。授權的 Google 賣方記錄公布於 /ads.txt。"
+          "Google AdSense Auto ads（發布商 ca-pub-3175943774981621）可能在頁面放置廣告。Google AdSense 以外的第三方網路（含 Adsterra 468×60 與頁尾原生單元）在 AdSense 網站審核期間已暫停，不會載入。",
+          "廣告不會改變編輯內容或非官方聲明。授權的 Google 賣方記錄公布於 /ads.txt。"
         ],
         "warranty_h2": "不提供保證",
         "warranty": [
@@ -14988,9 +14984,8 @@ export const CONTENT = {
         ],
         "ads_h2": "โฆษณา",
         "ads": [
-          "เว็บนี้อ่านได้ฟรีและอาจแสดงโฆษณา รายละเอียดอยู่ในหน้าความเป็นส่วนตัว",
-          "โฆษณาอัตโนมัติ Google AdSense (publisher ca-pub-3175943774981621) อาจวางโฆษณาในหน้า เว็บนี้ยังแสดงหน่วย Adsterra ในหน้า: แบนเนอร์ 468×60 หลังเนื้อหาที่มีประโยชน์แรกในบางหน้า และหน่วยเนทีฟที่ส่วนท้ายหน้า",
-          "เว็บนี้ไม่ใช้ Adsterra popunder หรือ Social Bar โฆษณาไม่เปลี่ยนเนื้อหาบทบรรณาธิการหรือข้อความว่าไม่เป็นทางการ บันทึกผู้ขาย Google ที่ได้รับอนุญาตเผยแพร่ที่ /ads.txt"
+          "โฆษณาอัตโนมัติ Google AdSense (publisher ca-pub-3175943774981621) อาจวางโฆษณาในหน้า เครือข่ายบุคคลที่สามนอกเหนือจาก Google AdSense (รวมหน่วย Adsterra 468×60 และเนทีฟท้ายหน้า) ถูกหยุดชั่วคราวในช่วงตรวจทานไซต์ AdSense และไม่ได้โหลด",
+          "โฆษณาไม่เปลี่ยนเนื้อหาบทบรรณาธิการหรือข้อความว่าไม่เป็นทางการ บันทึกผู้ขาย Google ที่ได้รับอนุญาตเผยแพร่ที่ /ads.txt"
         ],
         "warranty_h2": "ไม่มีการรับประกัน",
         "warranty": [
@@ -15041,9 +15036,8 @@ export const CONTENT = {
         ],
         "ads_h2": "Publicidad",
         "ads": [
-          "El sitio se puede leer gratis y puede mostrar publicidad, descrita en la política de privacidad.",
-          "Los anuncios automáticos de Google AdSense (editor ca-pub-3175943774981621) pueden colocar anuncios en las páginas. Este sitio también muestra unidades Adsterra en la página: un banner de 468×60 después del primer contenido útil en páginas seleccionadas, y una unidad nativa en el pie de página.",
-          "Este sitio no usa popunder ni Social Bar de Adsterra. Los anuncios no cambian el contenido editorial ni el aviso de no oficialidad. El registro de vendedor autorizado de Google se publica en /ads.txt."
+          "Los anuncios automáticos de Google AdSense (editor ca-pub-3175943774981621) pueden colocar anuncios en las páginas. Las redes de terceros distintas de Google AdSense (incluidas las unidades Adsterra 468×60 y nativa del pie) están en pausa durante la ventana de revisión de AdSense y no se cargan.",
+          "Los anuncios no cambian el contenido editorial ni el aviso de no oficialidad. El registro de vendedor autorizado de Google se publica en /ads.txt."
         ],
         "warranty_h2": "Sin garantía",
         "warranty": [
@@ -15094,9 +15088,8 @@ export const CONTENT = {
         ],
         "ads_h2": "Publicidade",
         "ads": [
-          "O site pode ser lido de graça e pode exibir publicidade, descrita na política de privacidade.",
-          "Os anúncios automáticos do Google AdSense (publicador ca-pub-3175943774981621) podem colocar anúncios nas páginas. Este site também exibe unidades Adsterra na página: um banner 468×60 depois do primeiro conteúdo útil em páginas selecionadas, e uma unidade nativa no rodapé.",
-          "Este site não usa popunder nem Social Bar da Adsterra. Os anúncios não alteram o conteúdo editorial nem o aviso de que o site não é oficial. O registro de vendedor autorizado do Google é publicado em /ads.txt."
+          "Os anúncios automáticos do Google AdSense (publicador ca-pub-3175943774981621) podem colocar anúncios nas páginas. Redes de terceiros diferentes do Google AdSense (incluindo unidades Adsterra 468×60 e nativa no rodapé) estão em pausa durante a janela de revisão do AdSense e não são carregadas.",
+          "Os anúncios não alteram o conteúdo editorial nem o aviso de que o site não é oficial. O registro de vendedor autorizado do Google é publicado em /ads.txt."
         ],
         "warranty_h2": "Sem garantia",
         "warranty": [
@@ -15147,9 +15140,8 @@ export const CONTENT = {
         ],
         "ads_h2": "Werbung",
         "ads": [
-          "Die Seite ist kostenlos lesbar und kann Werbung anzeigen, beschrieben in der Datenschutzerklärung.",
-          "Automatische Google-AdSense-Anzeigen (Publisher ca-pub-3175943774981621) können Anzeigen auf Seiten platzieren. Diese Seite zeigt außerdem seiteninterne Adsterra-Einheiten: ein 468×60-Banner nach dem ersten nützlichen Inhalt auf ausgewählten Seiten sowie eine Native-Unit in der Fußzeile.",
-          "Diese Seite verwendet kein Adsterra-Popunder und keine Social Bar. Anzeigen ändern nichts an redaktionellen Inhalten oder am Hinweis, dass dies eine inoffizielle Seite ist. Der Eintrag zum autorisierten Google-Verkäufer ist unter /ads.txt veröffentlicht."
+          "Automatische Google-AdSense-Anzeigen (Publisher ca-pub-3175943774981621) können Anzeigen auf Seiten platzieren. Drittanbieter-Netzwerke außer Google AdSense (einschließlich Adsterra 468×60 und Native in der Fußzeile) sind während des AdSense-Site-Reviews pausiert und werden nicht geladen.",
+          "Anzeigen ändern nichts an redaktionellen Inhalten oder am Hinweis, dass dies eine inoffizielle Seite ist. Der Eintrag zum autorisierten Google-Verkäufer ist unter /ads.txt veröffentlicht."
         ],
         "warranty_h2": "Keine Gewähr",
         "warranty": [
@@ -15200,9 +15192,8 @@ export const CONTENT = {
         ],
         "ads_h2": "Publicité",
         "ads": [
-          "Le site se lit gratuitement et peut afficher de la publicité, décrite dans la page de confidentialité.",
-          "Les annonces automatiques Google AdSense (éditeur ca-pub-3175943774981621) peuvent placer des publicités sur les pages. Ce site affiche aussi des unités Adsterra dans la page : une bannière 468×60 après le premier contenu utile sur certaines pages, et une unité native dans le pied de page.",
-          "Ce site n'utilise ni popunder ni Social Bar Adsterra. Les publicités ne modifient ni le contenu éditorial ni l'avertissement de non-officialité. L'enregistrement du vendeur Google autorisé est publié sur /ads.txt."
+          "Les annonces automatiques Google AdSense (éditeur ca-pub-3175943774981621) peuvent placer des publicités sur les pages. Les réseaux tiers autres que Google AdSense (y compris les unités Adsterra 468×60 et native du pied de page) sont en pause pendant la fenêtre de révision AdSense et ne sont pas chargés.",
+          "Les publicités ne modifient ni le contenu éditorial ni l'avertissement de non-officialité. L'enregistrement du vendeur Google autorisé est publié sur /ads.txt."
         ],
         "warranty_h2": "Absence de garantie",
         "warranty": [
@@ -15253,9 +15244,8 @@ export const CONTENT = {
         ],
         "ads_h2": "Reklamy",
         "ads": [
-          "Strona jest bezpłatna do czytania i może wyświetlać reklamy, opisane na stronie prywatności.",
-          "Automatyczne reklamy Google AdSense (wydawca ca-pub-3175943774981621) mogą umieszczać reklamy na stronach. Ta strona pokazuje także jednostki Adsterra w treści: baner 468×60 po pierwszej przydatnej treści na wybranych stronach oraz jednostkę natywną w stopce.",
-          "Ta strona nie używa popundera ani Social Bar Adsterra. Reklamy nie zmieniają treści redakcyjnych ani zastrzeżenia o nieoficjalności. Zapis autoryzowanego sprzedawcy Google jest publikowany w /ads.txt."
+          "Automatyczne reklamy Google AdSense (wydawca ca-pub-3175943774981621) mogą umieszczać reklamy na stronach. Sieci innych firm niż Google AdSense (w tym jednostki Adsterra 468×60 i natywna w stopce) są wstrzymane na czas przeglądu witryny AdSense i nie są ładowane.",
+          "Reklamy nie zmieniają treści redakcyjnych ani zastrzeżenia o nieoficjalności. Zapis autoryzowanego sprzedawcy Google jest publikowany w /ads.txt."
         ],
         "warranty_h2": "Brak gwarancji",
         "warranty": [

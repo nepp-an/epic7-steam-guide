@@ -21,6 +21,25 @@ export const GROWTH_COPY = {
         "/case-files/"
       ]
     ],
+    "homeGuideH2": "How this unofficial Steam guide helps",
+    "homeGuide": [
+      "This site is an independent Epic Seven on Steam player guide. It summarizes official STOVE and Steam notices so you can decide whether to convert an existing email/SNS login, start fresh on Foundry, or finish a time-limited event — without treating hub cards as the only answer.",
+      "If you already own progress on STOVE PC or mobile, read the Steam transfer steps before you press Play on a brand-new Steam session. Converting login is not the same as moving a character onto Foundry; the demo-delete warning explains why in-game account deletion after transfer is dangerous.",
+      "If you are building a Foundry roster, use the Foundry calendar, claim windows, Call of Chaos Season 2 notes, and Epic Road windows as a checklist you verify in the client. Pair that with the FAQ and Steam-specific client notes when anti-cheat or a wrong Steam-linked account blocks launch.",
+      "Every schedule and reward figure here is a short original summary with outbound citations. Always confirm the live STOVE notice and in-game timers before you spend bookmarks or delete anything."
+    ],
+    "homeGuideLinks": [
+      ["/steam-transfer/", "STOVE ↔ Steam transfer steps"],
+      ["/demo-delete-warning/", "Demo / delete-account warning"],
+      ["/foundry/", "Foundry calendar and rewards"],
+      ["/call-of-chaos/", "Call of Chaos Season 2"],
+      ["/epic-road/", "Epic Road and Record of the Journey"],
+      ["/faq/", "FAQ and troubleshooting"],
+      ["/steam-notes/", "Steam-specific client notes"],
+      ["/download/", "Official download / store entry"],
+      ["/case-files/", "Secret Rabbit♥Hole Case Files"],
+      ["/updates/", "Maintenance and version notes"]
+    ],
     "routeTitle": "Foundry — your next action",
     "routeAnswer": "New Foundry character: claim daily summons, check time-limited mail, then work toward Rank 70. Existing roster: use the transfer guide instead; changing login does not change servers.",
     "today": "Today: claims and clues",

@@ -25,14 +25,8 @@ export function PageShell({
         languagePaths={languagePaths}
       />
       <main>{children}</main>
-      {/* Adsterra native/container unit — script and its target div stay together.
-          Emitted as raw SSR HTML so the async script is not hoisted into <head>
-          away from #container-437f59c0ec9fc5e5d0a0cc5bdb038d3e. */}
-      <div
-        dangerouslySetInnerHTML={{
-          __html: `<script async="async" data-cfasync="false" src="https://bauval.org/21/437f59c0ec9fc5e5d0a0cc5bdb038d3e"></script><div id="container-437f59c0ec9fc5e5d0a0cc5bdb038d3e"></div>`,
-        }}
-      />
+      {/* Adsterra native/footer unit paused for AdSense review.
+          Google AdSense Auto ads stay in app/layout.tsx. */}
       <SiteFooter locale={locale} />
     </LocaleBody>
   );

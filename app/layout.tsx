@@ -35,7 +35,7 @@ export default function RootLayout({
   return (
     <html lang="en">
       <head>
-        {/* Google AdSense Auto ads (in-page Adsterra units are rendered in page components). Async so it never blocks the disclaimer or CTAs. */}
+        {/* Google AdSense Auto ads. Adsterra units are paused for the site-review window. Async so it never blocks CTAs. */}
         <script
           async
           src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-3175943774981621"
